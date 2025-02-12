@@ -1,0 +1,58 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Card from '../components/Card.astro';
+---
+
+<Layout title="Tips y Consejos - Trabajo de Graduación">
+	<div class="max-w-4xl mx-auto">
+		<h1>Tips y Consejos para tu Trabajo de Graduación</h1>
+
+		<div class="space-y-8">
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>Redacción y Estilo</h2>
+				<ul class="list-disc ml-6 space-y-2">
+					<li>Mantén un estilo formal y académico en todo el documento</li>
+					<li>Usa párrafos concisos y bien estructurados</li>
+					<li>Evita el uso de primera persona</li>
+					<li>Revisa la ortografía y gramática cuidadosamente</li>
+					<li>Utiliza conectores adecuados entre párrafos</li>
+				</ul>
+			</section>			
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>Organización del Tiempo</h2>
+				<ul class="list-disc ml-6 space-y-2">
+					<li>Establece un cronograma realista</li>
+					<li>Dedica tiempo específico para la investigación</li>
+					<li>Reserva tiempo para revisiones y correcciones</li>
+					<li>Mantén reuniones regulares con tu asesor</li>
+				</ul>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>Investigación</h2>
+				<ul class="list-disc ml-6 space-y-2">
+					<li>Utiliza fuentes académicas confiables</li>
+					<li>Mantén un registro detallado de tus referencias</li>
+					<li>Contrasta diferentes fuentes de información</li>
+					<li>Documenta todos tus hallazgos</li>
+				</ul>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>Presentación</h2>
+				<ul class="list-disc ml-6 space-y-2">
+					<li>Sigue el formato establecido por tu institución</li>
+					<li>Mantén consistencia en la presentación</li>
+					<li>Incluye gráficos y tablas relevantes</li>
+					<li>Cuida los márgenes y el espaciado</li>
+				</ul>
+			</section>
+
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+				<Card href="/pasos" title="Pasos a Seguir" description="" icon="M5 13l4 4L19 7" />
+				<Card href="/ejemplos" title="Ejemplos" description="" icon="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1z M14 13l1 -2 M8 18v-1a4 4 0 0 0 -4 -4h-1 M10 12l1.5 -3" />
+			</div>
+		</div>
+	</div>
+</Layout>

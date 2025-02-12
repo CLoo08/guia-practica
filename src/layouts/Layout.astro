@@ -1,0 +1,225 @@
+---
+interface Props {
+	title: string;
+}
+
+const { title } = Astro.props;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="description" content="Guía para redactar trabajos de graduación" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+	</head>
+	<body>
+		<div class="absolute inset-0 -z-10 h-full w-full background-pattern"></div>
+        <header class="bg-gradient-to-r from-purple-700 to-indigo-700 text-white py-4">
+			<nav class="container mx-auto px-4">
+				<div class="flex items-center">
+					<div class="flex-shrink-0 mr-6">
+						<a href="/" class="flex items-center">
+							<svg class="h-8 w-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+								<path d="M12 2L2 19h20L12 2zm0 3.8L18.5 17H5.5L12 5.8zm1 5.2h-2v4h2v-4zm0 5h-2v2h2v-2z"/>
+							</svg>
+							<span class="ml-2 font-semibold text-lg">TesisGuía</span>
+						</a>
+					</div>
+					<ul class="flex space-x-6">
+						<li><a href="/tips" class="hover:text-purple-200">Tips y Consejos</a></li>
+						<li><a href="/pasos" class="hover:text-purple-200">Pasos a Seguir</a></li>
+						<li><a href="/ejemplos" class="hover:text-purple-200">Ejemplos</a></li>
+						<li><a href="/sugerencias" class="hover:text-purple-200">Sugerencias</a></li>
+					</ul>
+				</div>
+			</nav>
+		</header>
+		<main class="container mx-auto px-4 py-8">
+			<slot />
+		</main>
+		<footer class="bg-gray-800 text-white py-6">
+			<div class="container mx-auto px-4 text-center">
+				<p>&copy; 2024 Guía de Trabajo de Graduación</p>
+			</div>
+		</footer>
+	</body>
+</html>
+<style is:global>
+	:root {
+		--accent: 136, 58, 234;
+		--accent-light: 224, 204, 250;
+		--accent-dark: 49, 10, 101;
+		--accent-gradient: linear-gradient(
+			45deg,
+			rgb(var(--accent)),
+			rgb(var(--accent-light)) 30%,
+			white 60%
+		);
+	}
+	html {
+		font-family: system-ui, sans-serif;
+		background: #f6f6f6;
+	}
+	body {
+		margin: 0;
+		min-height: 100vh;
+		display: flex;
+		flex-direction: column;
+		background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+		background-size: 16px 16px;
+		background-repeat: repeat;
+	}
+	main {
+		flex: 1;
+	}
+	h1, h2, h3, h4, h5, h6 {
+		color: rgb(var(--accent-dark));
+		margin-bottom: 1rem;
+	}
+	h1 {
+		font-size: 2.5rem;
+		font-weight: 700;
+	}
+	h2 {
+		font-size: 2rem;
+		font-weight: 600;
+	}
+	p {
+		line-height: 1.6;
+		margin-bottom: 1rem;
+	}
+
+	.zoom-img {
+	cursor: pointer;
+	overflow: hidden;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	img {
+    position: relative;
+    pointer-events: none;
+    width: 100%;
+		max-width: inherit;
+		height: auto;
+		-o-object-fit: cover;
+		object-fit: cover;
+		-o-object-position: center center; 
+		object-position: center center;
+		-webkit-transition: .3s cubic-bezier(.1,.3,.1,1) 0s;		-o-transition: .3s cubic-bezier(.1,.3,.1,1) 0s;		transition: .3s cubic-bezier(.1,.3,.1,1) 0s;
+	}
+}
+
+#myImg {
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#myImg:hover {opacity: 0.7;}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+}
+
+/* Modal Content (image) */
+.modal-content {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+}
+
+/* Caption of Modal Image */
+#caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+  height: 150px;
+}
+
+/* Add Animation */
+.modal-content, #caption {  
+  -webkit-animation-name: zoom;
+  -webkit-animation-duration: 0.6s;
+  animation-name: zoom;
+  animation-duration: 0.6s;
+}
+
+@-webkit-keyframes zoom {
+  from {-webkit-transform:scale(0)} 
+  to {-webkit-transform:scale(1)}
+}
+
+@keyframes zoom {
+  from {transform:scale(0)} 
+  to {transform:scale(1)}
+}
+
+/* The Close Button */
+.close {
+  position: absolute;
+  top: 15px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.close:hover,
+.close:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* 100% Image Width on Smaller Screens */
+@media only screen and (max-width: 1200px){
+  .modal-content {
+    width: 100%;
+  }
+}
+</style>
+
+<script>
+// Get the modal
+var modal = document.getElementById("myModal");
+
+// Get the image and insert it inside the modal - use its "alt" text as a caption
+var img = document.getElementById("myImg");
+var modalImg = document.getElementById("img01");
+var captionText = document.getElementById("caption");
+img.onclick = function(){
+  modal.style.display = "block";
+  modalImg.src = this.src;
+  captionText.innerHTML = this.alt;
+}
+
+// Get the <span> element that closes the modal
+var span = document.getElementsByClassName("close")[0];
+
+// When the user clicks on <span> (x), close the modal
+span.onclick = function() { 
+  modal.style.display = "none";
+}
+</script>

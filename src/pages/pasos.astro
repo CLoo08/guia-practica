@@ -1,0 +1,342 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Card from '../components/Card.astro';
+---
+
+<Layout title="Pasos a Seguir - Trabajo de Graduación">
+	<div class="max-w-4xl mx-auto">
+		<h1 class="text-center">Pasos para Optar por la Práctica Profesional como Opción al Trabajo de Graduación</h1>
+
+		<!-- Carousel Section -->
+		<!-- <div class="mb-8">
+			<div class="swiper">
+				<div class="swiper-wrapper">
+					<div class="swiper-slide">
+						<div class="relative">
+							<img 
+								src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800" 
+								alt="Estudiante investigando" 
+								class="w-full h-[500px] object-cover rounded-lg cursor-pointer"
+								data-modal-target="image-modal"
+							/>
+							<div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 text-white p-4 rounded-b-lg">
+								<p class="text-center">Fase de investigación y recopilación de información</p>
+							</div>
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="relative">
+							<img 
+								src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800" 
+								alt="Escribiendo tesis" 
+								class="w-full h-[500px] object-cover rounded-lg cursor-pointer"
+								data-modal-target="image-modal"
+							/>
+							<div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 text-white p-4 rounded-b-lg">
+								<p class="text-center">Proceso de redacción y documentación</p>
+							</div>
+						</div>
+					</div>
+					<div class="swiper-slide">
+						<div class="relative">
+							<img 
+								src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?w=800" 
+								alt="Presentación final" 
+								class="w-full h-[500px] object-cover rounded-lg cursor-pointer"
+								data-modal-target="image-modal"
+							/>
+							<div class="absolute bottom-0 left-0 right-0 bg-black bg-opacity-50 text-white p-4 rounded-b-lg">
+								<p class="text-center">Presentación y defensa del trabajo final</p>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="swiper-pagination"></div>
+				<div class="swiper-button-prev"></div>
+				<div class="swiper-button-next"></div>
+			</div>
+		</div> -->
+
+		<!-- Image Modal -->
+		<div id="image-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center">
+			<div class="max-w-4xl w-full mx-4">
+				<img src="" alt="" class="w-full h-auto rounded-lg" id="modal-image"/>
+				<div class="text-white text-center mt-4" id="modal-caption"></div>
+				<button class="absolute top-4 right-4 text-white text-2xl" onclick="closeModal()">&times;</button>
+			</div>
+		</div>
+
+		<div class="space-y-8">
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>1. Búsqueda de la empresa</h2>
+				<p>Lo primero que debes hacer es encontrar la empresa donde vas a realizar tu práctica profesional.</p>
+				<p>Para ello, puedes:</p>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Enviar un correo o llamar a la empresa para decirles que deseas practicar allí según la vacante que encontraste y el tipo de licenciatura o ingeniería que estudiaste para que te asignen un proyecto acorde con tu carrera.</li>
+					<li>Si no hay vacantes, puedes enviar tu currículum y carta de presentación para que te consideren en futuras oportunidades.</li>
+					<li>Ver en el Instagram de tu facultad si suben alguna plaza para una práctica profesional.</li>
+					<li>Si no encuentras una empresa, puedes ver la <a href="https://bolsadetrabajo.utp.ac.pa/tipo-de-trabajo/practica-profesional" target="_blank" class="text-blue-500">bolsa de trabajo</a> de la universidad ya que tienden a añadir prácticas profesionales a las que puedes aplicar.</li>	
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>2. Acercamiento a la empresa</h2>
+				<p>En base a los lineamientos que indique la plaza para práctica profesional de la empresa debes enviar tu CV, tu hoja de vida y cualquier otra cosa que la
+				empresa considere necesario para saber más de ti.</p>				
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>3. Entrevista para aplicar a la prática profesional</h2>
+				<p>
+					Una vez enviados los documentos que te solicitaba la empresa, si consideran que cumples con el perfil que buscan te llamarán o te mandarán un correo electrónico con los datos
+					de la entrevista (lugar, fecha, hora, etc). De pasar la entrevista debes seguir los siguientes pasos.			
+				</p>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>4. Selección en la empresa y asignación del proyecto a desarrollar</h2>
+				<p>
+					Recibirás un correo electrónico en el que se te notificará que has sido seleccionado para realizar tu práctica profesional en la empresa. En dicho correo, se te informará 
+					sobre el proyecto que desarrollarás y se te asignará un supervisor, quien estará a cargo de guiarte durante la práctica. Podrás consultar con él/ella cualquier duda relacionada 
+					con el proyecto para elaborar de manera más efectiva el anteproyecto. Es importante que este proyecto sea aprobado por la facultad a la que perteneces antes de iniciar tu práctica profesional.
+				</p>
+			</section>
+			
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>5. Confección de Carta de autorización</h2>
+				<p>Una vez tengas el proyecto asignado, debes entregar una carta  dirigida a la vicedecana o decano de la FISC indicando que tienes 
+				interés de realizar tu práctica profesional en la empresa “Nombre de la empresa” <span class="font-semibold">(Ver documento para descargar)</span>.
+				Ellos verificarán tus materias pendientes y dedicarán si puedes continuar con la práctica.</p> 
+				<a href="src/documentos/MODELO DE CARTA DE PP -SOLICITUD DEL ESTUDIANTE 2025.docx" download 
+					class="inline-flex items-center rounded-md bg-purple-50 p-3 text-base font-medium text-purple-700 hover:bg-purple-900 hover:text-white ring-1 ring-purple-700/10 ring-inset transition-colors duration-300">
+					<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-download mr-2">
+						<path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+						<path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" />
+						<path d="M7 11l5 5l5 -5" />
+						<path d="M12 4l0 12" />
+					</svg> 
+					Descarga el modelo de la carta
+				</a>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2 class="flex items-center gap-2">
+					6. Aprobación de la carta de autorización 
+					<span class="inline-flex items-center rounded-md bg-red-700 px-2 py-1 text-lg font-medium text-red-100 ring-1 ring-red-600/10 ring-inset">
+						<strong>¡IMPORTANTE!</strong>
+					</span>
+				</h2>
+				
+				<blockquote class="text-lg italic font-medium text-gray-900">
+					<svg class="w-8 h-8 text-gray-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 14">
+						<path d="M6 0H2a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3H2a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Zm10 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3h-1a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Z"/>
+					</svg>
+					<p>"El tiempo de espera para la aprobación de la práctica varía considerablemente y suele ser la etapa en la que más estudiantes se retiran, ya que puede tardar entre tres semanas y dos meses. Todo dependerá del período en que envíes la carta. Durante el verano, al haber menos estudiantes y no haber iniciado el período de clases regulares, las facultades pueden dedicar más tiempo a la aprobación de los anteproyectos. En cambio, durante el resto del año, el proceso puede ser más lento debido a los compromisos de las autoridades de las facultades"</p>
+				</blockquote>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>7. Confección del Anteproyecto</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Recolecta datos e información</li>
+					<li>Realiza el análisis</li>
+					<li>Documenta los resultados</li>
+					<li>Desarrolla conclusiones preliminares</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>8. Entrega del anterpoyecto al decanato</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Organiza el contenido</li>
+					<li>Redacta el documento final</li>
+					<li>Revisa y corrige</li>
+					<li>Prepara anexos y referencias</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>9. Correo de la aprobación o rechazo del anteproyecto</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Prepara la presentación</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>10. Pago del seguro para la práctica</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Prepara la presentación</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>11. Firma de contratos/convenios/acuerdos</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Prepara la presentación</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>12. Evaluaciones mensuales</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Prepara la presentación</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>13. Evidencia del trabajo realizado</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Prepara la presentación</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>14. Confección del anteproyecto final</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Tiempo máximo de entrega 4 años ***************</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>15. Sustentación del anteproyecto</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Prepara la presentación</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>16. Evaluación de la sustentación del anteproyecto</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Prepara la presentación</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>17. Correcciones del anteproyecto</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Prepara la presentación</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+			
+			<section class="bg-white p-6 rounded-lg shadow-md">
+				<h2>18. Entrega del anteproyecto impreso al decanato</h2>
+				<ol class="list-decimal ml-6 space-y-2">
+					<li>Prepara la presentación</li>
+					<li>Ensaya la defensa</li>
+					<li>Incorpora retroalimentación</li>
+					<li>Realiza la defensa final</li>
+				</ol>
+			</section>
+		</div>
+
+		<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-5">
+            <Card href="/" title="Inicio" icon="M5 13l4 4L19 7" />
+            <Card href="/ejemplos" title="Ejemplos" icon="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1z M14 13l1 -2 M8 18v-1a4 4 0 0 0 -4 -4h-1 M10 12l1.5 -3" />
+        </div>
+	</div>
+</Layout>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+<style>
+	.swiper {
+		width: 100%;
+		height: 600px;
+		margin-bottom: 2rem;
+	}
+	.swiper-slide {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+	}
+	.swiper-button-next,
+	.swiper-button-prev {
+		color: #fff;
+		text-shadow: 0 0 3px rgba(0,0,0,0.5);
+	}
+	.swiper-pagination-bullet {
+		background: #fff;
+	}
+	.swiper-pagination-bullet-active {
+		background: #fff;
+	}
+</style>
+
+<script>
+	import Swiper from 'swiper';
+	import { Navigation, Pagination, Autoplay } from 'swiper/modules';
+	import 'swiper/css';
+	import 'swiper/css/navigation';
+	import 'swiper/css/pagination';
+
+	document.addEventListener('DOMContentLoaded', function() {
+		// Initialize Swiper
+		const swiper = new Swiper('.swiper', {
+			modules: [Navigation, Pagination, Autoplay],
+			loop: true,
+			pagination: {
+				el: '.swiper-pagination',
+				clickable: true,
+			},
+			navigation: {
+				nextEl: '.swiper-button-next',
+				prevEl: '.swiper-button-prev',
+			},
+			autoplay: {
+				delay: 2000,
+			},
+		});
+
+		// Modal functionality
+		const modal = document.getElementById('image-modal');
+		const modalImg = document.getElementById('modal-image');
+		const modalCaption = document.getElementById('modal-caption');
+		const images = document.querySelectorAll('[data-modal-target]');
+
+		images.forEach(img => {
+			img.addEventListener('click', () => {
+				modal.classList.remove('hidden');
+				modalImg.src = img.src;
+				modalImg.alt = img.alt;
+				modalCaption.textContent = img.closest('.swiper-slide').querySelector('p').textContent;
+			});
+		});
+
+		window.closeModal = function() {
+			modal.classList.add('hidden');
+		};
+
+		modal.addEventListener('click', (e) => {
+			if (e.target === modal) {
+				closeModal();
+			}
+		});
+	});
+</script>

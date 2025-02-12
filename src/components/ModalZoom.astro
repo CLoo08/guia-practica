@@ -1,0 +1,50 @@
+---
+const props = Astro.props;
+let isOpen = false;
+let zoom = 1;
+function openModal() {
+  isOpen = true;
+  zoom = 1;
+}
+function closeModal() {
+  isOpen = false;
+}
+function zoomIn() {
+  zoom += 0.2;
+}
+function zoomOut() {
+  zoom = Math.max(1, zoom - 0.2);
+}
+function resetZoom() {
+  zoom = 1;
+}
+---
+
+<button on:click={openModal} class="p-2 bg-blue-500 text-white rounded-lg">
+  {props.image ? <img src={props.image} alt="Preview" class="w-16 h-16 object-cover" /> : props.text}
+</button>
+
+{isOpen && (
+  <div class="fixed inset-0 bg-black bg-opacity-75 flex justify-center items-center z-50">
+    <div class="relative bg-white p-4 rounded-lg max-w-lg max-h-[80vh] overflow-hidden">
+      <button class="absolute top-2 right-2 text-lg" on:click={closeModal}>✖</button>
+      <div class="flex justify-center items-center">
+        {props.image ? (
+          <img 
+            src={props.image} 
+            alt="Expanded View" 
+            class="transition-transform"
+            style={{ transform: `scale(${zoom})` }}
+          />
+        ) : (
+          <p class="text-lg" style={{ fontSize: `${zoom}em` }}>{props.text}</p>
+        )}
+      </div>
+      <div class="mt-4 flex justify-center gap-2">
+        <button class="p-2 bg-gray-300 rounded-lg" on:click={zoomIn}>+</button>
+        <button class="p-2 bg-gray-300 rounded-lg" on:click={resetZoom}>Reset</button>
+        <button class="p-2 bg-gray-300 rounded-lg" on:click={zoomOut}>-</button>
+      </div>
+    </div>
+  </div>
+)
