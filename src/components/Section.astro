@@ -1,0 +1,9 @@
+---
+const { id, title, imageUrl, imageAlt } = Astro.props;
+---
+
+<section id={id} class="bg-white p-6 rounded-lg shadow-md">
+  <h2>{title}</h2>
+  {imageUrl && <img src={imageUrl} alt={imageAlt} class="my-4 mx-auto" />}
+  <slot /> <!-- Aquí se insertará el contenido HTML que pases al componente -->
+</section>

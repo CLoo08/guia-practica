@@ -4,6 +4,7 @@ interface Props {
 }
 
 const { title } = Astro.props;
+const currentPath = Astro.url.pathname;
 ---
 
 <!doctype html>
@@ -11,8 +12,8 @@ const { title } = Astro.props;
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="description" content="Guía para redactar trabajos de graduación" />
-		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 	</head>
@@ -20,30 +21,43 @@ const { title } = Astro.props;
 		<div class="absolute inset-0 -z-10 h-full w-full background-pattern"></div>
         <header class="bg-gradient-to-r from-purple-700 to-indigo-700 text-white py-4">
 			<nav class="container mx-auto px-4">
-				<div class="flex items-center">
-					<div class="flex-shrink-0 mr-6">
-						<a href="/" class="flex items-center">
-							<svg class="h-8 w-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-								<path d="M12 2L2 19h20L12 2zm0 3.8L18.5 17H5.5L12 5.8zm1 5.2h-2v4h2v-4zm0 5h-2v2h2v-2z"/>
-							</svg>
+				<div class="flex items-center justify-center">
+					<div class="flex items-center">
+						<a href="/" class="flex items-center mr-6 relative group">
+							<img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
 							<span class="ml-2 font-semibold text-lg">TesisGuía</span>
 						</a>
+						<ul class="hidden md:flex space-x-6">
+							<li><a href="/tips" class={`hover:text-purple-200 ${currentPath === '/tips' ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
+							<li><a href="/pasos" class={`hover:text-purple-200 ${currentPath === '/pasos' ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
+							<li><a href="/ejemplos" class={`hover:text-purple-200 ${currentPath === '/ejemplos' ? 'font-bold' : ''}`}>Ejemplos</a></li>
+							<li><a href="/sugerencias" class={`hover:text-purple-200 ${currentPath === '/sugerencias' ? 'font-bold' : ''}`}>Sugerencias</a></li>
+						</ul>
 					</div>
-					<ul class="flex space-x-6">
-						<li><a href="/tips" class="hover:text-purple-200">Tips y Consejos</a></li>
-						<li><a href="/pasos" class="hover:text-purple-200">Pasos a Seguir</a></li>
-						<li><a href="/ejemplos" class="hover:text-purple-200">Ejemplos</a></li>
-						<li><a href="/sugerencias" class="hover:text-purple-200">Sugerencias</a></li>
+					<div class="md:hidden">
+						<button id="menu-button" class="text-white focus:outline-none">
+							<svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+							</svg>
+						</button>
+					</div>
+				</div>
+				<div id="mobile-menu" class="hidden md:hidden">
+					<ul class="mt-4 space-y-2">
+						<li><a href="/tips" class={`block text-white hover:text-purple-200 ${currentPath === '/tips' ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
+						<li><a href="/pasos" class={`block text-white hover:text-purple-200 ${currentPath === '/pasos' ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
+						<li><a href="/ejemplos" class={`block text-white hover:text-purple-200 ${currentPath === '/ejemplos' ? 'font-bold' : ''}`}>Ejemplos</a></li>
+						<li><a href="/sugerencias" class={`block text-white hover:text-purple-200 ${currentPath === '/sugerencias' ? 'font-bold' : ''}`}>Sugerencias</a></li>
 					</ul>
 				</div>
 			</nav>
 		</header>
-		<main class="container mx-auto px-4 py-8">
+		<main class="container mx-auto px-4 py-4">
 			<slot />
 		</main>
-		<footer class="bg-gray-800 text-white py-6">
+		<footer class="bg-gray-800 text-white py-2">
 			<div class="container mx-auto px-4 text-center">
-				<p>&copy; 2024 Guía de Trabajo de Graduación</p>
+				<p>&copy; 2025 TesisGuía</p>
 			</div>
 		</footer>
 	</body>
@@ -93,6 +107,24 @@ const { title } = Astro.props;
 		margin-bottom: 1rem;
 	}
 
+	/* Custom scrollbar styles */
+	::-webkit-scrollbar {
+		width: 7px;
+	}
+
+	::-webkit-scrollbar-track {
+		background: transparent;
+	}
+
+	::-webkit-scrollbar-thumb {
+		background-color: #760984;
+		border-radius: 20px;
+	}
+
+	::-webkit-scrollbar-thumb:hover {
+		background-color: #61096c;
+	}
+
 	.zoom-img {
 	cursor: pointer;
 	overflow: hidden;
@@ -127,7 +159,7 @@ const { title } = Astro.props;
   display: none; /* Hidden by default */
   position: fixed; /* Stay in place */
   z-index: 1; /* Sit on top */
-  padding-top: 100px; /* Location of the box */
+  padding-top: 20px; /* Location of the box */
   left: 0;
   top: 0;
   width: 100%; /* Full width */
@@ -141,20 +173,29 @@ const { title } = Astro.props;
 .modal-content {
   margin: auto;
   display: block;
-  width: 80%;
-  max-width: 700px;
+  width: 95%; /* Aumentado para que la imagen sea más grande */
+  max-width: 1200px; /* Aumentado el tamaño máximo */
+  height: auto; /* Mantiene la proporción */
+}
+
+/* Permitir que la imagen crezca más */
+#img01 {
+  width: 100%;
+  height: auto;
+  max-height: 90vh; /* No más alto que el viewport */
+  object-fit: contain; /* Evita cortes */
 }
 
 /* Caption of Modal Image */
 #caption {
   margin: auto;
   display: block;
-  width: 80%;
-  max-width: 700px;
+  width: 100%;
+  max-width: 2000px;
   text-align: center;
   color: #ccc;
   padding: 10px 0;
-  height: 150px;
+  height: auto;
 }
 
 /* Add Animation */
@@ -174,6 +215,18 @@ const { title } = Astro.props;
   from {transform:scale(0)} 
   to {transform:scale(1)}
 }
+
+@media only screen and (max-width: 768px) {
+  .modal-content {
+    width: 100%;
+    max-width: 95vw;
+  }
+
+  #img01 {
+    max-height: 80vh;
+  }
+}
+
 
 /* The Close Button */
 .close {
@@ -202,24 +255,29 @@ const { title } = Astro.props;
 </style>
 
 <script>
-// Get the modal
-var modal = document.getElementById("myModal");
+document.getElementById('menu-button').addEventListener('click', () => {
+    const menu = document.getElementById('mobile-menu');
+    menu.classList.toggle('hidden');
+});
 
-// Get the image and insert it inside the modal - use its "alt" text as a caption
-var img = document.getElementById("myImg");
-var modalImg = document.getElementById("img01");
-var captionText = document.getElementById("caption");
-img.onclick = function(){
-  modal.style.display = "block";
-  modalImg.src = this.src;
-  captionText.innerHTML = this.alt;
-}
+// Ensure the modal elements exist before adding event listeners
+document.addEventListener('DOMContentLoaded', () => {
+    const modal = document.getElementById("myModal");
+    const img = document.getElementById("myImg");
+    const modalImg = document.getElementById("img01");
+    const captionText = document.getElementById("caption");
+    const span = document.getElementsByClassName("close")[0];
 
-// Get the <span> element that closes the modal
-var span = document.getElementsByClassName("close")[0];
+    if (img && modal && modalImg && captionText && span) {
+        img.onclick = function() {
+            modal.style.display = "block";
+            modalImg.src = this.src;
+            captionText.innerHTML = this.alt;
+        }
 
-// When the user clicks on <span> (x), close the modal
-span.onclick = function() { 
-  modal.style.display = "none";
-}
+        span.onclick = function() {
+            modal.style.display = "none";
+        }
+    }
+});
 </script>

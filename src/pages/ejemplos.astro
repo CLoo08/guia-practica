@@ -1,15 +1,15 @@
 ---
 import Card from '../components/Card.astro';
 import Layout from '../layouts/Layout.astro';
+import Section from '../components/Section.astro';
 ---
 
 <Layout title="Tesis Guía">
 	<div class="max-w-4xl mx-auto">
 		<h1 class="text-center">Ejemplos y Estructuras</h1>
 
-		<div class="space-y-8">
-			<section class="bg-white p-6 rounded-lg shadow-md">
-				<h2>Estructura Básica del Anteproyecto</h2>
+		<div class="space-y-8 mb-8">
+			<Section title="Estructura Básica del Anteproyecto">
 				<div class="ml-6">
 					<h3 class="text-lg font-semibold mt-4">1. Portada</h3>
 					<ul class="list-disc ml-6">
@@ -37,17 +37,22 @@ import Layout from '../layouts/Layout.astro';
 						<li>Objetivos específicos</li>
 					</ul>
 
-					<h3 class="text-lg font-semibold mt-4">5. Marco Teórico</h3>
-					<h3 class="text-lg font-semibold mt-4">6. Metodología</h3>
-					<h3 class="text-lg font-semibold mt-4">7. Cronograma</h3>
-					<h3 class="text-lg font-semibold mt-4">8. Referencias</h3>
+					<h3 class="text-lg font-semibold mt-4">5. Plan de Contenido</h3>
+					<h3 class="text-lg font-semibold mt-4">6. Referencias y Bibliografía (Usar formato APA)</h3>
+					<h3 class="text-lg font-semibold mt-4">7. Cronograma de actividades</h3>
+					<h3 class="text-lg font-semibold mt-4">8. Herramientas de Hardware y Software</h3>
+					<h3 class="text-lg font-semibold mt-4">9. Anexos</h3>
+					<h3 class="text-lg font-semibold mt-4">10. Créditos Oficiales</h3>
+					<h3 class="text-lg font-semibold mt-4">11. Carta de la empresa</h3>
+					<h3 class="text-lg font-semibold mt-4">12. Carta de Autorización</h3>
 				</div>
-			</section>
+			</Section>
+		</div>
 
-			<section class="bg-white p-6 rounded-lg shadow-md" id="introduccion">
-				<h2>¿Cómo redactar una introducción para un anteproyecto?</h2>
-				<div class="ml-6 mt-4">
-					<p>En la introducción se debe explicar la situación actual del sistema o proceso a crear, mejorar o reemplazar, una nueva propuesta, etc. Se explicará en profundidad más adelante. </p>
+		<div class="space-y-8 mb-8">
+			<Section id="introduccion" title="¿Cómo redactar una introducción para un anteproyecto?">
+				<div class="ml-6 mt-4 text-wrap">
+					<p>En la introducción se debe explicar la situación actual del sistema o proceso a crear, mejorar o reemplazar, una nueva propuesta, etc.</p>
 					<ol class="list-decimal ml-6">						
 						<li>
 							<label class="font-medium">Contexto del proyecto</label>: aproximadamente una página.
@@ -111,12 +116,13 @@ import Layout from '../layouts/Layout.astro';
 						</li>
 					</ol>
 				</div>
-			</section>
+			</Section>
+		</div>	
 
-			<section class="bg-white p-6 rounded-lg shadow-md">
-				<h2>¿Cómo redactar un objetivo general?</h2>
+		<div class="space-y-8 mb-8">
+			<Section title="¿Cómo redactar un objetivo general?">
 				<div class="ml-6 mt-4">
-					<p>
+					<p class="text-wrap">
 						El objetivo general es una declaración que describe el propósito general del proyecto.
 						Es importante que sea claro, específico y medible. Debe responder a la pregunta:
 						"¿Qué se espera lograr con el proyecto?". A la hora de redactar un objetivo general, se pueden utilizar
@@ -131,147 +137,235 @@ import Layout from '../layouts/Layout.astro';
 						<svg class="w-8 h-8 text-gray-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 14">
 							<path d="M6 0H2a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3H2a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Zm10 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3h-1a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Z"/>
 						</svg>
-						<p>"La Taxonomía de Bloom es un marco teórico que clasifica los diferentes niveles de aprendizaje y pensamiento en seis categorías jerárquicas.
+						<p class="text-wrap">"La Taxonomía de Bloom es un marco teórico que clasifica los diferentes niveles de aprendizaje y pensamiento en seis categorías jerárquicas.
 						Fue desarrollada por Benjamin Bloom y otros investigadores en 1956 y revisada en 2001 por Anderson y Krathwohl."</p>
 					</blockquote>
 
 					<div class="overflow-x-auto">
-						<table class="min-w-full bg-white border border-gray-200 shadow-sm rounded-lg overflow-hidden table-fixed">
-							<thead>
-							  <tr>
-								<th class="px-6 py-3 text-left text-xs font-medium bg-purple-700 text-white uppercase tracking-wider">
-								  Nivel
-								</th>
-								<th class="px-6 py-3 text-left text-xs font-medium bg-purple-700 text-white uppercase tracking-wider">
-								  Descripción
-								</th>
-								<th class="px-6 py-3 text-left text-xs font-medium bg-purple-700 text-white uppercase tracking-wider">
-								  Verbos clave
-								</th>
-							  </tr>
-							</thead>
-							<tbody class="divide-y divide-gray-200">
-							  <!-- Recordar -->
-							  <tr>
-								<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
-								  1. Recordar
-								</td>
-								<td class="px-6 py-4 text-sm text-gray-500">
-								  Recuperar información relevante de la memoria.
-								</td>
-								<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-								  Recordar, identificar, listar, nombrar, definir, describir.
-								</td>
-							  </tr>
-							  <!-- Entender -->
-							  <tr>
-								<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
-								  2. Entender
-								</td>
-								<td class="px-6 py-4 text-sm text-gray-500">
-								  Comprender el significado de la información.
-								</td>
-								<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-								  Explicar, interpretar, resumir, parafrasear, comparar, clasificar.
-								</td>
-							  </tr>
-							  <!-- Aplicar -->
-							  <tr>
-								<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
-								  3. Aplicar
-								</td>
-								<td class="px-6 py-4 text-sm text-gray-500">
-								  Usar el conocimiento en situaciones nuevas.
-								</td>
-								<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-								  Aplicar, ejecutar, implementar, resolver, usar, demostrar.
-								</td>
-							  </tr>
-							  <!-- Analizar -->
-							  <tr>
-								<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
-								  4. Analizar
-								</td>
-								<td class="px-6 py-4 text-sm text-gray-500">
-								  Descomponer información en partes y entender relaciones.
-								</td>
-								<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-								  Analizar, organizar, diferenciar, comparar, contrastar, estructurar.
-								</td>
-							  </tr>
-							  <!-- Evaluar -->
-							  <tr>
-								<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
-								  5. Evaluar
-								</td>
-								<td class="px-6 py-4 text-sm text-gray-500">
-								  Juzgar el valor de algo basado en criterios y estándares.
-								</td>
-								<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-								  Evaluar, criticar, justificar, argumentar, valorar, juzgar.
-								</td>
-							  </tr>
-							  <!-- Crear -->
-							  <tr>
-								<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
-								  6. Crear
-								</td>
-								<td class="px-6 py-4 text-sm text-gray-500">
-								  Combinar elementos para formar un todo nuevo o proponer soluciones.
-								</td>
-								<td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-								  Crear, diseñar, proponer, formular, planear, construir, desarrollar.
-								</td>
-							  </tr>
-							</tbody>
-						</table>
+						<p class="text-wrap">Existen varias versiones de la Taxonomía de Bloom, cada versión añade nuevos verbos clave, estos solo son algunos de los muchos que existen.</p>
+						<div class="overflow-x-auto">
+							<table class="min-w-full bg-white border border-gray-200 shadow-sm rounded-lg overflow-hidden table-fixed">
+								<thead>
+								  <tr>
+									<th class="px-6 py-3 text-left text-xs font-medium bg-purple-700 text-white uppercase tracking-wider">
+									  Nivel
+									</th>
+									<th class="px-6 py-3 text-left text-xs font-medium bg-purple-700 text-white uppercase tracking-wider">
+									  Descripción
+									</th>
+									<th class="px-6 py-3 text-left text-xs font-medium bg-purple-700 text-white uppercase tracking-wider w-1/3">
+									  Verbos clave
+									</th>
+								  </tr>
+								</thead>
+								<tbody class="divide-y divide-gray-200">
+								  <!-- Recordar -->
+								  <tr>
+									<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
+									  1. Recordar
+									</td>
+									<td class="px-6 py-4 text-sm text-gray-500">
+									  Recuperar información relevante de la memoria.
+									</td>
+									<td class="px-6 py-4 whitespace-normal text-sm text-gray-500">
+									  Recordar, identificar, listar, nombrar, definir, describir.
+									</td>
+								  </tr>
+								  <!-- Entender -->
+								  <tr>
+									<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
+									  2. Entender
+									</td>
+									<td class="px-6 py-4 text-sm text-gray-500">
+									  Comprender el significado de la información.
+									</td>
+									<td class="px-6 py-4 whitespace-normal text-sm text-gray-500">
+									  Explicar, interpretar, resumir, parafrasear, comparar, clasificar.
+									</td>
+								  </tr>
+								  <!-- Aplicar -->
+								  <tr>
+									<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
+									  3. Aplicar
+									</td>
+									<td class="px-6 py-4 text-sm text-gray-500">
+									  Usar el conocimiento en situaciones nuevas.
+									</td>
+									<td class="px-6 py-4 whitespace-normal text-sm text-gray-500">
+									  Aplicar, ejecutar, implementar, resolver, usar, demostrar.
+									</td>
+								  </tr>
+								  <!-- Analizar -->
+								  <tr>
+									<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
+									  4. Analizar
+									</td>
+									<td class="px-6 py-4 text-sm text-gray-500">
+									  Descomponer información en partes y entender relaciones.
+									</td>
+									<td class="px-6 py-4 whitespace-normal text-sm text-gray-500">
+									  Analizar, organizar, diferenciar, comparar, contrastar, estructurar.
+									</td>
+								  </tr>
+								  <!-- Evaluar -->
+								  <tr>
+									<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
+									  5. Evaluar
+									</td>
+									<td class="px-6 py-4 text-sm text-gray-500">
+									  Juzgar el valor de algo basado en criterios y estándares.
+									</td>
+									<td class="px-6 py-4 whitespace-normal text-sm text-gray-500">
+									  Evaluar, criticar, justificar, argumentar, valorar, juzgar.
+									</td>
+								  </tr>
+								  <!-- Crear -->
+								  <tr>
+									<td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
+									  6. Crear
+									</td>
+									<td class="px-6 py-4 text-sm text-gray-500">
+									  Combinar elementos para formar un todo nuevo o proponer soluciones.
+									</td>
+									<td class="px-6 py-4 whitespace-normal text-sm text-gray-500">
+									  Crear, diseñar, proponer, formular, planear, construir, desarrollar.
+									</td>
+								  </tr>
+								</tbody>
+							</table>
+						</div>
 					</div>
 				</div>
-			</section>
+			</Section>
+		</div>	
 
-			<section class="bg-white p-6 rounded-lg shadow-md">
-				<h2>Ejemplo de Objetivo General</h2>
+		<div class="space-y-8 mb-8">
+			<Section title="Ejemplos de Objetivo General">
 				<div class="ml-6 mt-4">
-					<p class="italic">
-						"Desarrollar un sistema de gestión de inventarios para la empresa XYZ que optimice
-						el control de productos y mejore la eficiencia operativa mediante la implementación
-						de tecnologías web modernas."
-					</p>
+					<p>Algunos ejemplos de objetivos generales son:</p>
+					<ul class="list-disc ml-6">
+						<li><label class="text-purple-700 font-semibold">Diseñar</label> una plataforma web para la administración y seguimiento de proyectos en empresas tecnológicas, optimizando la asignación de tareas y recursos.</li>
+						<li><label class="text-purple-700 font-semibold">Desarrollar</label>  un sistema de gestión de inventarios basado en la nube para mejorar la trazabilidad y control de productos en almacenes de grandes empresas.</li>
+						<li><label class="text-purple-700 font-semibold">Implementar</label> una aplicación móvil para la automatización de citas médicas, mejorando la experiencia de los pacientes y la eficiencia en la atención.</li>
+						<li><label class="text-purple-700 font-semibold">Construir</label> una plataforma de e-learning interactiva que facilite el acceso a cursos y materiales educativos mediante inteligencia artificial.</li>
+						<li><label class="text-purple-700 font-semibold">Optimizar</label> el rendimiento de bases de datos en sistemas de información empresariales mediante técnicas avanzadas de indexación y almacenamiento.</li>
+						<li><label class="text-purple-700 font-semibold">Automatizar</label> procesos de pruebas de software mediante herramientas especializadas para garantizar la calidad y estabilidad de aplicaciones web y móviles.</li>
+						<li><label class="text-purple-700 font-semibold">Integrar</label> soluciones de pago electrónico seguras en plataformas de comercio digital para mejorar la experiencia del usuario y la confiabilidad de las transacciones.</li>
+						<li><label class="text-purple-700 font-semibold">Desarrollar</label> un sistema de monitoreo en tiempo real para redes de sensores IoT, permitiendo la supervisión remota de infraestructura crítica.</li>
+						<li><label class="text-purple-700 font-semibold">Implementar</label> un sistema de autenticación biométrica en aplicaciones empresariales para reforzar la seguridad en el acceso a datos sensibles.</li>
+						<li><label class="text-purple-700 font-semibold">Diseñar</label> una arquitectura de nube híbrida que garantice alta disponibilidad y escalabilidad de aplicaciones desarrolladas por empresa.</li>
+						<li><label class="text-purple-700 font-semibold">Diseñar </label> una interfaz de usuario accesible e intuitiva para aplicaciones web, garantizando una experiencia óptima para usuarios con diferentes niveles de habilidad digital.</li>
+						<li><label class="text-purple-700 font-semibold">Documentar</label> los flujos de integración API entre sistemas académicos heredados y nuevas plataformas digitales.</li>
+					</ul>
 				</div>
-			</section>
+			</Section>
 
-			<section class="bg-white p-6 rounded-lg shadow-md">
-				<h2>¿Qué es un objetivo específico?</h2>
+			<Section title="¿Qué es un objetivo específico?">
 				<div class="ml-6 mt-4">
 					<p>
 						Un objetivo específico es una declaración que describe los resultados que se esperan alcanzar para lograr un objetivo general.
 						Se trata de las acciones concretas que se deben llevar a cabo para concretar el objetivo general. 
 					</p>
 				</div>
-			</section>
+			</Section>
 
-			<section class="bg-white p-6 rounded-lg shadow-md">
-				<h2>Ejemplo de Objetivos Específicos</h2>
+			<Section title="Ejemplos de Objetivos Específicos">
 				<div class="ml-6 mt-4">
-					<p>Al igual que en el objetivo general, en los objetivos específicos debemos utilizar la Taxonomía de Bloom para </p>
+					<p>Así como en el objetivo general, en los objetivos específicos podemos aplicar
+						la Taxonomía de Bloom para expresar con precisión la acción que deseamos describir. 
+					</p>
+					<p>Algunos ejemplos de objetivos específicos son:</p>
 					<ul class="list-disc ml-6">
-						<li>Analizar los procesos actuales de gestión de inventarios de la empresa</li>
-						<li>Diseñar una base de datos que soporte las necesidades del sistema</li>
-						<li>Implementar un sistema web con interfaz intuitiva para los usuarios</li>
-						<li>Realizar pruebas de funcionamiento y validación del sistema</li>
+						<li><label class="text-purple-700 font-semibold">Realizar</label> un análisis de requerimientos para identificar las necesidades específicas de las empresas en la gestión de inventarios mediante software automatizado.</li>
+						<li><label class="text-purple-700 font-semibold">Diseñar</label> una arquitectura de sistema escalable que permita la administración eficiente de usuarios y permisos en una aplicación web empresarial.</li>
+						<li><label class="text-purple-700 font-semibold">Implementar</label> un módulo de reportes y análisis de datos que facilite la toma de decisiones estratégicas en la empresa XYZ.</li>
+						<li><label class="text-purple-700 font-semibold">Realizar</label> pruebas de usabilidad y rendimiento para garantizar la calidad y confiabilidad del sistema de gestión de inventarios.</li>
+						<li><label class="text-purple-700 font-semibold">Construir</label> los módulos del sistema para la gestión automatizada de citas en una plataforma de atención al cliente basada en la nube.</li>
+						<li><label class="text-purple-700 font-semibold">Integrar</label> una API de pagos en línea que permita procesar transacciones de manera segura dentro de una aplicación móvil de e-commerce.</li>
+						<li><label class="text-purple-700 font-semibold">Capacitar</label> al personal de la empresa en el uso de la nueva plataforma de gestión de inventarios y brindar soporte técnico durante la fase de implementación.</li>
+						<li><label class="text-purple-700 font-semibold">Documentar</label> la información técnica del software para el sistema de monitoreo y control de dispositivos IoT en entornos industriales.</li>
+						<li><label class="text-purple-700 font-semibold">Optimizar</label> las consultas en bases de datos relacionales mediante la indexación y uso de procedimientos almacenados para mejorar la eficiencia del sistema.</li>
+						<li><label class="text-purple-700 font-semibold">Diseñar</label> una arquitectura de nube híbrida que garantice alta disponibilidad y escalabilidad de aplicaciones desarrolladas por empresa.</li>
+						<li><label class="text-purple-700 font-semibold">Ejecutar</label> pruebas de penetración controladas en sistemas críticos para validar la resistencia frente a ataques externos.</li>
+						<li><label class="text-purple-700 font-semibold">Documentar</label> los flujos de integración API entre sistemas académicos heredados y nuevas plataformas digitales.</li>
+						<li><label class="text-purple-700 font-semibold">Establecer</label> un protocolo de recuperación de desastres que asegure continuidad operativa en servidores críticos ante fallas catastróficas.</li>
 					</ul>
 				</div>
-			</section>
+			</Section>
+		</div>
 
-			<section class="bg-white p-6 rounded-lg shadow-md">
-				<h2>Ejemplo de Cronogramas</h2>
-				<div>
-					<img src="/cronograma-practica.png" alt="Cronograma de actividades" id="myImg" class="mt-4" />
+		<div class="space-y-8 mb-8">
+			<Section title="Plan de Contenido">
+				<div class="ml-6 mt-4">
+					<p>
+						El plan de contenido es una guía que te ayudará a organizar y estructurar tu trabajo de graduación.
+						Este plan muestra la estructura básica que puede tener pero, no quiere decir que no le puedas añadir otras
+						secciones que consideres necesarias para tu trabajo.
+					</p>
+					<p>
+						<div class="contenido text-lg">
+							<div>DEDICATORIA</div>
+							<div>AGRADECIMIENTO</div>
+							<div>ÍNDICE GENERAL</div>
+							<div>ÍNDICE DE TABLAS Y FIGURAS (OPCIONAL)</div>
+							<div>INTRODUCCIÓN</div>
+							<div>RESUMEN (ABSTRACT)</div>
+							<div>1. ANTECEDENTES DE LA EMPRESA</div>
+							<div>2. DESCRIPCIÓN DEL PROYECTO</div>
+							<div class="ml-6">2.1. ANÁLISIS DE LOS REQUERIMIENTOS DEL PROYECTO</div>
+							<div class="ml-12">2.1.1. REQUERIMIENTOS FUNCIONALES</div>
+							<div class="ml-12">2.1.2. REQUERIMIENTOS NO FUNCIONALES</div>
+							<div class="ml-6">2.2. USUARIOS</div>
+							<div class="ml-6">2.3. PRODUCTO</div>
+							<div class="ml-12">2.3.1. DESCRIPCIÓN DEL PRODUCTO</div>
+							<div class="ml-12">2.3.2. CARACTERÍSTICAS DEL PRODUCTO</div>
+							<div>3. DESCRIPCIÓN DE LAS ACTIVIDADES EN LA EMPRESA</div>
+							<div class="ml-6">3.1. INGENIERÍA DE SOFTWARE</div>
+							<div class="ml-12">3.1.1. ANÁLISIS DE NECESIDADES</div>
+							<div class="ml-12">3.1.2. DISEÑO DE SOFTWARE</div>
+							<div>4. RESULTADOS OBTENIDOS EN LA PRÁCTICA</div>
+							<div class="ml-6">4.1. LECCIONES APRENDIDAS</div>
+							<div class="ml-6">4.2. INFORMES MENSUALES</div>
+							<div>CONCLUSIONES</div>
+							<div>RECOMENDACIONES</div>
+						</div>
+					</p>
 				</div>
-			</section>
+			</Section>
+
+			
+			<Section title="Cronograma de Actividades">
+				<div class="ml-6 mt-4">
+					<p>El cronograma de actividades es una herramienta fundamental para la planificación y seguimiento de un proyecto. 
+						Permite organizar las tareas, asignar responsabilidades y establecer fechas límite para cada actividad. 
+						Un cronograma bien diseñado facilita la gestión del tiempo y recursos, evitando retrasos y asegurando el cumplimiento de los objetivos del proyecto.
+					</p>
+					<p>
+						Algunos consejos para elaborar un cronograma de actividades efectivo son:
+					</p>
+					<ul class="list-disc ml-6">
+						<li>Las actividades que se definan en el cronograma tienen que poder asociarse a uno o más objetivos específicos que definiste previamente y viceversa.</li>						
+						<li>Identificar las tareas principales del proyecto y desglosarlas en actividades más pequeñas.</li>
+						<li>Establecer una secuencia lógica de actividades y definir las dependencias entre ellas.</li>												
+
+					</ul>
+					<p class="mt-3">
+						Existen diferentes formas en las que puedes confeccionar un cronograma pero, la forma más usual es usar un Diagrama de Gant. Puedes dividir el diagrama por
+						meses y a su vez cada mes dividirlo en 4 semanas.
+					</p>
+				</div>
+			</Section>
+		</div>	
+
+		<div class="mb-8">
+			<Section title="Ejemplos de Cronogramas">
+				<div>
+					<img src="/imagenes/cronograma-practica.webp" alt="Cronograma de actividades" id="myImg"/>
+				</div>
+			</Section>
 
 			<!-- The Modal -->
-			<div id="myModal" class="modal">
+			<div id="myModal" class="modal space-y-0">
 				<span class="close">&times;</span>
 				<img class="modal-content" id="img01">
 				<div id="caption"></div>
@@ -280,15 +374,50 @@ import Layout from '../layouts/Layout.astro';
 			<div class="container mt-2">
 				<div class="row justify-content-center child-col-sm-12 child-col-6 child-spacing-3">
 				  <div class="col">
-					<div class="zoom-img" data-zoom="2" data-url='/cronograma-practica.png'></div>
+					<div class="zoom-img" data-zoom="2" data-url='/cronograma-practica.webp'></div>
 				  </div>
 				</div>
 			</div>
+		</div>
 
-			<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+		<div class="mb-8">
+			<Section title="Herramientas de Hardware y Software">
+				<div class="ml-6 mt-4">
+					<p>
+						Para redactar esta sección dependerá de la naturaleza de tu proyecto. Cada proyecto tiene requerimientos 
+						específicos de hardware y software que deben ser mencionados en esta sección.
+					</p>
+					<p>
+						<span class="text-purple-700 font-semibold text-lg">Por ejemplo</span>:<br>
+						Si tu proyecto es de desarrollo de software, puedes mencionar los lenguajes de programación que utilizarás, las herramientas de desarrollo, otras tecnologías importantes,
+						el administrador de  base de datos, el editor de código, el sistema de control de versiones, herramientas de organización de equipos, etc.
+					</p>
+				</div>
+			</Section>
+		</div>
+
+		<div class="mb-8">
+			<Section title="Anexos">
+				<div class="ml-6 mt-4">
+					<p>
+						Los anexos son documentos o información adicional que complementan el contenido principal del trabajo de graduación.
+						Cuando se entrega el anteproyecto para dar inicio a la práctica profesional debes incluir: 
+					</p>
+					<ul class="list-disc ml-6">
+						<li>Créditos Oficiales Originales</li>
+						<li>Carta de la Empresa Original</li>
+						<li>Carta de autorización para la práctica profesional dada por la facultad</li>
+					</ul>
+				</div>
+			</Section>
+		</div>
+		
+		<div class="mb-8">
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
 				<Card href="/pasos" title="Pasos a Seguir" description="" icon="M5 13l4 4L19 7" />
 				<Card href="/" title="Inicio" description="" icon="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1z M14 13l1 -2 M8 18v-1a4 4 0 0 0 -4 -4h-1 M10 12l1.5 -3" />
 			</div>
 		</div>
+
 	</div>
 </Layout>
