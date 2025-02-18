@@ -1,0 +1,56 @@
+---
+export async function getStaticPaths() {
+  const pages = [
+    {
+      slug: '',
+      title: 'Tienda de Astro',
+      text: '¡Te damos la bienvenida a la tienda de Astro!',
+    },
+    {
+      slug: 'tips',
+      title: 'Tips y Consejos',
+      text: 'Descubre consejos prácticos para mejorar tu trabajo de graduación.',
+    },
+    {
+      slug: 'pasos',
+      title: 'Pasos a Seguir',
+      text: 'Guía paso a paso para completar tu trabajo de graduación.',
+    },
+    {
+      slug: 'ejemplos',
+      title: 'Ejemplos',
+      text: 'Revisa ejemplos de anteproyectos y estructuras exitosas.',
+    },
+    {
+      slug: 'sugerencias',
+      title: 'Sugerencias',
+      text: 'Revisa ejemplos de anteproyectos y estructuras exitosas.',
+    }
+  ];
+
+  const paths = pages.map(page => ({
+    params: { slug: page.slug ? page.slug.split('/') : [] },
+    props: { title: page.title, text: page.text },
+  }));
+
+  return {
+    paths,
+    fallback: false,
+  };
+}
+
+const { title, text } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title}</title>
+</head>
+<body>
+  <h1>{title}</h1>
+  <p>{text}</p>
+</body>
+</html>

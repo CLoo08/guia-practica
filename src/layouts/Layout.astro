@@ -5,6 +5,7 @@ interface Props {
 
 const { title } = Astro.props;
 const currentPath = Astro.url.pathname;
+const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').slice(0, 3).join('/') : '';
 ---
 
 <!doctype html>
@@ -19,35 +20,60 @@ const currentPath = Astro.url.pathname;
 	</head>
 	<body>
 		<div class="absolute inset-0 -z-10 h-full w-full background-pattern"></div>
-        <header class="bg-gradient-to-r from-purple-700 to-indigo-700 text-white py-4">
+        <header class="bg-[#7a1c79] text-white py-4">
 			<nav class="container mx-auto px-4">
 				<div class="flex items-center justify-center">
 					<div class="flex items-center">
-						<a href="/" class="flex items-center mr-6 relative group">
+						<a href={`${basePath}/`} class="flex items-center mr-6 relative group">
 							<img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
 							<span class="ml-2 font-semibold text-lg">TesisGuía</span>
 						</a>
 						<ul class="hidden md:flex space-x-6">
-							<li><a href="/tips" class={`hover:text-purple-200 ${currentPath === '/tips' ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
-							<li><a href="/pasos" class={`hover:text-purple-200 ${currentPath === '/pasos' ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
-							<li><a href="/ejemplos" class={`hover:text-purple-200 ${currentPath === '/ejemplos' ? 'font-bold' : ''}`}>Ejemplos</a></li>
-							<li><a href="/sugerencias" class={`hover:text-purple-200 ${currentPath === '/sugerencias' ? 'font-bold' : ''}`}>Sugerencias</a></li>
+							<li><a href={`${basePath}/tips`} class={`hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
+							<li><a href={`${basePath}/pasos`} class={`hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
+							<li><a href={`${basePath}/ejemplos`} class={`hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
+							<li><a href={`${basePath}/sugerencias`} class={`hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>
+							<li class="relative">
+								<button id="dropdown-button" class="hover:text-purple-200 focus:outline-none flex items-center">
+									<span id="selected-faculty">Facultad de Sistemas Computacionales</span>
+									<svg id="dropdown-icon" class="ml-1 h-5 w-5 transition-transform transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+									</svg>
+								</button>
+								<ul id="dropdown-menu" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg w-80">
+									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
+									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
+									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
+									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
+									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
+									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
+								</ul>
+							</li>
 						</ul>
 					</div>
-					<div class="md:hidden">
+					<div class="relative md:hidden">
 						<button id="menu-button" class="text-white focus:outline-none">
 							<svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
 								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
 							</svg>
 						</button>
+						<div id="dropdown" class="hidden absolute right-0 mt-2 w-56 bg-white rounded-md shadow-lg z-20">
+							<ul class="py-1 text-gray-700">
+								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 1</a></li>
+								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 2</a></li>
+								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 3</a></li>
+								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 4</a></li>
+								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 5</a></li>
+							</ul>
+						</div>
 					</div>
 				</div>
-				<div id="mobile-menu" class="hidden md:hidden">
+				<div id="mobile-menu" class="hidden md:hidden text-center">
 					<ul class="mt-4 space-y-2">
-						<li><a href="/tips" class={`block text-white hover:text-purple-200 ${currentPath === '/tips' ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
-						<li><a href="/pasos" class={`block text-white hover:text-purple-200 ${currentPath === '/pasos' ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
-						<li><a href="/ejemplos" class={`block text-white hover:text-purple-200 ${currentPath === '/ejemplos' ? 'font-bold' : ''}`}>Ejemplos</a></li>
-						<li><a href="/sugerencias" class={`block text-white hover:text-purple-200 ${currentPath === '/sugerencias' ? 'font-bold' : ''}`}>Sugerencias</a></li>
+						<li><a href={`${basePath}/tips`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
+						<li><a href={`${basePath}/pasos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
+						<li><a href={`${basePath}/ejemplos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
+						<li><a href={`${basePath}/sugerencias`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>
 					</ul>
 				</div>
 			</nav>
@@ -55,7 +81,7 @@ const currentPath = Astro.url.pathname;
 		<main class="container mx-auto px-4 py-4">
 			<slot />
 		</main>
-		<footer class="bg-gray-800 text-white py-2">
+		<footer class="bg-[#7a1c79] text-white py-2">
 			<div class="container mx-auto px-4 text-center">
 				<p>&copy; 2025 TesisGuía</p>
 			</div>
@@ -117,12 +143,12 @@ const currentPath = Astro.url.pathname;
 	}
 
 	::-webkit-scrollbar-thumb {
-		background-color: #760984;
+		background-color: #bdbdbd;
 		border-radius: 20px;
 	}
 
 	::-webkit-scrollbar-thumb:hover {
-		background-color: #61096c;
+		background-color: #5e5e5e;
 	}
 
 	.zoom-img {
@@ -258,6 +284,69 @@ const currentPath = Astro.url.pathname;
 document.getElementById('menu-button').addEventListener('click', () => {
     const menu = document.getElementById('mobile-menu');
     menu.classList.toggle('hidden');
+    const dropdown = document.getElementById('dropdown');
+    dropdown.classList.toggle('hidden');
+});
+
+document.addEventListener('DOMContentLoaded', () => {
+    const dropdownButton = document.getElementById('dropdown-button');
+    const dropdownMenu = document.getElementById('dropdown-menu');
+    const dropdownIcon = document.getElementById('dropdown-icon');
+    const selectedFaculty = document.getElementById('selected-faculty');
+
+    // Set default faculty from localStorage
+    const defaultFaculty = localStorage.getItem('selectedFaculty') || 'Facultad de Sistemas Computacionales';
+    selectedFaculty.textContent = defaultFaculty;
+
+    dropdownButton.addEventListener('click', (event) => {
+        event.stopPropagation();
+        dropdownMenu.classList.toggle('hidden');
+        dropdownIcon.classList.toggle('rotate-180');
+    });
+
+    document.addEventListener('click', (event) => {
+        if (!dropdownMenu.classList.contains('hidden')) {
+            dropdownMenu.classList.add('hidden');
+            dropdownIcon.classList.remove('rotate-180');
+        }
+    });
+
+    dropdownMenu.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const faculty = event.target.getAttribute('data-faculty');
+        if (faculty) {
+            selectedFaculty.textContent = faculty;
+            localStorage.setItem('selectedFaculty', faculty);
+            // Redirect to the index page of the selected faculty
+            const facultySlug = faculty.replace(/ /g, '-').toLowerCase();
+            let redirectPath = '/';
+            switch (facultySlug) {
+                case 'facultad-de-sistemas-computacionales':
+                    redirectPath = '/';
+                    break;
+                case 'facultad-de-ciencias-y-tecnología':
+                    redirectPath = '/facultad/cienciasytecnologia';
+                    break;
+                case 'facultad-de-ingeniería-civil':
+                    redirectPath = '/facultad/civil';
+                    break;
+                case 'facultad-de-ingeniería-eléctrica':
+                    redirectPath = '/facultad/electrica';
+                    break;
+                case 'facultad-de-ingeniería-industrial':
+                    redirectPath = '/facultad/industrial';
+                    break;
+                case 'facultad-de-ingeniería-mecánica':
+                    redirectPath = '/facultad/mecanica';
+                    break;
+                default:
+                    redirectPath = '/';
+            }
+            window.location.href = redirectPath;
+        }
+        dropdownMenu.classList.add('hidden');
+        dropdownIcon.classList.remove('rotate-180');
+    });
 });
 
 // Ensure the modal elements exist before adding event listeners

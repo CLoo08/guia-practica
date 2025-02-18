@@ -1,0 +1,76 @@
+---
+export async function getStaticPaths() {
+  const pages = [
+    {
+      slug: '/',
+      title: 'Guía para Redactar tu Trabajo de Graduación',
+      text: 'Acompañar a los estudiantes de la Universidad Tecnológica de Panamá que eligieron la práctica profesional como trabajo de graduación, guiándolos en la redacción de su anteproyecto. Esta guía les proporciona información clave, consejos prácticos y el apoyo necesario para hacer que su investigación y escritura sean más claras y accesibles.',
+    },
+    {
+      slug: 'tips',
+      title: 'Tips y Consejos',
+      text: 'Descubre consejos prácticos para mejorar tu trabajo de graduación.',
+    },
+    {
+      slug: 'pasos',
+      title: 'Pasos a Seguir',
+      text: 'Guía paso a paso para completar tu trabajo de graduación.',
+    },
+    {
+      slug: 'ejemplos',
+      title: 'Ejemplos',
+      text: 'Revisa ejemplos de anteproyectos y estructuras exitosas.',
+    },
+    {
+      slug: 'sugerencias',
+      title: 'Sugerencias',
+      text: 'Revisa ejemplos de anteproyectos y estructuras exitosas.',
+    }
+  ];
+  return pages.map(({ slug }) => ({
+    params: { slug }
+  }));
+}
+
+const { slug } = Astro.params;
+const pages = [
+  {
+    slug: 'index',
+    title: 'Guía para Redactar tu Trabajo de Graduación',
+    text: 'Acompañar a los estudiantes de la Universidad Tecnológica de Panamá que eligieron la práctica profesional como trabajo de graduación, guiándolos en la redacción de su anteproyecto. Esta guía les proporciona información clave, consejos prácticos y el apoyo necesario para hacer que su investigación y escritura sean más claras y accesibles.',
+  },
+  {
+    slug: 'tips',
+    title: 'Tips y Consejos',
+    text: 'Descubre consejos prácticos para mejorar tu trabajo de graduación.',
+  },
+  {
+    slug: 'pasos',
+    title: 'Pasos a Seguir',
+    text: 'Guía paso a paso para completar tu trabajo de graduación.',
+  },
+  {
+    slug: 'ejemplos',
+    title: 'Ejemplos',
+    text: 'Revisa ejemplos de anteproyectos y estructuras exitosas.',
+  },
+  {
+    slug: 'sugerencias',
+    title: 'Sugerencias',
+    text: 'Revisa ejemplos de anteproyectos y estructuras exitosas.',
+  }
+];
+
+const page = pages.find((page) => page.slug === slug);
+if (!page) return Astro.redirect("/404");
+const { title, text } = page;
+---
+<html>
+<head>
+  <title>{title}</title>
+</head>
+<body>
+  <h1>{title}</h1>
+  <p>{text}</p>
+</body>
+</html>
