@@ -1,0 +1,66 @@
+---
+export interface Props {
+  name: string;
+  image: string;
+  facultad: string;
+  edificio: string;
+  posicion: string;
+  correo: string | null;
+}
+
+const { name, image, facultad, edificio, posicion, correo } = Astro.props;
+const isDefaultImage = image.includes('default_portrait.png');
+---
+
+<div class="card">
+  <div class="card-header">
+    <img src={image} alt={`Imagen de ${name}`} class={`card-img ${isDefaultImage ? '' : 'custom-img'}`} loading="lazy"/>
+  </div>
+  <div class="card-body">
+    <h2 class="card-title">{name}</h2>
+    <p class="card-text"><strong>Facultad:</strong> {facultad}</p>
+    <p class="card-text"><strong>Edificio:</strong> {edificio}</p>
+    <p class="card-text"><strong>Posición:</strong> {posicion}</p>
+    {correo && <p class="card-text"><strong>Correo:</strong> {correo}</p>}
+  </div>
+</div>
+
+<style>
+.card {
+  border-radius: 8px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  border: rgb(235, 235, 235) 1px solid;
+}
+.card-header {
+  flex: 0 0 150px;
+  height: 200px;
+  overflow: hidden;
+}
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  padding: 10px;
+}
+.custom-img {
+  object-fit: fill;
+}
+.card-body {
+  padding: 5px;
+  flex: 1;
+}
+.card-title {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+.card-text {
+  margin-bottom: 4px;
+  font-size: 0.875rem;
+}
+</style>

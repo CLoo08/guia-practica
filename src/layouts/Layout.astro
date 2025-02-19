@@ -15,69 +15,92 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		<meta name="description" content="Guía para redactar trabajos de graduación" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<link rel="icon" type="image/x-icon" href="/imagenes/favicon.ico" />
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 	</head>
 	<body>
 		<div class="absolute inset-0 -z-10 h-full w-full background-pattern"></div>
-        <header class="bg-[#7a1c79] text-white py-4">
-			<nav class="container mx-auto px-4">
-				<div class="flex items-center justify-center">
-					<div class="flex items-center">
-						<a href={`${basePath}/`} class="flex items-center mr-6 relative group">
-							<img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
-							<span class="ml-2 font-semibold text-lg">TesisGuía</span>
-						</a>
-						<ul class="hidden md:flex space-x-6">
-							<li><a href={`${basePath}/tips`} class={`hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
-							<li><a href={`${basePath}/pasos`} class={`hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
-							<li><a href={`${basePath}/ejemplos`} class={`hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
-							<li><a href={`${basePath}/sugerencias`} class={`hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>
-							<li class="relative">
-								<button id="dropdown-button" class="hover:text-purple-200 focus:outline-none flex items-center">
-									<span id="selected-faculty">Facultad de Sistemas Computacionales</span>
-									<svg id="dropdown-icon" class="ml-1 h-5 w-5 transition-transform transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-										<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-									</svg>
-								</button>
-								<ul id="dropdown-menu" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg w-80">
-									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
-									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
-									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
-									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
-									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
-									<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
-								</ul>
-							</li>
-						</ul>
-					</div>
-					<div class="relative md:hidden">
-						<button id="menu-button" class="text-white focus:outline-none">
-							<svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-							</svg>
-						</button>
-						<div id="dropdown" class="hidden absolute right-0 mt-2 w-56 bg-white rounded-md shadow-lg z-20">
-							<ul class="py-1 text-gray-700">
-								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 1</a></li>
-								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 2</a></li>
-								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 3</a></li>
-								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 4</a></li>
-								<li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 5</a></li>
-							</ul>
-						</div>
-					</div>
-				</div>
-				<div id="mobile-menu" class="hidden md:hidden text-center">
-					<ul class="mt-4 space-y-2">
-						<li><a href={`${basePath}/tips`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
-						<li><a href={`${basePath}/pasos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
-						<li><a href={`${basePath}/ejemplos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
-						<li><a href={`${basePath}/sugerencias`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>
-					</ul>
-				</div>
-			</nav>
-		</header>
+      <header class="bg-[#7a1c79] text-white py-4">
+        <nav class="container mx-auto px-4">
+          <div class="flex items-center justify-center">
+            <div class="flex items-center space-x-6"> <!-- Añade space-x-6 para espaciado horizontal -->
+              <a href={`${basePath}/`} class="flex items-center relative group">
+                <img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
+                <span class="ml-2 font-semibold text-lg">TesisGuía</span>
+              </a>
+              <ul class="hidden md:flex space-x-6"> <!-- Añade space-x-6 para espaciado horizontal -->
+                <li><a href={`${basePath}/tips`} class={`hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''} inline-block`}>Tips y Consejos</a></li>
+                <li><a href={`${basePath}/pasos`} class={`hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''} inline-block`}>Pasos a Seguir</a></li>
+                <li><a href={`${basePath}/ejemplos`} class={`hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''} inline-block`}>Ejemplos</a></li>
+                <li><a href={`${basePath}/asesores`} class={`hover:text-purple-200 ${currentPath.endsWith('/asesores') ? 'font-bold' : ''} inline-block`}>Asesores</a></li>
+                <li><a href={`${basePath}/sugerencias`} class={`hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''} inline-block`}>Sugerencias</a></li>
+              </ul>
+              <div class="relative">
+                <button id="dropdown-button" data-tooltip-target="tooltip-light" data-tooltip-style="light" type="button" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[330px]">
+                  <span id="selected-faculty" class="">Facultad de Sistemas Computacionales</span>
+                  <svg id="dropdown-icon" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                  </svg>
+                  <div id="tooltip-light" role="tooltip" class="absolute z-10 invisible inline-block px-3 py-2 text-sm font-medium text-gray-900 bg-white border border-gray-200 rounded-lg shadow-xs opacity-0 tooltip">
+                    Escoge tu facultad
+                    <div class="tooltip-arrow" data-popper-arrow></div>
+                  </div>
+                </button>
+                <ul id="dropdown-menu" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg w-80 justify-start">
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
+                </ul>
+              </div>
+            </div>
+            
+            <div class="relative md:hidden">
+              <button id="menu-button" class="text-white focus:outline-none">
+                <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                </svg>
+              </button>
+              <div id="dropdown" class="hidden absolute right-0 mt-2 w-56 bg-white rounded-md shadow-lg z-20">
+                <ul class="py-1 text-gray-700">
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 1</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 2</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 3</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 4</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 5</a></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div id="mobile-menu" class="hidden md:hidden text-center">
+            <ul class="mt-4 space-y-2 text-left">
+              <li><a href={`${basePath}/tips`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
+              <li><a href={`${basePath}/pasos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
+              <li><a href={`${basePath}/ejemplos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
+              <li><a href={`${basePath}/sugerencias`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>
+              <li class="relative">
+                <button id="dropdown-button-mobile" class="bg-white text-gray-700 p-2 ml-5 rounded hover:text-gray-900 focus:outline-none flex items-center relative group justify-between w-[330px]">
+                  <span id="selected-faculty-mobile" class="">Facultad de Sistemas Computacionales</span><!-- flex-grow -->
+                  <svg id="dropdown-icon-mobile" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                  </svg>
+                </button>
+                <ul id="dropdown-menu-mobile" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg p-0 w-[300px]">
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
+                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </header>
 		<main class="container mx-auto px-4 py-4">
 			<slot />
 		</main>
@@ -253,7 +276,6 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
   }
 }
 
-
 /* The Close Button */
 .close {
   position: absolute;
@@ -277,6 +299,10 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
   .modal-content {
     width: 100%;
   }
+}
+
+#dropdown-menu li a:hover {
+  background-color: #e2e8f0; /* Mejorar el contraste */
 }
 </style>
 

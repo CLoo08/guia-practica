@@ -2,7 +2,7 @@
 export async function getStaticPaths() {
   const pages = [
     {
-      slug: '/',
+      slug: 'index', // Usa 'index' para la página de inicio
       title: 'Guía para Redactar tu Trabajo de Graduación',
       text: 'Acompañar a los estudiantes de la Universidad Tecnológica de Panamá que eligieron la práctica profesional como trabajo de graduación, guiándolos en la redacción de su anteproyecto. Esta guía les proporciona información clave, consejos prácticos y el apoyo necesario para hacer que su investigación y escritura sean más claras y accesibles.',
     },
@@ -25,10 +25,12 @@ export async function getStaticPaths() {
       slug: 'sugerencias',
       title: 'Sugerencias',
       text: 'Revisa ejemplos de anteproyectos y estructuras exitosas.',
-    }
+    },
   ];
+
   return pages.map(({ slug }) => ({
-    params: { slug }
+    params: { slug },
+    props: { slug }, // Pasa el slug como prop para usarlo en el componente
   }));
 }
 
@@ -55,18 +57,28 @@ const pages = [
     text: 'Revisa ejemplos de anteproyectos y estructuras exitosas.',
   },
   {
+    slug: 'asesores',
+    title: 'Asesores de tu facultad', 
+    text: 'Guía paso a paso para completar tu trabajo de graduación.',
+  },
+  {
     slug: 'sugerencias',
     title: 'Sugerencias',
     text: 'Revisa ejemplos de anteproyectos y estructuras exitosas.',
-  }
+  },
 ];
 
 const page = pages.find((page) => page.slug === slug);
 if (!page) return Astro.redirect("/404");
+
 const { title, text } = page;
 ---
-<html>
+
+<!DOCTYPE html>
+<html lang="es">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{title}</title>
 </head>
 <body>
