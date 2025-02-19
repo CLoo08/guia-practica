@@ -9,31 +9,44 @@ interface Props {
 }
 
 const { href, title, body, description, icon, showLinkIcon } = Astro.props;
+// Determine if this card should not have hover effect based on its title
+const noHover = title === "¿Necesitas ayuda?";
 ---
 
-<li class="link-card block">
-	<a href={href} class="full-link">
-		<h2>
-			<svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-				<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={icon} />
-			</svg>
-			{title}
-			{showLinkIcon && (
-                <span class="ml-2">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-link">
-                        <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
-                        <path d="M9 15l6 -6" />
-                        <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
-                        <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
-                    </svg>
-                </span>
-            )}
-		</h2>
-		<p>
-			{description}
-		</p>
-	</a>
+<li class={`link-card ${noHover ? 'no-hover' : ''}`}>
+  {href ? (
+    <a href={href} class="full-link">
+      <h2>
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={icon} />
+        </svg>
+        {title}
+        {showLinkIcon && (
+          <span class="ml-2">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-link">
+              <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+              <path d="M9 15l6 -6" />
+              <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
+              <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
+            </svg>
+          </span>
+        )}
+      </h2>
+      <p>{description}</p>
+    </a>
+  ) : (
+    <div class="full-link">
+      <h2>
+        <svg class="icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d={icon} />
+        </svg>
+        {title}
+      </h2>
+      <p>{description}</p>
+    </div>
+  )}
 </li>
+
 <style>
 	.link-card {
 		list-style: none;
@@ -43,12 +56,17 @@ const { href, title, body, description, icon, showLinkIcon } = Astro.props;
 		border-radius: 0.5rem;
 		box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 		transition: box-shadow 0.3s ease-in-out, transform 0.3s ease-in-out;
-		overflow: hidden;
 	}
 
+	/* Regular hover effect for cards */
 	.link-card:hover {
 		box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
 		transform: scale(1.05);
+	}
+	/* For cards with no-hover class (help card), disable scaling and keep default box-shadow */
+	.link-card.no-hover:hover {
+		transform: none;
+		box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 	}
 	
 	.full-link {

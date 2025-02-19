@@ -1,9 +1,11 @@
 ---
+// Define the Props interface and extract the title from props
 interface Props {
 	title: string;
 }
 
 const { title } = Astro.props;
+// Determine the current URL and set a base path if under /facultad/
 const currentPath = Astro.url.pathname;
 const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').slice(0, 3).join('/') : '';
 ---
@@ -12,42 +14,51 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 <html lang="es">
 	<head>
 		<meta charset="UTF-8" />
+		<!-- Description for search engines -->
 		<meta name="description" content="Guía para redactar trabajos de graduación" />
+		<!-- Responsive viewport -->
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<!-- Favicon -->
 		<link rel="icon" type="image/x-icon" href="/imagenes/favicon.ico" />
+		<!-- Flowbite script for UI components (if used) -->
     <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 	</head>
 	<body>
+		<!-- Background pattern positioned behind the content -->
 		<div class="absolute inset-0 -z-10 h-full w-full background-pattern"></div>
       <header class="bg-[#7a1c79] text-white py-4">
+        <!-- Main navigation container -->
         <nav class="container mx-auto px-4">
-          <div class="flex items-center justify-between lg:items-center">
-            <div class="flex items-center space-x-6"> <!-- Añade space-x-6 para espaciado horizontal -->
+          <!-- Header top section with logo, nav items, and dropdown -->
+          <div class="flex items-center justify-between">
+            <div class="flex items-center space-x-6">
+              <!-- Logo with link to basePath/home -->
               <a href={`${basePath}/`} class="flex items-center relative group">
                 <img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
                 <span class="ml-2 font-semibold text-lg">TesisGuía</span>
               </a>
-              <ul class="hidden lg:flex space-x-6"> <!-- Añade space-x-6 para espaciado horizontal -->
+              <!-- Desktop navigation items visible on large screens -->
+              <ul class="hidden md:flex space-x-6">
                 <li><a href={`${basePath}/tips`} class={`hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''} inline-block`}>Tips y Consejos</a></li>
                 <li><a href={`${basePath}/pasos`} class={`hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''} inline-block`}>Pasos a Seguir</a></li>
                 <li><a href={`${basePath}/ejemplos`} class={`hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''} inline-block`}>Ejemplos</a></li>
                 <li><a href={`${basePath}/asesores`} class={`hover:text-purple-200 ${currentPath.endsWith('/asesores') ? 'font-bold' : ''} inline-block`}>Asesores</a></li>
                 <li><a href={`${basePath}/sugerencias`} class={`hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''} inline-block`}>Sugerencias</a></li>
               </ul>
-              <!-- Show dropdown only on desktop -->
-              <div class="hidden lg:block relative">
-                <button id="dropdown-button" data-tooltip-target="tooltip-light" data-tooltip-style="light" type="button" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[330px]">
+              <!-- Desktop faculty dropdown (only shown in desktop) -->
+              <div class="hidden md:block relative">
+                <!-- Dropdown button to select a faculty -->
+                <button id="dropdown-button" type="button" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[330px]">
+                  <!-- Display the selected faculty -->
                   <span id="selected-faculty" class="">Facultad de Sistemas Computacionales</span>
+                  <!-- Arrow icon toggled on dropdown open/close -->
                   <svg id="dropdown-icon" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                   </svg>
-                  <div id="tooltip-light" role="tooltip" class="absolute z-10 invisible inline-block px-3 py-2 text-sm font-medium text-gray-900 bg-white border border-gray-200 rounded-lg shadow-xs opacity-0 tooltip">
-                    Escoge tu facultad
-                    <div class="tooltip-arrow" data-popper-arrow></div>
-                  </div>
                 </button>
+                <!-- Dropdown menu hidden by default -->
                 <ul id="dropdown-menu" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg w-80 justify-start">
                   <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
                   <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
@@ -59,25 +70,26 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
               </div>
             </div>
             
-            <div class="relative lg:hidden">
-              <button id="menu-button" class="text-white focus:outline-none">
+            <!-- Mobile menu button (visible for md screens and below) -->
+            <div class="relative md:hidden">
+              <button id="menu-button" class="text-white focus:outline-none" aria-label="Menú de navegación móvil">
                 <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
                 </svg>
               </button>
             </div>
           </div>
-          <!-- Remove mobile dropdown; include only standard menu items -->
-          <div id="mobile-menu" class="hidden lg:hidden text-center">
+          <!-- Mobile menu items (excluding dropdown) -->
+          <div id="mobile-menu" class="hidden md:hidden text-center">
             <ul class="mt-4 space-y-2 text-left">
               <li><a href={`${basePath}/tips`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
               <li><a href={`${basePath}/pasos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
               <li><a href={`${basePath}/ejemplos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
               <li><a href={`${basePath}/sugerencias`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>
-              <!-- Removed selectedFaculty usage; using fallback text -->
+              <!-- Fallback text to show faculty in mobile -->
               <li><a href="#" class="block text-white hover:text-purple-200">Facultad: Sistemas Computacionales</a></li>
             </ul>
-            <!-- Mobile dropdown: adjust button width for small screens -->
+            <!-- Mobile dropdown to select faculty, adjusted size for small screens -->
             <div class="mt-4">
               <button id="dropdown-button-mobile" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[250px] lg:w-[330px] mx-auto">
                 <span id="selected-faculty-mobile" class="">Facultad de Sistemas Computacionales</span>
@@ -97,6 +109,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
           </div>
         </nav>
       </header>
+		<!-- Main content of the page -->
 		<main class="container mx-auto px-4 py-4">
 			<slot />
 		</main>
@@ -107,17 +120,13 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		</footer>
 	</body>
 </html>
+<!-- Global styles and custom scrollbar definitions -->
 <style is:global>
 	:root {
 		--accent: 136, 58, 234;
 		--accent-light: 224, 204, 250;
 		--accent-dark: 49, 10, 101;
-		--accent-gradient: linear-gradient(
-			45deg,
-			rgb(var(--accent)),
-			rgb(var(--accent-light)) 30%,
-			white 60%
-		);
+		--accent-gradient: linear-gradient(45deg, rgb(var(--accent)), rgb(var(--accent-light)) 30%, white 60%);
 	}
 	html {
 		font-family: system-ui, sans-serif;
@@ -151,214 +160,198 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		line-height: 1.6;
 		margin-bottom: 1rem;
 	}
-
 	/* Custom scrollbar styles */
 	::-webkit-scrollbar {
 		width: 7px;
 	}
-
 	::-webkit-scrollbar-track {
 		background: transparent;
 	}
-
 	::-webkit-scrollbar-thumb {
 		background-color: #bdbdbd;
 		border-radius: 20px;
 	}
-
 	::-webkit-scrollbar-thumb:hover {
 		background-color: #5e5e5e;
 	}
-
+	/* Zoom image styles */
 	.zoom-img {
-	cursor: pointer;
-	overflow: hidden;
-	-webkit-user-select: none;
-	-moz-user-select: none;
-	-ms-user-select: none;
-	user-select: none;
-	img {
-    position: relative;
-    pointer-events: none;
-    width: 100%;
-		max-width: inherit;
-		height: auto;
-		-o-object-fit: cover;
-		object-fit: cover;
-		-o-object-position: center center; 
-		object-position: center center;
-		-webkit-transition: .3s cubic-bezier(.1,.3,.1,1) 0s;		-o-transition: .3s cubic-bezier(.1,.3,.1,1) 0s;		transition: .3s cubic-bezier(.1,.3,.1,1) 0s;
+		cursor: pointer;
+		overflow: hidden;
+		-webkit-user-select: none;
+		-moz-user-select: none;
+		-ms-user-select: none;
+		user-select: none;
+		img {
+			position: relative;
+			pointer-events: none;
+			width: 100%;
+			max-width: inherit;
+			height: auto;
+			object-fit: cover;
+			object-position: center center;
+			transition: .3s cubic-bezier(.1,.3,.1,1);
+		}
 	}
-}
-
-#myImg {
-  border-radius: 5px;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-#myImg:hover {opacity: 0.7;}
-
-/* The Modal (background) */
-.modal {
-  display: none; /* Hidden by default */
-  position: fixed; /* Stay in place */
-  z-index: 1; /* Sit on top */
-  padding-top: 20px; /* Location of the box */
-  left: 0;
-  top: 0;
-  width: 100%; /* Full width */
-  height: 100%; /* Full height */
-  overflow: auto; /* Enable scroll if needed */
-  background-color: rgb(0,0,0); /* Fallback color */
-  background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
-}
-
-/* Modal Content (image) */
-.modal-content {
-  margin: auto;
-  display: block;
-  width: 95%; /* Aumentado para que la imagen sea más grande */
-  max-width: 1200px; /* Aumentado el tamaño máximo */
-  height: auto; /* Mantiene la proporción */
-}
-
-/* Permitir que la imagen crezca más */
-#img01 {
-  width: 100%;
-  height: auto;
-  max-height: 90vh; /* No más alto que el viewport */
-  object-fit: contain; /* Evita cortes */
-}
-
-/* Caption of Modal Image */
-#caption {
-  margin: auto;
-  display: block;
-  width: 100%;
-  max-width: 2000px;
-  text-align: center;
-  color: #ccc;
-  padding: 10px 0;
-  height: auto;
-}
-
-/* Add Animation */
-.modal-content, #caption {  
-  -webkit-animation-name: zoom;
-  -webkit-animation-duration: 0.6s;
-  animation-name: zoom;
-  animation-duration: 0.6s;
-}
-
-@-webkit-keyframes zoom {
-  from {-webkit-transform:scale(0)} 
-  to {-webkit-transform:scale(1)}
-}
-
-@keyframes zoom {
-  from {transform:scale(0)} 
-  to {transform:scale(1)}
-}
-
-@media only screen and (max-width: 768px) {
-  .modal-content {
-    width: 100%;
-    max-width: 95vw;
-  }
-
-  #img01 {
-    max-height: 80vh;
-  }
-}
-
-/* The Close Button */
-.close {
-  position: absolute;
-  top: 15px;
-  right: 35px;
-  color: #f1f1f1;
-  font-size: 40px;
-  font-weight: bold;
-  transition: 0.3s;
-}
-
-.close:hover,
-.close:focus {
-  color: #bbb;
-  text-decoration: none;
-  cursor: pointer;
-}
-
-/* 100% Image Width on Smaller Screens */
-@media only screen and (max-width: 1200px){
-  .modal-content {
-    width: 100%;
-  }
-}
-
-#dropdown-menu li a:hover {
-  background-color: #e2e8f0; /* Mejorar el contraste */
-}
+	#myImg {
+		border-radius: 5px;
+		cursor: pointer;
+		transition: 0.3s;
+	}
+	#myImg:hover { opacity: 0.7; }
+	/* Modal styles for image zoom */
+	.modal {
+		display: none;
+		position: fixed;
+		z-index: 1;
+		padding-top: 20px;
+		left: 0;
+		top: 0;
+		width: 100%;
+		height: 100%;
+		overflow: auto;
+		background-color: rgba(0,0,0,0.9);
+	}
+	.modal-content {
+		margin: auto;
+		display: block;
+		width: 95%;
+		max-width: 1200px;
+		height: auto;
+	}
+	#img01 {
+		width: 100%;
+		height: auto;
+		max-height: 90vh;
+		object-fit: contain;
+	}
+	#caption {
+		margin: auto;
+		display: block;
+		width: 100%;
+		max-width: 2000px;
+		text-align: center;
+		color: #ccc;
+		padding: 10px 0;
+		height: auto;
+	}
+	.modal-content, #caption {  
+		animation-name: zoom;
+		animation-duration: 0.6s;
+	}
+	@keyframes zoom {
+		from { transform: scale(0); } 
+		to { transform: scale(1); }
+	}
+	@media only screen and (max-width: 768px) {
+		.modal-content {
+			width: 100%;
+			max-width: 95vw;
+		}
+		#img01 {
+			max-height: 80vh;
+		}
+	}
+	.close {
+		position: absolute;
+		top: 15px;
+		right: 35px;
+		color: #f1f1f1;
+		font-size: 40px;
+		font-weight: bold;
+		transition: 0.3s;
+	}
+	.close:hover,
+	.close:focus {
+		color: #bbb;
+		text-decoration: none;
+		cursor: pointer;
+	}
+	@media only screen and (max-width: 1200px) {
+		.modal-content {
+			width: 100%;
+		}
+	}
+	#dropdown-menu li a:hover {
+		background-color: #e2e8f0;
+	}
 </style>
-
+<!--
+  JavaScript section:
+  - Handles mobile menu toggle,
+  - Dropdown toggling for both desktop and mobile,
+  - Sets and gets faculty from localStorage,
+  - Handles redirect based on the selected faculty.
+-->
 <script>
-// Get the modal
-var modal = document.getElementById("myModal");
-
-// Get the image and insert it inside the modal - use its "alt" text as a caption
-var img = document.getElementById("myImg");
-var modalImg = document.getElementById("img01");
-var captionText = document.getElementById("caption");
-img.onclick = function(){
-  modal.style.display = "block";
-  modalImg.src = this.src;
-  captionText.innerHTML = this.alt;
-}
-
-// Get the <span> element that closes the modal
-var span = document.getElementsByClassName("close")[0];
-
-// When the user clicks on <span> (x), close the modal
-span.onclick = function() { 
-  modal.style.display = "none";
-}
-
-document.getElementById('menu-button').addEventListener('click', () => {
-    const menu = document.getElementById('mobile-menu');
-    menu.classList.toggle('hidden');
-});
-
+// Ensure the DOM is fully loaded before attaching event listeners
 document.addEventListener('DOMContentLoaded', () => {
+    const menuButton = document.getElementById('menu-button');
+    if (menuButton) {
+        menuButton.addEventListener('click', () => {
+            const menu = document.getElementById('mobile-menu');
+            if (menu) menu.classList.toggle('hidden');
+        });
+    }
+    
+    const dropdownButton = document.getElementById('dropdown-button');
+    const dropdownMenu = document.getElementById('dropdown-menu');
+    const dropdownIcon = document.getElementById('dropdown-icon');
+    if (dropdownButton && dropdownMenu && dropdownIcon) {
+        // Set dropdown behavior on desktop
+        dropdownButton.addEventListener('click', (event) => {
+            event.stopPropagation();
+            dropdownMenu.classList.toggle('hidden');
+            dropdownIcon.classList.toggle('rotate-180');
+        });
+    }
+
+    const dropdownButtonMobile = document.getElementById('dropdown-button-mobile');
+    const dropdownMenuMobile = document.getElementById('dropdown-menu-mobile');
+    const dropdownIconMobile = document.getElementById('dropdown-icon-mobile');
+    if (dropdownButtonMobile && dropdownMenuMobile && dropdownIconMobile) {
+        // Set dropdown behavior on mobile
+        dropdownButtonMobile.addEventListener('click', (event) => {
+            event.stopPropagation();
+            dropdownMenuMobile.classList.toggle('hidden');
+            dropdownIconMobile.classList.toggle('rotate-180');
+        });
+    }
+    
+    // Add additional null-checks as needed for other queries...
+
+    // Desktop dropdown elements
     const dropdownButton = document.getElementById('dropdown-button');
     const dropdownMenu = document.getElementById('dropdown-menu');
     const dropdownIcon = document.getElementById('dropdown-icon');
     const selectedFaculty = document.getElementById('selected-faculty');
 
-    // Set default faculty from localStorage
+    // Set default faculty from localStorage or use fallback
     const defaultFaculty = localStorage.getItem('selectedFaculty') || 'Facultad de Sistemas Computacionales';
     selectedFaculty.textContent = defaultFaculty;
 
+    // Toggle desktop dropdown on button click
     dropdownButton.addEventListener('click', (event) => {
         event.stopPropagation();
         dropdownMenu.classList.toggle('hidden');
         dropdownIcon.classList.toggle('rotate-180');
     });
 
-    document.addEventListener('click', (event) => {
+    // Hide the desktop dropdown when clicking outside
+    document.addEventListener('click', () => {
         if (!dropdownMenu.classList.contains('hidden')) {
             dropdownMenu.classList.add('hidden');
             dropdownIcon.classList.remove('rotate-180');
         }
     });
 
+    // When a dropdown menu item is clicked, save selection and redirect
     dropdownMenu.addEventListener('click', (event) => {
         event.stopPropagation();
         const faculty = event.target.getAttribute('data-faculty');
         if (faculty) {
             selectedFaculty.textContent = faculty;
             localStorage.setItem('selectedFaculty', faculty);
-            // Redirect to the index page of the selected faculty
             const facultySlug = faculty.replace(/ /g, '-').toLowerCase();
             let redirectPath = '/';
             switch (facultySlug) {
@@ -389,34 +382,37 @@ document.addEventListener('DOMContentLoaded', () => {
         dropdownIcon.classList.remove('rotate-180');
     });
 
+    // Mobile dropdown elements
     const dropdownButtonMobile = document.getElementById('dropdown-button-mobile');
     const dropdownMenuMobile = document.getElementById('dropdown-menu-mobile');
     const dropdownIconMobile = document.getElementById('dropdown-icon-mobile');
     const selectedFacultyMobile = document.getElementById('selected-faculty-mobile');
 
-    // Set default faculty from localStorage for mobile
+    // Set default faculty for mobile from localStorage
     selectedFacultyMobile.textContent = defaultFaculty;
 
+    // Toggle mobile dropdown on button click
     dropdownButtonMobile.addEventListener('click', (event) => {
         event.stopPropagation();
         dropdownMenuMobile.classList.toggle('hidden');
         dropdownIconMobile.classList.toggle('rotate-180');
     });
 
-    document.addEventListener('click', (event) => {
+    // Hide the mobile dropdown when clicking outside
+    document.addEventListener('click', () => {
         if (!dropdownMenuMobile.classList.contains('hidden')) {
             dropdownMenuMobile.classList.add('hidden');
             dropdownIconMobile.classList.remove('rotate-180');
         }
     });
 
+    // Handle mobile dropdown selection and redirect
     dropdownMenuMobile.addEventListener('click', (event) => {
         event.stopPropagation();
         const faculty = event.target.getAttribute('data-faculty');
         if (faculty) {
             selectedFacultyMobile.textContent = faculty;
             localStorage.setItem('selectedFaculty', faculty);
-            // Redirect to the index page of the selected faculty
             const facultySlug = faculty.replace(/ /g, '-').toLowerCase();
             let redirectPath = '/';
             switch (facultySlug) {
