@@ -273,21 +273,25 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		#img01 {
 			max-height: 80vh;
 		}
-	}
-	.close {
-		position: absolute;
-		top: 15px;
-		right: 35px;
-		color: #f1f1f1;
-		font-size: 40px;
-		font-weight: bold;
-		transition: 0.3s;
-	}
-	.close:hover,
-	.close:focus {
-		color: #bbb;
-		text-decoration: none;
-		cursor: pointer;
+		/* Reduce dropdown width and font size on screens 768px and below */
+		#dropdown-menu {
+			width: 80% !important;
+			font-size: 0.75rem !important;
+		}
+		#dropdown-menu li a {
+			padding: 0.5rem 0.75rem !important;
+		}
+		#dropdown-menu-mobile {
+			width: 90% !important;
+			font-size: 0.75rem !important;
+		}
+		#dropdown-menu-mobile li a {
+			padding: 0.5rem 0.75rem !important;
+		}
+		#dropdown-button {
+			width: 200px !important;
+			font-size: 0.875rem !important;
+		}
 	}
 	@media only screen and (max-width: 1200px) {
 		.modal-content {
@@ -296,6 +300,11 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 	}
 	#dropdown-menu li a:hover {
 		background-color: #e2e8f0;
+	}
+	@media (max-width: 425px) {
+		main section {
+			margin-top: 1rem;
+		}
 	}
 </style>
 <!--

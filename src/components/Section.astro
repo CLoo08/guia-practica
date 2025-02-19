@@ -2,8 +2,19 @@
 const { id, title, imageUrl, imageAlt } = Astro.props;
 ---
 
-<section id={id} class="bg-white p-6 rounded-lg shadow-md">
+<section id={id} class="section bg-white p-6 rounded-lg shadow-md">
   <h2>{title}</h2>
   {imageUrl && <img src={imageUrl} alt={imageAlt} class="my-4 mx-auto" />}
   <slot /> <!-- Aquí se insertará el contenido HTML que pases al componente -->
 </section>
+
+<style>
+  .section {
+    /* ...existing styles... */
+  }
+  @media only screen and (max-width: 425px) {
+    .section {
+      margin-top: 3rem; /* Adjust this value as needed */
+    }
+  }
+</style>
