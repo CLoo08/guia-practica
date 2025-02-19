@@ -23,20 +23,21 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		<div class="absolute inset-0 -z-10 h-full w-full background-pattern"></div>
       <header class="bg-[#7a1c79] text-white py-4">
         <nav class="container mx-auto px-4">
-          <div class="flex items-center justify-center">
+          <div class="flex items-center justify-between lg:items-center">
             <div class="flex items-center space-x-6"> <!-- Añade space-x-6 para espaciado horizontal -->
               <a href={`${basePath}/`} class="flex items-center relative group">
                 <img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
                 <span class="ml-2 font-semibold text-lg">TesisGuía</span>
               </a>
-              <ul class="hidden md:flex space-x-6"> <!-- Añade space-x-6 para espaciado horizontal -->
+              <ul class="hidden lg:flex space-x-6"> <!-- Añade space-x-6 para espaciado horizontal -->
                 <li><a href={`${basePath}/tips`} class={`hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''} inline-block`}>Tips y Consejos</a></li>
                 <li><a href={`${basePath}/pasos`} class={`hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''} inline-block`}>Pasos a Seguir</a></li>
                 <li><a href={`${basePath}/ejemplos`} class={`hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''} inline-block`}>Ejemplos</a></li>
                 <li><a href={`${basePath}/asesores`} class={`hover:text-purple-200 ${currentPath.endsWith('/asesores') ? 'font-bold' : ''} inline-block`}>Asesores</a></li>
                 <li><a href={`${basePath}/sugerencias`} class={`hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''} inline-block`}>Sugerencias</a></li>
               </ul>
-              <div class="relative">
+              <!-- Show dropdown only on desktop -->
+              <div class="hidden lg:block relative">
                 <button id="dropdown-button" data-tooltip-target="tooltip-light" data-tooltip-style="light" type="button" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[330px]">
                   <span id="selected-faculty" class="">Facultad de Sistemas Computacionales</span>
                   <svg id="dropdown-icon" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -58,46 +59,41 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
               </div>
             </div>
             
-            <div class="relative md:hidden">
+            <div class="relative lg:hidden">
               <button id="menu-button" class="text-white focus:outline-none">
                 <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
                 </svg>
               </button>
-              <div id="dropdown" class="hidden absolute right-0 mt-2 w-56 bg-white rounded-md shadow-lg z-20">
-                <ul class="py-1 text-gray-700">
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 1</a></li>
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 2</a></li>
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 3</a></li>
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 4</a></li>
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100">Opción 5</a></li>
-                </ul>
-              </div>
             </div>
           </div>
-          <div id="mobile-menu" class="hidden md:hidden text-center">
+          <!-- Remove mobile dropdown; include only standard menu items -->
+          <div id="mobile-menu" class="hidden lg:hidden text-center">
             <ul class="mt-4 space-y-2 text-left">
               <li><a href={`${basePath}/tips`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
               <li><a href={`${basePath}/pasos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
               <li><a href={`${basePath}/ejemplos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
               <li><a href={`${basePath}/sugerencias`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>
-              <li class="relative">
-                <button id="dropdown-button-mobile" class="bg-white text-gray-700 p-2 ml-5 rounded hover:text-gray-900 focus:outline-none flex items-center relative group justify-between w-[330px]">
-                  <span id="selected-faculty-mobile" class="">Facultad de Sistemas Computacionales</span><!-- flex-grow -->
-                  <svg id="dropdown-icon-mobile" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-                  </svg>
-                </button>
-                <ul id="dropdown-menu-mobile" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg p-0 w-[300px]">
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
-                  <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
-                </ul>
-              </li>
+              <!-- Removed selectedFaculty usage; using fallback text -->
+              <li><a href="#" class="block text-white hover:text-purple-200">Facultad: Sistemas Computacionales</a></li>
             </ul>
+            <!-- Mobile dropdown: adjust button width for small screens -->
+            <div class="mt-4">
+              <button id="dropdown-button-mobile" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[250px] lg:w-[330px] mx-auto">
+                <span id="selected-faculty-mobile" class="">Facultad de Sistemas Computacionales</span>
+                <svg id="dropdown-icon-mobile" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </button>
+              <ul id="dropdown-menu-mobile" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg p-0 w-[250px] lg:w-[300px] mx-auto">
+                <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
+                <li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
+              </ul>
+            </div>
           </div>
         </nav>
       </header>
@@ -307,11 +303,30 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 </style>
 
 <script>
+// Get the modal
+var modal = document.getElementById("myModal");
+
+// Get the image and insert it inside the modal - use its "alt" text as a caption
+var img = document.getElementById("myImg");
+var modalImg = document.getElementById("img01");
+var captionText = document.getElementById("caption");
+img.onclick = function(){
+  modal.style.display = "block";
+  modalImg.src = this.src;
+  captionText.innerHTML = this.alt;
+}
+
+// Get the <span> element that closes the modal
+var span = document.getElementsByClassName("close")[0];
+
+// When the user clicks on <span> (x), close the modal
+span.onclick = function() { 
+  modal.style.display = "none";
+}
+
 document.getElementById('menu-button').addEventListener('click', () => {
     const menu = document.getElementById('mobile-menu');
     menu.classList.toggle('hidden');
-    const dropdown = document.getElementById('dropdown');
-    dropdown.classList.toggle('hidden');
 });
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -373,26 +388,63 @@ document.addEventListener('DOMContentLoaded', () => {
         dropdownMenu.classList.add('hidden');
         dropdownIcon.classList.remove('rotate-180');
     });
-});
 
-// Ensure the modal elements exist before adding event listeners
-document.addEventListener('DOMContentLoaded', () => {
-    const modal = document.getElementById("myModal");
-    const img = document.getElementById("myImg");
-    const modalImg = document.getElementById("img01");
-    const captionText = document.getElementById("caption");
-    const span = document.getElementsByClassName("close")[0];
+    const dropdownButtonMobile = document.getElementById('dropdown-button-mobile');
+    const dropdownMenuMobile = document.getElementById('dropdown-menu-mobile');
+    const dropdownIconMobile = document.getElementById('dropdown-icon-mobile');
+    const selectedFacultyMobile = document.getElementById('selected-faculty-mobile');
 
-    if (img && modal && modalImg && captionText && span) {
-        img.onclick = function() {
-            modal.style.display = "block";
-            modalImg.src = this.src;
-            captionText.innerHTML = this.alt;
+    // Set default faculty from localStorage for mobile
+    selectedFacultyMobile.textContent = defaultFaculty;
+
+    dropdownButtonMobile.addEventListener('click', (event) => {
+        event.stopPropagation();
+        dropdownMenuMobile.classList.toggle('hidden');
+        dropdownIconMobile.classList.toggle('rotate-180');
+    });
+
+    document.addEventListener('click', (event) => {
+        if (!dropdownMenuMobile.classList.contains('hidden')) {
+            dropdownMenuMobile.classList.add('hidden');
+            dropdownIconMobile.classList.remove('rotate-180');
         }
+    });
 
-        span.onclick = function() {
-            modal.style.display = "none";
+    dropdownMenuMobile.addEventListener('click', (event) => {
+        event.stopPropagation();
+        const faculty = event.target.getAttribute('data-faculty');
+        if (faculty) {
+            selectedFacultyMobile.textContent = faculty;
+            localStorage.setItem('selectedFaculty', faculty);
+            // Redirect to the index page of the selected faculty
+            const facultySlug = faculty.replace(/ /g, '-').toLowerCase();
+            let redirectPath = '/';
+            switch (facultySlug) {
+                case 'facultad-de-sistemas-computacionales':
+                    redirectPath = '/';
+                    break;
+                case 'facultad-de-ciencias-y-tecnología':
+                    redirectPath = '/facultad/cienciasytecnologia';
+                    break;
+                case 'facultad-de-ingeniería-civil':
+                    redirectPath = '/facultad/civil';
+                    break;
+                case 'facultad-de-ingeniería-eléctrica':
+                    redirectPath = '/facultad/electrica';
+                    break;
+                case 'facultad-de-ingeniería-industrial':
+                    redirectPath = '/facultad/industrial';
+                    break;
+                case 'facultad-de-ingeniería-mecánica':
+                    redirectPath = '/facultad/mecanica';
+                    break;
+                default:
+                    redirectPath = '/';
+            }
+            window.location.href = redirectPath;
         }
-    }
+        dropdownMenuMobile.classList.add('hidden');
+        dropdownIconMobile.classList.remove('rotate-180');
+    });
 });
 </script>
