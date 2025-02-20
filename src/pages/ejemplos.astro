@@ -2,14 +2,35 @@
 import Card from '../components/Card.astro';
 import Layout from '../layouts/Layout.astro';
 import Section from '../components/Section.astro';
+import Modal from '../components/Modal.astro';
+import IndexNav from '../components/IndexNav.astro';
+
+const navItems = [
+  { href: "#estructura-basica", text: "Estructura Básica del Anteproyecto" },
+  { href: "#introduccion", text: "¿Cómo redactar una introducción para un anteproyecto?" },
+  { href: "#objetivo-general", text: "¿Cómo redactar un objetivo general?" },
+  { href: "#objetivos-especificos", text: "¿Qué es un objetivo específico?" },
+  { href: "#ejemplos-objetivos-especificos", text: "Ejemplos de Objetivos Específicos" },
+  { href: "#plan-contenido", text: "Plan de Contenido" },
+  { href: "#cronograma-actividades", text: "Cronograma de Actividades" },
+  { href: "#ejemplos-cronogramas", text: "Ejemplos de Cronogramas" },
+  { href: "#herramientas-hardware-software", text: "Herramientas de Hardware y Software" },
+  { href: "#anexos", text: "Anexos" }
+];
 ---
 
 <Layout title="Tesis Guía">
 	<div class="max-w-4xl mx-auto">
 		<h1 class="text-center">Ejemplos y Estructuras</h1>
-
-		<div class="space-y-8 mb-8">
-			<Section title="Estructura Básica del Anteproyecto">
+	</div>
+	
+	<div class="max-w-8xl mx-auto flex flex-col md:flex-row">
+        <aside class="w-full md:w-1/3 pr-4">
+            <IndexNav items={navItems} />
+        </aside>
+        
+        <div class="w-full md:w-3/4 space-y-8 mb-8">
+			<Section id="estructura-basica" title="Estructura Básica del Anteproyecto">
 				<div class="ml-6">
 					<h3 class="text-lg font-semibold mt-4">1. Portada</h3>
 					<ul class="list-disc ml-6">
@@ -47,9 +68,7 @@ import Section from '../components/Section.astro';
 					<h3 class="text-lg font-semibold mt-4">12. Carta de Autorización</h3>
 				</div>
 			</Section>
-		</div>
 
-		<div class="space-y-8 mb-8">
 			<Section id="introduccion" title="¿Cómo redactar una introducción para un anteproyecto?">
 				<div class="ml-6 mt-4 text-wrap">
 					<p>En la introducción se debe explicar la situación actual del sistema o proceso a crear, mejorar o reemplazar, una nueva propuesta, etc.</p>
@@ -117,10 +136,8 @@ import Section from '../components/Section.astro';
 					</ol>
 				</div>
 			</Section>
-		</div>	
 
-		<div class="space-y-8 mb-8">
-			<Section title="¿Cómo redactar un objetivo general?">
+			<Section id="objetivo-general" title="¿Cómo redactar un objetivo general?">
 				<div class="ml-6 mt-4">
 					<p class="text-wrap">
 						El objetivo general es una declaración que describe el propósito general del proyecto.
@@ -237,10 +254,8 @@ import Section from '../components/Section.astro';
 					</div>
 				</div>
 			</Section>
-		</div>	
 
-		<div class="space-y-8 mb-8">
-			<Section title="Ejemplos de Objetivo General">
+			<Section id="ejemplos-objetivos-especificos" title="Ejemplos de Objetivo General">
 				<div class="ml-6 mt-4">
 					<p>Algunos ejemplos de objetivos generales son:</p>
 					<ul class="list-disc ml-6">
@@ -260,7 +275,7 @@ import Section from '../components/Section.astro';
 				</div>
 			</Section>
 
-			<Section title="¿Qué es un objetivo específico?">
+			<Section id="objetivos-especificos" title="¿Qué es un objetivo específico?">
 				<div class="ml-6 mt-4">
 					<p>
 						Un objetivo específico es una declaración que describe los resultados que se esperan alcanzar para lograr un objetivo general.
@@ -269,7 +284,7 @@ import Section from '../components/Section.astro';
 				</div>
 			</Section>
 
-			<Section title="Ejemplos de Objetivos Específicos">
+			<Section id="ejemplos-objetivos-especificos" title="Ejemplos de Objetivos Específicos">
 				<div class="ml-6 mt-4">
 					<p>Así como en el objetivo general, en los objetivos específicos podemos aplicar
 						la Taxonomía de Bloom para expresar con precisión la acción que deseamos describir. 
@@ -292,10 +307,8 @@ import Section from '../components/Section.astro';
 					</ul>
 				</div>
 			</Section>
-		</div>
 
-		<div class="space-y-8 mb-8">
-			<Section title="Plan de Contenido">
+			<Section id="plan-contenido" title="Plan de Contenido">
 				<div class="ml-6 mt-4">
 					<p>
 						El plan de contenido es una guía que te ayudará a organizar y estructurar tu trabajo de graduación.
@@ -334,7 +347,7 @@ import Section from '../components/Section.astro';
 			</Section>
 
 			
-			<Section title="Cronograma de Actividades">
+			<Section id="cronograma-actividades" title="Cronograma de Actividades">
 				<div class="ml-6 mt-4">
 					<p>El cronograma de actividades es una herramienta fundamental para la planificación y seguimiento de un proyecto. 
 						Permite organizar las tareas, asignar responsabilidades y establecer fechas límite para cada actividad. 
@@ -355,25 +368,21 @@ import Section from '../components/Section.astro';
 					</p>
 				</div>
 			</Section>
-		</div>	
 
-		<div class="mb-8">
-			<Section title="Ejemplos de Cronogramas">
+			<Section id="ejemplos-cronogramas" title="Ejemplos de Cronogramas">
 				<div>
 					<img src="/imagenes/cronograma-practica.webp" alt="Cronograma de actividades" id="myImg" class="zoom-img" data-url="/imagenes/cronograma-practica.webp" data-alt="Cronograma de actividades"/>
 				</div>
 				<!-- The Modal -->
-				<div id="myModal" class="modal space-y-0">
-						<!-- Botón de cierre con la nueva clase -->
-						<span class="close">&times;</span>
-						<img class="modal-content" id="img01">
-						<div id="caption"></div>
-				</div>
+				<Modal imageUrl="/imagenes/cronograma-practica.webp" imageAlt="Cronograma de actividades"> 
+					<!-- Botón de cierre con la nueva clase -->
+					<span class="close">&times;</span>
+					<img class="modal-content" id="img01">
+					<div id="caption"></div>
+				</Modal>
 			</Section>
-		</div>
 
-		<div class="mb-8">
-			<Section title="Herramientas de Hardware y Software">
+			<Section id="herramientas-hardware-software" title="Herramientas de Hardware y Software">
 				<div class="ml-6 mt-4">
 					<p>
 						Para redactar esta sección dependerá de la naturaleza de tu proyecto. Cada proyecto tiene requerimientos 
@@ -386,10 +395,8 @@ import Section from '../components/Section.astro';
 					</p>
 				</div>
 			</Section>
-		</div>
 
-		<div class="mb-8">
-			<Section title="Anexos">
+			<Section id="anexos" title="Anexos">
 				<div class="ml-6 mt-4">
 					<p>
 						Los anexos son documentos o información adicional que complementan el contenido principal del trabajo de graduación.
@@ -402,14 +409,13 @@ import Section from '../components/Section.astro';
 					</ul>
 				</div>
 			</Section>
-		</div>
-		
-		<div class="mb-8">
-			<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
-				<Card href="/pasos" title="Pasos a Seguir" description="" icon="M5 13l4 4L19 7" />
-				<Card href="/asesores" title="Asesores" description="" icon="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1z M14 13l1 -2 M8 18v-1a4 4 0 0 0 -4 -4h-1 M10 12l1.5 -3" />
-			</div>
-		</div>
 
+			<div class="mb-8">
+				<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
+					<Card href="/pasos" title="Pasos a Seguir" description="" icon="M5 13l4 4L19 7" />
+					<Card href="/asesores" title="Asesores" description="" icon="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1z M14 13l1 -2 M8 18v-1a4 4 0 0 0 -4 -4h-1 M10 12l1.5 -3" />
+				</div>
+			</div>
+		</div>	
 	</div>
 </Layout>

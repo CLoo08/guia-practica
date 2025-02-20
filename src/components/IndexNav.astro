@@ -1,0 +1,28 @@
+---
+// Definir las propiedades del componente IndexNav
+interface NavItem {
+  href: string;
+  text: string;
+}
+
+interface Props {
+  items: NavItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<nav class="sticky top-20 p-6 bg-white shadow-md">
+  <h2 class="text-3xl font-bold mb-4">Índice</h2>
+  <ul class="space-y-2 max-h-[70vh] overflow-y-auto">
+    {items.map(item => (
+      <li><a href={item.href} class="text-blue-500 hover:underline">{item.text}</a></li>
+    ))}
+  </ul>
+</nav>
+
+<style>
+  nav {
+    /* Estilos personalizados para el nav */
+  }
+</style>
