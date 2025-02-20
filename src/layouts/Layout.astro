@@ -1,11 +1,11 @@
 ---
-// Define the Props interface and extract the title from props
+// Definir la interfaz Props y extraer el título de las propiedades
 interface Props {
 	title: string;
 }
 
 const { title } = Astro.props;
-// Determine the current URL and set a base path if under /facultad/
+// Determinar la URL actual y establecer una ruta base si está bajo /facultad/
 const currentPath = Astro.url.pathname;
 const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').slice(0, 3).join('/') : '';
 ---
@@ -14,32 +14,32 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 <html lang="es">
 	<head>
 		<meta charset="UTF-8" />
-		<!-- Description for search engines -->
+		<!-- Descripción para motores de búsqueda -->
 		<meta name="description" content="Guía para redactar trabajos de graduación" />
-		<!-- Responsive viewport -->
+		<!-- Meta para viewport responsive -->
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<!-- Favicon -->
 		<link rel="icon" type="image/x-icon" href="/imagenes/favicon.ico" />
-		<!-- Flowbite script for UI components (if used) -->
+		<!-- Script de Flowbite para componentes UI (si se usa) -->
     <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 	</head>
 	<body>
-		<!-- Background pattern positioned behind the content -->
+		<!-- Patrón de fondo posicionado detrás del contenido -->
 		<div class="absolute inset-0 -z-10 h-full w-full background-pattern"></div>
       <header class="bg-[#7a1c79] text-white py-4">
-        <!-- Main navigation container -->
+        <!-- Contenedor principal de navegación -->
         <nav class="container mx-auto px-4">
-          <!-- Header top section with logo, nav items, and dropdown -->
+          <!-- Sección superior del encabezado: logo, elementos de navegación y menú desplegable -->
           <div class="flex items-center justify-between">
             <div class="flex items-center space-x-6">
-              <!-- Logo with link to basePath/home -->
+              <!-- Logo con enlace a basePath/home -->
               <a href={`${basePath}/`} class="flex items-center relative group">
                 <img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
                 <span class="ml-2 font-semibold text-lg">TesisGuía</span>
               </a>
-              <!-- Desktop navigation items visible on large screens -->
+              <!-- Elementos de navegación para escritorio visibles en pantallas grandes -->
               <ul class="hidden md:flex space-x-6">
                 <li><a href={`${basePath}/tips`} class={`hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''} inline-block`}>Tips y Consejos</a></li>
                 <li><a href={`${basePath}/pasos`} class={`hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''} inline-block`}>Pasos a Seguir</a></li>
@@ -47,18 +47,18 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
                 <li><a href={`${basePath}/asesores`} class={`hover:text-purple-200 ${currentPath.endsWith('/asesores') ? 'font-bold' : ''} inline-block`}>Asesores</a></li>
                 <li><a href={`${basePath}/sugerencias`} class={`hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''} inline-block`}>Sugerencias</a></li>
               </ul>
-              <!-- Desktop faculty dropdown (only shown in desktop) -->
+              <!-- Menú desplegable de facultad para escritorio -->
               <div class="hidden md:block relative">
-                <!-- Dropdown button to select a faculty -->
+                <!-- Botón para seleccionar facultad -->
                 <button id="dropdown-button" type="button" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[330px]">
-                  <!-- Display the selected faculty -->
+                  <!-- Mostrar la facultad seleccionada -->
                   <span id="selected-faculty" class="">Facultad de Sistemas Computacionales</span>
-                  <!-- Arrow icon toggled on dropdown open/close -->
+                  <!-- Ícono de flecha que se rota al abrir/cerrar el menú -->
                   <svg id="dropdown-icon" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
                   </svg>
                 </button>
-                <!-- Updated faculty dropdown menu links -->
+                <!-- Enlaces en el menú desplegable para seleccionar la facultad -->
                 <ul id="dropdown-menu" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg w-80 justify-start">
                   <li>
                     <a href="/" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">
@@ -94,7 +94,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
               </div>
             </div>
             
-            <!-- Mobile menu button (visible for md screens and below) -->
+            <!-- Botón de menú móvil (visible en pantallas md y menores) -->
             <div class="relative md:hidden">
               <button id="menu-button" class="text-white focus:outline-none" aria-label="Menú de navegación móvil">
                 <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
@@ -103,7 +103,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
               </button>
             </div>
           </div>
-          <!-- Mobile menu items (excluding dropdown) -->
+          <!-- Elementos del menú móvil (excepto el desplegable) -->
           <div id="mobile-menu" class="hidden md:hidden text-center">
             <ul class="mt-4 space-y-2 text-left">
               <li><a href={`${basePath}/tips`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
@@ -111,7 +111,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
               <li><a href={`${basePath}/ejemplos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
               <li><a href={`${basePath}/sugerencias`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>             
             </ul>
-            <!-- Mobile dropdown to select faculty, adjusted size for small screens -->
+            <!-- Menú desplegable móvil para seleccionar la facultad -->
             <div class="mt-4">
               <button id="dropdown-button-mobile" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[250px] lg:w-[330px] mx-auto">
                 <span id="selected-faculty-mobile" class="">Facultad de Sistemas Computacionales</span>
@@ -131,7 +131,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
           </div>
         </nav>
       </header>
-		<!-- Main content of the page -->
+		<!-- Contenido principal de la página -->
 		<main class="container mx-auto px-4 py-4">
 			<slot />
 		</main>
@@ -142,7 +142,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		</footer>
 	</body>
 </html>
-<!-- Global styles and custom scrollbar definitions -->
+<!-- Estilos globales y definición del scrollbar -->
 <style is:global>
 	:root {
 		--accent: 136, 58, 234;
@@ -182,7 +182,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		line-height: 1.6;
 		margin-bottom: 1rem;
 	}
-	/* Custom scrollbar styles */
+	/* Estilos personalizados para el scrollbar */
 	::-webkit-scrollbar {
 		width: 7px;
 	}
@@ -196,7 +196,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 	::-webkit-scrollbar-thumb:hover {
 		background-color: #5e5e5e;
 	}
-	/* Zoom image styles */
+	/* Estilos para imágenes con zoom */
 	.zoom-img {
 		cursor: pointer;
 		overflow: hidden;
@@ -221,7 +221,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		transition: 0.3s;
 	}
 	#myImg:hover { opacity: 0.7; }
-	/* Modal styles for image zoom */
+	/* Estilos del modal para ampliar imagen */
 	.modal {
 		display: none;
 		position: fixed;
@@ -265,6 +265,52 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		from { transform: scale(0); } 
 		to { transform: scale(1); }
 	}
+	/* Nueva clase para el botón de cierre */
+	.modal .close {
+		position: absolute;
+		top: 10px;
+		right: 25px;
+		font-size: 40px; /* Aumentar tamaño */
+		font-weight: bold;
+		cursor: pointer;
+		color: #fff; /* Color blanco */
+	}
+	/* Ajustes en pantallas portátiles: reducir la altura de la imagen */
+	@media (min-width: 1024px) and (max-width: 1280px) {
+		#img01 {
+			max-height: 80vh; /* Reducir alto en portátiles */
+		}
+	}
+	/* En tablet: bajar la imagen (manteniendo tamaño) */
+	@media (min-width: 768px) and (max-width: 1023px) {
+		#img01 {
+			margin-top: 50px; /* Desplazar la imagen hacia abajo */
+		}
+		.modal .close {
+			color: #000; /* Cambiar color para mejor contraste */
+		}
+	}
+	/* En móviles: bajar la imagen al centro, mantener posición de la X */
+	@media (max-width: 768px) {
+		#img01 {
+			margin-top: 50px;
+		}
+		.modal .close {
+			color: #fff;
+		}
+	}
+	/* En pantallas de 425px a 320px, cambiar la X a color blanco */
+	@media (max-width: 425px) {
+		.modal .close {
+			color: #fff;
+		}
+	}
+	/* Ajustes para dispositivos rotados */
+	@media (orientation: landscape) and (max-width: 1024px) {
+		.modal .close {
+			color: #fff;
+		}
+	}
 	@media only screen and (max-width: 768px) {
 		.modal-content {
 			width: 100%;
@@ -273,7 +319,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		#img01 {
 			max-height: 80vh;
 		}
-		/* Reduce dropdown width and font size on screens 768px and below */
+		/* Reducir ancho y tamaño de fuente del menú desplegable en pantallas 768px o menores */
 		#dropdown-menu {
 			width: 80% !important;
 			font-size: 0.75rem !important;
@@ -308,15 +354,16 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 	}
 </style>
 <!--
-  JavaScript section:
-  - Handles mobile menu toggle,
-  - Dropdown toggling for both desktop and mobile,
-  - Sets and gets faculty from localStorage,
-  - Handles redirect based on the selected faculty.
+  Sección de JavaScript:
+  - Manejo del botón de menú móvil,
+  - Alternancia de menús desplegables para escritorio y móvil,
+  - Guarda y recupera la facultad seleccionada en localStorage,
+  - Redirige según la facultad seleccionada,
+  - Funcionalidad del modal para imágenes con clase "zoom-img".
 -->
 <script>
 document.addEventListener('DOMContentLoaded', () => {
-  // Mobile menu toggle
+  // Alternar menú móvil
   const menuButton = document.getElementById('menu-button');
   const mobileMenu = document.getElementById('mobile-menu');
   if (menuButton && mobileMenu) {
@@ -325,13 +372,13 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
   
-  // Desktop dropdown
+  // Menú desplegable para escritorio
   const dropdownButton = document.getElementById('dropdown-button');
   const dropdownMenu = document.getElementById('dropdown-menu');
   const dropdownIcon = document.getElementById('dropdown-icon');
   const selectedFaculty = document.getElementById('selected-faculty');
 
-  // Set default faculty (if not already stored)
+  // Establecer la facultad por defecto (si no está almacenada)
   const defaultFaculty = localStorage.getItem('selectedFaculty') || 'Facultad de Sistemas Computacionales';
   selectedFaculty.textContent = defaultFaculty;
 
@@ -348,7 +395,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
     
-    // Use closest('a') to correctly retrieve the faculty from the clicked element
+    // Utilizar closest('a') para obtener correctamente la facultad del enlace clickeado
     dropdownMenu.addEventListener('click', (event) => {
       event.stopPropagation();
       const targetLink = event.target.closest('a');
@@ -364,7 +411,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
   
-  // Mobile dropdown
+  // Menú desplegable para móvil
   const dropdownButtonMobile = document.getElementById('dropdown-button-mobile');
   const dropdownMenuMobile = document.getElementById('dropdown-menu-mobile');
   const dropdownIconMobile = document.getElementById('dropdown-icon-mobile');
@@ -388,11 +435,42 @@ document.addEventListener('DOMContentLoaded', () => {
         const selectedFacultyMobile = document.getElementById('selected-faculty-mobile');
         selectedFacultyMobile.textContent = faculty;
         localStorage.setItem('selectedFaculty', faculty);
-        // Redirection logic...
+        // Lógica de redirección...
       }
       dropdownMenuMobile.classList.add('hidden');
       dropdownIconMobile.classList.remove('rotate-180');
     });
+  }
+
+  // Funcionalidad del modal para imágenes con clase "zoom-img"
+  const modal = document.getElementById("myModal");
+  const modalImg = document.getElementById("img01");
+  const captionText = document.getElementById("caption");
+  const closeModal = document.querySelector(".close");
+
+  if (modal && modalImg && captionText && closeModal) {
+    const zoomElements = document.querySelectorAll(".zoom-img");
+    zoomElements.forEach(el => {
+      el.addEventListener("click", e => {
+        e.preventDefault();
+        const src = el.getAttribute("data-url");
+        if (src) {
+          modal.style.display = "block";
+          modalImg.src = src;
+          captionText.textContent = el.getAttribute("data-alt") || "";
+        }
+      });
+    });
+    closeModal.addEventListener("click", () => {
+      modal.style.display = "none";
+    });
+    modal.addEventListener("click", e => {
+      if (e.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+  } else {
+    console.error("No se encontraron los elementos del modal");
   }
 });
 </script>
