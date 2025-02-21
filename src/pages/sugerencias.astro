@@ -1,17 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Card from '../components/Card.astro';
+import { SEO } from "astro-seo"
 ---
 
 <SEO
 	title="TesisGuía - Sugerencias para la Facultad de Ingeniería en Sistemas Computacionales"
 	description="TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional."
-	keywords="tesis, guía, pasos, asesores, sugerencias, ejemplos, universidad, tecnológica, panamá, utp, Universidad Tecnológica de Panamá, Facultad de Ingeniería en Sistemas Computacionales"
 	openGraph={{
 		basic: {
 			title: "TesisGuía - Universidad Tecnológica de Panamá",
 			type: "website",
-			site_name: "TesisGuía",
 			image: "/imagenes/logo_utp.webp",
 			url: Astro.url.href
 		},
@@ -58,16 +56,19 @@ import Card from '../components/Card.astro';
         <div id="success-message" class="hidden mt-4 text-green-500">¡Sugerencia enviada con éxito!</div>
     </div>
     <script>
-        async function handleSubmit(event) {
+        async function handleSubmit(event: SubmitEvent) {
             event.preventDefault();
-            const form = event.target;
+            const form = event.target as HTMLFormElement;
             const formData = new FormData(form);
             const response = await fetch(form.action, {
                 method: form.method,
                 body: formData
             });
             if (response.ok) {
-                document.getElementById('success-message').classList.remove('hidden');
+                const successMessage = document.getElementById('success-message');
+                if (successMessage) {
+                    successMessage.classList.remove('hidden');
+                }
                 form.reset();
             }
         }

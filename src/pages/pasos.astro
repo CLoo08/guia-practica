@@ -5,6 +5,7 @@ import DownloadButton from '@/components/DownloadButton.astro';
 import Section from '@/components/Section.astro';
 import IndexNav from '@/components/IndexNav.astro';
 import Nota from '@/components/Nota.astro';
+import { SEO } from "astro-seo";
 
 const navItems = [
   { href: "#busqueda-empresa", text: "Búsqueda de la empresa" },
@@ -30,6 +31,38 @@ const navItems = [
 
 const generateTitle = (index: number, text: string): string => `${index + 1}. ${text}`;
 ---
+
+<SEO
+	title="TesisGuía - Pasos de la Facultad de Sistemas"
+	description="TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional."
+	openGraph={{
+		basic: {
+			title: "TesisGuía - Universidad Tecnológica de Panamá",
+			type: "website",
+			image: "/imagenes/logo_utp.webp",
+			url: Astro.url.href
+		},
+		optional: {
+			description: "TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
+			locale: "es_ES"
+		}
+	}}
+	twitter={{
+		card: "summary_large_image",
+		site: "@TesisGuía",
+		title: "TesisGuía",
+		description: "TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
+		image: "/imagenes/logo_utp.webp"
+	}}
+	extend={{
+		link: [{ rel: "icon", href: "/imagenes/favicon.ico" }],
+		meta: [
+			{ name: "author", content: "Christian Loo - Desarrollador de Software" },
+			{ name: "robots", content: "index, follow" },
+			{ name: "theme-color", content: "#7a1c79" }
+		]
+	}}
+/>
 
 <Layout title="Tesis Guía">
   <div class="max-w-4xl mx-auto">

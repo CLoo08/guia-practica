@@ -1,0 +1,39 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  openGraph: {
+    basic: {
+      title: string;
+      type: string;
+      image: string;
+      url: string;
+    };
+    optional?: {
+      description?: string;
+      locale?: string;
+    };
+  };
+  twitter: {
+    card: string;
+    site: string;
+    title: string;
+    description: string;
+    image: string;
+  };
+  extend?: {
+    link?: { rel: string; href: string }[];
+    meta?: { name: string; content: string }[];
+  };
+}
+
+const { title, description, openGraph, twitter, extend } = Astro.props;
+---
+
+<SEO
+    title={title}
+    description={description}
+    openGraph={openGraph}
+    twitter={twitter}
+    extend={extend}
+/>
