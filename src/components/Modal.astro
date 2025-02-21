@@ -103,7 +103,7 @@ const { imageUrl, imageAlt } = Astro.props;
 <script>
 document.addEventListener('DOMContentLoaded', () => {
   const modal = document.getElementById("myModal");
-  const modalImg = document.getElementById("img01");
+  const modalImg = document.getElementById("img01") as HTMLImageElement;
   const captionText = document.getElementById("caption");
   const closeModal = document.querySelector(".close");
 
@@ -112,11 +112,12 @@ document.addEventListener('DOMContentLoaded', () => {
     zoomElements.forEach(el => {
       el.addEventListener("click", e => {
         e.preventDefault();
-        const src = el.getAttribute("data-url");
+        const target = e.target as HTMLElement;
+        const src = target?.getAttribute("data-url");
         if (src) {
           modal.style.display = "block";
           modalImg.src = src;
-          captionText.textContent = el.getAttribute("data-alt") || "";
+          captionText.textContent = target.getAttribute("data-alt") || "";
         }
       });
     });

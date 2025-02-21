@@ -357,7 +357,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		color: inherit;
 	}
 	a.font-bold {
-		font-weight: bold;
+		font-weight: bold !important;
 	}
 </style>
 <!--
@@ -387,7 +387,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Establecer la facultad por defecto (si no está almacenada)
   const defaultFaculty = localStorage.getItem('selectedFaculty') || 'Facultad de Sistemas Computacionales';
-  selectedFaculty.textContent = defaultFaculty;
+  if (selectedFaculty) {
+    selectedFaculty.textContent = defaultFaculty;
+  }
 
   if (dropdownButton && dropdownMenu && dropdownIcon && selectedFaculty) {
     dropdownButton.addEventListener('click', (event) => {
@@ -405,10 +407,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // Utilizar closest('a') para obtener correctamente la facultad del enlace clickeado
     dropdownMenu.addEventListener('click', (event) => {
       event.stopPropagation();
-      const targetLink = event.target.closest('a');
+      const targetLink = (event.target as HTMLElement).closest('a');
       if (targetLink) {
         const faculty = targetLink.getAttribute('data-faculty');
-        if (faculty) {
+        if (faculty && selectedFaculty) {
           selectedFaculty.textContent = faculty;
           localStorage.setItem('selectedFaculty', faculty);
         }
@@ -422,7 +424,8 @@ document.addEventListener('DOMContentLoaded', () => {
   const dropdownButtonMobile = document.getElementById('dropdown-button-mobile');
   const dropdownMenuMobile = document.getElementById('dropdown-menu-mobile');
   const dropdownIconMobile = document.getElementById('dropdown-icon-mobile');
-  if (dropdownButtonMobile && dropdownMenuMobile && dropdownIconMobile) {
+  const selectedFacultyMobile = document.getElementById('selected-faculty-mobile');
+  if (dropdownButtonMobile && dropdownMenuMobile && dropdownIconMobile && selectedFacultyMobile) {
     dropdownButtonMobile.addEventListener('click', (event) => {
       event.stopPropagation();
       dropdownMenuMobile.classList.toggle('hidden');
@@ -437,9 +440,9 @@ document.addEventListener('DOMContentLoaded', () => {
     
     dropdownMenuMobile.addEventListener('click', (event) => {
       event.stopPropagation();
-      const faculty = event.target.getAttribute('data-faculty');
-      if (faculty) {
-        const selectedFacultyMobile = document.getElementById('selected-faculty-mobile');
+      const target = event.target as HTMLElement;
+      const faculty = target?.getAttribute('data-faculty');
+      if (faculty && selectedFacultyMobile) {
         selectedFacultyMobile.textContent = faculty;
         localStorage.setItem('selectedFaculty', faculty);
         // Lógica de redirección...
@@ -451,7 +454,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Funcionalidad del modal para imágenes con clase "zoom-img"
   const modal = document.getElementById("myModal");
-  const modalImg = document.getElementById("img01");
+  const modalImg = document.getElementById("img01") as HTMLImageElement;
   const captionText = document.getElementById("caption");
   const closeModal = document.querySelector(".close");
 
@@ -460,11 +463,12 @@ document.addEventListener('DOMContentLoaded', () => {
     zoomElements.forEach(el => {
       el.addEventListener("click", e => {
         e.preventDefault();
-        const src = el.getAttribute("data-url");
+        const target = e.target as HTMLElement;
+        const src = target?.getAttribute("data-url");
         if (src) {
           modal.style.display = "block";
           modalImg.src = src;
-          captionText.textContent = el.getAttribute("data-alt") || "";
+          captionText.textContent = target.getAttribute("data-alt") || "";
         }
       });
     });
