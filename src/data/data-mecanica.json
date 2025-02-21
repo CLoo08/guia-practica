@@ -9,7 +9,7 @@
     },
     {
       "name": "ACOSTA PEÑALBA, CRISTIAN ANTONIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -25,7 +25,7 @@
     },
     {
       "name": "ALDEANO DELGADO, COBY ANTONIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -33,7 +33,7 @@
     },
     {
       "name": "ALLEN VERGARA, JAROSLAVA VICTORIA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
@@ -41,7 +41,7 @@
     },
     {
       "name": "ALMANZA VALDES, TERESIN ABDIEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -49,7 +49,7 @@
     },
     {
       "name": "ANDRION MARTINEZ, JOSE ALBERTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -57,7 +57,7 @@
     },
     {
       "name": "ATENCIO OCHOA, PACIFICO ISAAC",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
@@ -65,7 +65,7 @@
     },
     {
       "name": "AYARZA SANCHES, IAN DANIEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -73,7 +73,7 @@
     },
     {
       "name": "AYU PRADO BARRIOS, GABRIEL BERCELIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -89,7 +89,7 @@
     },
     {
       "name": "BAZAN BOLAÑOS, TOMAS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
@@ -105,7 +105,7 @@
     },
     {
       "name": "BLANDON RODRIGUEZ, JUAN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
@@ -113,7 +113,7 @@
     },
     {
       "name": "BOYD PEREZ, WAGNER ENRIQUE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -121,7 +121,7 @@
     },
     {
       "name": "BOYD VERGARA, ALEJANDRO GABRIEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -129,7 +129,7 @@
     },
     {
       "name": "CACERES DELGADO, OLMEDO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -145,7 +145,7 @@
     },
     {
       "name": "CASTILLO PINZON, FERNANDO JOSE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -153,7 +153,7 @@
     },
     {
       "name": "CASTILLO YAÑEZ, MILVIA ARELLYS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -169,7 +169,7 @@
     },
     {
       "name": "CEDEÑO RODRIGUEZ, YOXSALY YAMILETH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -177,7 +177,7 @@
     },
     {
       "name": "CEREIJO JUSTAVINO, MANUEL LUIS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
@@ -185,7 +185,7 @@
     },
     {
       "name": "CERRUD VILLALOBOS, EDUARDO ENRIQUE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -209,7 +209,7 @@
     },
     {
       "name": "CHANG QIU, YUNG FUN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -217,7 +217,7 @@
     },
     {
       "name": "CHEN AUSTIN, MIGUEL ALEJANDRO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
@@ -225,7 +225,7 @@
     },
     {
       "name": "CHUNG CAMARGO, KATHERINE LISSETTE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -233,7 +233,7 @@
     },
     {
       "name": "CORONADO GOMEZ, ESTEBAN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-2 CON ESTABILIDAD 35 AÑOS (75%)",
@@ -257,7 +257,7 @@
     },
     {
       "name": "DE LEON MORENO, DORIS JULIA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -273,7 +273,7 @@
     },
     {
       "name": "DOMINGUEZ CERRUD, RENAUL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -281,7 +281,7 @@
     },
     {
       "name": "DOMINGUEZ HERNANDEZ, CARMEN ELISA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
@@ -297,7 +297,7 @@
     },
     {
       "name": "DURAN CASTILLO, GUADALUPE DEL CARMEN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -313,7 +313,7 @@
     },
     {
       "name": "FRANCO OJO, JORGE ISAAC",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
@@ -321,7 +321,7 @@
     },
     {
       "name": "FRIAS SOTO DE UREÑA, ELSI AMADIN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -329,7 +329,7 @@
     },
     {
       "name": "FUENTES RODRIGUEZ, ORLANDO JAIR",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -337,7 +337,7 @@
     },
     {
       "name": "GAITAN ROMERO, ALEXIS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -345,7 +345,7 @@
     },
     {
       "name": "GALAGARZA MARTINEZ, EDSON STEVENS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -353,7 +353,7 @@
     },
     {
       "name": "GARCIA CAMPOS, ELVIS GABRIEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -361,7 +361,7 @@
     },
     {
       "name": "GARCIA SANJUR, GABRIEL GEARMEIN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -377,7 +377,7 @@
     },
     {
       "name": "GONZALEZ BARRANTES, DANIEL SAJONI",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -385,7 +385,7 @@
     },
     {
       "name": "GONZALEZ DENIS, GRISELDA EDITH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
@@ -393,7 +393,7 @@
     },
     {
       "name": "GONZALEZ SERRUD, SERGIO EFRAIN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -401,7 +401,7 @@
     },
     {
       "name": "GORDHANBHAI BHAKTA, SOHAN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -425,7 +425,7 @@
     },
     {
       "name": "HERNANDEZ CIGARRUISTA, GEMILY NOHELI",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -441,7 +441,7 @@
     },
     {
       "name": "HERRERA MARIN, LISSETTE YASSIEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -457,7 +457,7 @@
     },
     {
       "name": "JAKITS NIETO, CHRISTOPHER THOMAS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
@@ -473,7 +473,7 @@
     },
     {
       "name": "JARAMILLO CHANG, CESAR AUGUSTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -481,7 +481,7 @@
     },
     {
       "name": "JIMENEZ JOHN, MILAGROS YAVEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -497,7 +497,7 @@
     },
     {
       "name": "LAM VARGAS, ESTEBAN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
@@ -505,7 +505,7 @@
     },
     {
       "name": "LECARO BARRIOS, GIULIANA PAOLA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -513,7 +513,7 @@
     },
     {
       "name": "LEE RODRIGUEZ, DAVID ANDRES",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -521,7 +521,7 @@
     },
     {
       "name": "LEVINE DIAZ, JOAHN MICHELLE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -529,7 +529,7 @@
     },
     {
       "name": "LONG ORTENTAY, DILIO ALBERTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -537,7 +537,7 @@
     },
     {
       "name": "LOO CHONG, ANA CRISTINA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -545,7 +545,7 @@
     },
     {
       "name": "LOPEZ CASTILLO, VIELKIS NAZARETH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -553,7 +553,7 @@
     },
     {
       "name": "LOPEZ GALLEGOS, GABRIEL OMAR",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -561,7 +561,7 @@
     },
     {
       "name": "LOPEZ TENORIO, GUILLERMO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -577,7 +577,7 @@
     },
     {
       "name": "MADRID CASTILLO, PAUL EDUARDO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -585,7 +585,7 @@
     },
     {
       "name": "MARIN MORALES, FRANCISCO GUILLERMO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -593,7 +593,7 @@
     },
     {
       "name": "MARRIAGA QUINTERO, ANA LUCIA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -601,7 +601,7 @@
     },
     {
       "name": "MARTINEZ ARCHIBOLD, NACOR GIBAR",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -609,7 +609,7 @@
     },
     {
       "name": "MASCARIN NUÑEZ, EVELYN CAROLINA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -617,7 +617,7 @@
     },
     {
       "name": "MEDINA GONZALEZ, IVAN JAVIER",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -641,7 +641,7 @@
     },
     {
       "name": "MORA GUERRA, DAFNI YENIVETH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO)",
@@ -649,7 +649,7 @@
     },
     {
       "name": "MORENO, MIGUEL JOSE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -657,7 +657,7 @@
     },
     {
       "name": "MORENO MENCOMO, ANA GABRIELA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -665,7 +665,7 @@
     },
     {
       "name": "MUDARRA ATENCIO, SANTO DOMINGO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -681,7 +681,7 @@
     },
     {
       "name": "ORTEGA CASTRO, DUGEIDIS YORQUELIS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -689,7 +689,7 @@
     },
     {
       "name": "ORTEGA DEL ROSARIO, MARIA DE LOS ANGELES",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
@@ -697,7 +697,7 @@
     },
     {
       "name": "ORTEGA MAYORGA, ARIAKNA ELIZABET",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -705,7 +705,7 @@
     },
     {
       "name": "PALACIOS SERRANO, PAOLA STEPHANIE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -713,7 +713,7 @@
     },
     {
       "name": "PARKER BOSQUEZ, ERIC ADOLFO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -721,7 +721,7 @@
     },
     {
       "name": "PEÑA AGUILERA, FELIPE GREGORIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -729,7 +729,7 @@
     },
     {
       "name": "PEÑA CHAVEZ, WILFREDO JAVIER",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -737,7 +737,7 @@
     },
     {
       "name": "PEÑA JORDAN, CARLOS ALBERTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -745,7 +745,7 @@
     },
     {
       "name": "PEREZ OVALLES, RICARDO APOLINAR",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -753,7 +753,7 @@
     },
     {
       "name": "PINTO CARDENAS, FRANCISCO JAVIER",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
@@ -761,7 +761,7 @@
     },
     {
       "name": "PINZON ACOSTA, CESAR DE JESUS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -777,7 +777,7 @@
     },
     {
       "name": "PORTILLO LOPEZ, DIMAS ELOY",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
@@ -785,7 +785,7 @@
     },
     {
       "name": "QUINTERO FUENTES, LUIS ALBERTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
@@ -793,7 +793,7 @@
     },
     {
       "name": "QUINTERO QUINTERO, EZEQUIEL ENRIQUE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -809,7 +809,7 @@
     },
     {
       "name": "REYNA BARRIA, JAHIR ANTONIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
@@ -817,7 +817,7 @@
     },
     {
       "name": "RIVERA GONZALEZ, CARLOS ALBERTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -833,7 +833,7 @@
     },
     {
       "name": "RODRIGUEZ PEREZ, AMILKAR NORIEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -841,7 +841,7 @@
     },
     {
       "name": "ROSS ZANET FLETCHER, JOSE FERNANDO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -857,7 +857,7 @@
     },
     {
       "name": "SANCHEZ FLOREZ, HUMBERTO ARNOLDO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -873,7 +873,7 @@
     },
     {
       "name": "SANCHEZ URRUTIA, VICTOR JOSE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
@@ -881,7 +881,7 @@
     },
     {
       "name": "SANJUR EVANS, DILAN ALBERTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -889,7 +889,7 @@
     },
     {
       "name": "SANTAMARIA GONZALEZ, JUSTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -897,7 +897,7 @@
     },
     {
       "name": "SANTANA GOVEA, MARIEL ALEXIS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -913,7 +913,7 @@
     },
     {
       "name": "STANZIOLA MARTÍNEZ, EDUARDO ANTONIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -921,7 +921,7 @@
     },
     {
       "name": "STANZIOLA TEJEIRA, ANALI",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -929,7 +929,7 @@
     },
     {
       "name": "TREVIA GONZALEZ, KAREN YANETH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -953,7 +953,7 @@
     },
     {
       "name": "VALDES PINTO, HORRACE VEARL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -961,7 +961,7 @@
     },
     {
       "name": "VARGAS CORTEZ, SAID YASSER",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -977,7 +977,7 @@
     },
     {
       "name": "VÁSQUEZ, ERIC",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -985,7 +985,7 @@
     },
     {
       "name": "VASQUEZ JUAREZ, MARIA DEL CARMEN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR B-3",
@@ -993,7 +993,7 @@
     },
     {
       "name": "VELASQUEZ RIOS, MANUEL ANGEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -1001,7 +1001,7 @@
     },
     {
       "name": "VILLARREAL TORRES, IRVING NORODOMTH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",

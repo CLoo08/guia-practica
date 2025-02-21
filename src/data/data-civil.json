@@ -41,7 +41,7 @@
     },
     {
       "name": "BATISTA MORENO, ALEXIS OMAR",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
@@ -49,7 +49,7 @@
     },
     {
       "name": "BONILLA PIMENTEL DE ORTIZ, ELDA EDITH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -57,7 +57,7 @@
     },
     {
       "name": "BREA HERNANDEZ, JUAN BAUTISTA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
@@ -113,7 +113,7 @@
     },
     {
       "name": "CASTILLERO CASTILLERO, MANUEL ARMANDO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
@@ -137,7 +137,7 @@
     },
     {
       "name": "CRUZ BONILLA, FLORELIA DEL CARMEN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
@@ -145,7 +145,7 @@
     },
     {
       "name": "DIAZ BRAVO, CESAR ALIPIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
@@ -177,7 +177,7 @@
     },
     {
       "name": "ESCUDERO BUSTAMANTE, VALENTIN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
@@ -209,7 +209,7 @@
     },
     {
       "name": "GALLARDO MONTEMAYOR, HARMODIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
@@ -225,7 +225,7 @@
     },
     {
       "name": "GARCIA MARAÑA, KARINA DEL ROSARIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
@@ -233,7 +233,7 @@
     },
     {
       "name": "GIONO MARIN, FRANCO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -241,7 +241,7 @@
     },
     {
       "name": "GIRON CANTO, RAUL ALFREDO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -265,7 +265,7 @@
     },
     {
       "name": "GRANT SAMANIEGO, JOSE CONCEPCION",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -281,7 +281,7 @@
     },
     {
       "name": "GUERRA SAVAL, GISSELLE ESTHER",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -297,7 +297,7 @@
     },
     {
       "name": "HARRIS VALIENTE, ANGELINO EMILIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
@@ -313,7 +313,7 @@
     },
     {
       "name": "HERNANDEZ GOMEZ DE KOWALCZYK, ZULEIKA JUDITH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
@@ -321,7 +321,7 @@
     },
     {
       "name": "HERRERA HERRERA, ALFREDO ISAAC",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -329,7 +329,7 @@
     },
     {
       "name": "HIGUERA GOMEZ, LYDIA JESSICCA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
@@ -353,7 +353,7 @@
     },
     {
       "name": "IGLESIAS GUERRA, ESIQUIO IVAN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
@@ -361,7 +361,7 @@
     },
     {
       "name": "JIMENEZ SALGADO, JOSE ULISES",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -369,7 +369,7 @@
     },
     {
       "name": "JOHNSON LEE, GINA MICHELLE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -377,7 +377,7 @@
     },
     {
       "name": "JUSTAVINO DE HARRIS, SIDIA ROSARIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
@@ -393,7 +393,7 @@
     },
     {
       "name": "LAM GONZALEZ, EUFEMIA DEL CARMEN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -401,7 +401,7 @@
     },
     {
       "name": "LEWIS QUINTERO, EDWIN ENRIQUE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -409,7 +409,7 @@
     },
     {
       "name": "LEZCANO AVENDAÑO, HALLAIN BENJAMIN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -417,7 +417,7 @@
     },
     {
       "name": "LI LIM, SADDY",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -425,7 +425,7 @@
     },
     {
       "name": "LIMA DELGADO, MOISES ABDIEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -433,7 +433,7 @@
     },
     {
       "name": "LOO CASTRO, ROBERTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
@@ -441,7 +441,7 @@
     },
     {
       "name": "LOPEZ MILLAN, MARILYN YAHIRA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
@@ -457,7 +457,7 @@
     },
     {
       "name": "MANZANE SEGURA, MEHIDYS TERESA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
@@ -465,7 +465,7 @@
     },
     {
       "name": "MARENGO POLO, GILBERTO EMANUEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -473,7 +473,7 @@
     },
     {
       "name": "MARTINEZ, ERNESTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
@@ -481,7 +481,7 @@
     },
     {
       "name": "MARTIZ MORAN, GRACIELA MARIA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -489,7 +489,7 @@
     },
     {
       "name": "MEJIA BARBA, GEORGE ENRIQUE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -505,7 +505,7 @@
     },
     {
       "name": "MEZA MACIAS, EVERARDO CRISTOBAL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -513,7 +513,7 @@
     },
     {
       "name": "MIGUEZ PEREZ, FRANCISCO JOSE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -529,7 +529,7 @@
     },
     {
       "name": "MIRANDA OTERO, JULIO CESAR",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -537,7 +537,7 @@
     },
     {
       "name": "MOJICA ABREGO, ALEXIS OGEDY",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
@@ -545,7 +545,7 @@
     },
     {
       "name": "MOJICA MOJICA, VIANETH YISSELL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -553,7 +553,7 @@
     },
     {
       "name": "MOLINA SANTOS, MÁXIMO ENRIQUE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -561,7 +561,7 @@
     },
     {
       "name": "MORALES SANTAMARIA, MASSIEL MIROSLAVA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -569,7 +569,7 @@
     },
     {
       "name": "MORENO ROJAS, FELIPE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -601,7 +601,7 @@
     },
     {
       "name": "NAVARRO, ALGIS ULISES",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
@@ -617,7 +617,7 @@
     },
     {
       "name": "NG PUGA, KA LAI NIEVE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
@@ -625,7 +625,7 @@
     },
     {
       "name": "NIETO GONZALEZ, CARLOS ANIBAL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
@@ -633,7 +633,7 @@
     },
     {
       "name": "NUÑEZ, MARIA DEL ROSARIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -641,7 +641,7 @@
     },
     {
       "name": "OSORIO UGARTE, HAYDEE ISABEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
@@ -649,7 +649,7 @@
     },
     {
       "name": "PALACIOS GONZALEZ, JOSE ROLANDO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
@@ -657,7 +657,7 @@
     },
     {
       "name": "PALACIOS RODRIGUEZ, YIRA ELIZABETH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -665,7 +665,7 @@
     },
     {
       "name": "PALACIOS SANCHEZ, CESAR ANIBAL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
@@ -673,7 +673,7 @@
     },
     {
       "name": "PASTOR PIMENTEL, SEABELL ANNETTE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -689,7 +689,7 @@
     },
     {
       "name": "PEREGRINA BONILLA, AARON ABDIEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -697,7 +697,7 @@
     },
     {
       "name": "PONCE CASTILLO, JOSE MARIA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -705,7 +705,7 @@
     },
     {
       "name": "PUERTAS TORRES, CATHERINE MICHELLE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -713,7 +713,7 @@
     },
     {
       "name": "QUIJADA ALARCON, JORGE LUIS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
@@ -721,7 +721,7 @@
     },
     {
       "name": "QUINLAND GUDIÑO, JAQUELINE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1 CON ESTABILIDAD",
@@ -729,7 +729,7 @@
     },
     {
       "name": "QUIROS ROVIRA, MOHAMAR",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -753,7 +753,7 @@
     },
     {
       "name": "REYES BATISTA, ESTEPHANY DEL CARMEN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
@@ -769,7 +769,7 @@
     },
     {
       "name": "RODRIGUEZ GUTIERREZ, RITA DIONELA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
@@ -777,7 +777,7 @@
     },
     {
       "name": "RODRIGUEZ HARRISON, FELIX ANTONIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -793,7 +793,7 @@
     },
     {
       "name": "RUIZ AMBULO, BETZY ANAIS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
@@ -809,7 +809,7 @@
     },
     {
       "name": "SAAVEDRA HERNANDEZ DE MADRID, CASILDA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
@@ -817,7 +817,7 @@
     },
     {
       "name": "SABET-RASEKH CASTILLO, DORSA IRAN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -841,7 +841,7 @@
     },
     {
       "name": "SALAZAR HIN, ALBERTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
@@ -849,7 +849,7 @@
     },
     {
       "name": "SALDAÑA ORTEGA, ELIO MANUEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -857,7 +857,7 @@
     },
     {
       "name": "SAMANIEGO DE LEON, HECTOR SAMUEL",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -873,7 +873,7 @@
     },
     {
       "name": "SANCHEZ SARMIENTO DE JARAMILLO, LILIA DEL CARMEN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
@@ -881,7 +881,7 @@
     },
     {
       "name": "SANDOVAL FERNANDEZ, HILLARY SOLEY",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -889,7 +889,7 @@
     },
     {
       "name": "SARMIENTO ANGULO, JAVIER ALBERTO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -905,7 +905,7 @@
     },
     {
       "name": "SEDELMEIER ESCOBAR, HERBERT HANS",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -929,7 +929,7 @@
     },
     {
       "name": "SOTO SANTO, ELBIS DAMIAN",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -937,7 +937,7 @@
     },
     {
       "name": "TELLO RODRIGUEZ, MATILDE ELENA",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -945,7 +945,7 @@
     },
     {
       "name": "TENORIO MONTERO, ENRIQUE",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
@@ -953,7 +953,7 @@
     },
     {
       "name": "TORRES HERNANDEZ DE CUMBRERA, MARGARITA EDITH",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
@@ -969,7 +969,7 @@
     },
     {
       "name": "ULLOA ISAZA, DANIEL RAMON",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
@@ -977,7 +977,7 @@
     },
     {
       "name": "VALDES ATENCIO, JOSE DE LA CRUZ",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -1009,7 +1009,7 @@
     },
     {
       "name": "VASQUEZ ARMIEN, MARJA YARIBETT",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
@@ -1017,7 +1017,7 @@
     },
     {
       "name": "VEGA MERCADO, RUBEN DARIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
@@ -1025,7 +1025,7 @@
     },
     {
       "name": "VELARDE DIAZ, FABIO",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
@@ -1065,7 +1065,7 @@
     },
     {
       "name": "WONG CHONG, OSCAR",
-      "image": "https://docentes.utp.ac.pa/static/images/default_portrait.png",
+      "image": "../../imagenes/default_portrait.webp",
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",

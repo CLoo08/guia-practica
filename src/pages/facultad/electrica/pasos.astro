@@ -3,242 +3,257 @@ import Layout from '@/layouts/Layout.astro';
 import Card from '@/components/Card.astro';
 import DownloadButton from '@/components/DownloadButton.astro';
 import Section from '@/components/Section.astro';
+import IndexNav from '@/components/IndexNav.astro';
+
+const navItems = [
+  { href: "#busqueda-empresa", text: "Búsqueda de la empresa" },
+  { href: "#acercamiento-empresa", text: "Acercamiento a la empresa" },
+  { href: "#entrevista", text: "Entrevista para aplicar a la práctica profesional" },
+  { href: "#seleccion-proyecto", text: "Selección en la empresa y asignación del proyecto a desarrollar" },
+  { href: "#carta-autorizacion", text: "Confección de la Carta de autorización" },
+  { href: "#aprobacion-carta", text: "Aprobación de la Carta de Autorización" },
+  { href: "#anteproyecto", text: "Confección del Anteproyecto" },
+  { href: "#entrega-anteproyecto", text: "Entrega del anteproyecto al decanato" },
+  { href: "#carta-aprobacion-rechazo", text: "Correo de la aprobación o rechazo del anteproyecto" },
+  { href: "#pago-seguro", text: "Pago del seguro de vida para la práctica profesional" },
+  { href: "#firma-contratos", text: "Firma de contratos, convenios y acuerdos" },
+  { href: "#evaluaciones-mensuales", text: "Evaluaciones mensuales" },
+  { href: "#evidencia-trabajo", text: "Evidencia del trabajo realizado" },
+  { href: "#anteproyecto-final", text: "Confección del anteproyecto final" },
+  { href: "#revisión-español", text: "Revisión por un porfesor(a) de español" },
+  { href: "#sustentacion", text: "Sustentación del anteproyecto" },
+  { href: "#evaluacion-sustentacion", text: "Evaluación de la sustentación del anteproyecto" },
+  { href: "#correcciones", text: "Correcciones del anteproyecto" },
+  { href: "#entrega-impreso", text: "Entrega del anteproyecto impreso al decanato" }
+];
+
+const generateTitle = (index, text) => `${index + 1}. ${text}`;
 ---
 
 <Layout title="Tesis Guía">
-	<div class="max-w-4xl mx-auto">
-		<h1 class="text-center">Pasos para Optar por la Práctica Profesional como Opción al Trabajo de Graduación en la Facultad de Ingeniería Eléctrica</h1>
-    </div>
-    <div class="max-w-8xl mx-auto flex flex-col md:flex-row">
-        <aside class="w-full md:w-1/3 pr-4">
-            <nav class="sticky top-20 p-6 bg-white shadow-md">
-                <h2 class="text-3xl font-bold mb-4">Índice</h2>
-                <ul class="space-y-2 max-h-[70vh] overflow-y-auto">
-                    <li><a href="#busqueda-empresa" class="text-blue-500 hover:underline">1. Búsqueda de la empresa</a></li>
-                    <li><a href="#acercamiento-empresa" class="text-blue-500 hover:underline">2. Acercamiento a la empresa</a></li>
-                    <li><a href="#entrevista" class="text-blue-500 hover:underline">3. Entrevista para aplicar a la práctica profesional</a></li>
-                    <li><a href="#seleccion-proyecto" class="text-blue-500 hover:underline">4. Selección en la empresa y asignación del proyecto a desarrollar</a></li>
-                    <li><a href="#carta-autorizacion" class="text-blue-500 hover:underline">5. Confección de Carta de autorización</a></li>
-                    <li><a href="#aprobacion-carta" class="text-blue-500 hover:underline">6. Aprobación de la carta de autorización</a></li>
-                    <li><a href="#anteproyecto" class="text-blue-500 hover:underline">7. Confección del Anteproyecto</a></li>
-                    <li><a href="#entrega-anteproyecto" class="text-blue-500 hover:underline">8. Entrega del anteproyecto al decanato</a></li>
-                    <li><a href="#aprobacion-rechazo" class="text-blue-500 hover:underline">9. Correo de la aprobación o rechazo del anteproyecto</a></li>
-                    <li><a href="#pago-seguro" class="text-blue-500 hover:underline">10. Pago del seguro de vida para la práctica profesional</a></li>
-                    <li><a href="#firma-contratos" class="text-blue-500 hover:underline">11. Firma de contratos, convenios y acuerdos</a></li>
-                    <li><a href="#evaluaciones-mensuales" class="text-blue-500 hover:underline">12. Evaluaciones mensuales</a></li>
-                    <li><a href="#evidencia-trabajo" class="text-blue-500 hover:underline">13. Evidencia del trabajo realizado</a></li>
-                    <li><a href="#anteproyecto-final" class="text-blue-500 hover:underline">14. Confección del anteproyecto final</a></li>
-                    <li><a href="#sustentacion" class="text-blue-500 hover:underline">15. Sustentación del anteproyecto</a></li>
-                    <li><a href="#evaluacion-sustentacion" class="text-blue-500 hover:underline">16. Evaluación de la sustentación del anteproyecto</a></li>
-                    <li><a href="#correcciones" class="text-blue-500 hover:underline">17. Correcciones del anteproyecto</a></li>
-                    <li><a href="#entrega-impreso" class="text-blue-500 hover:underline">18. Entrega del anteproyecto impreso al decanato</a></li>
-                </ul>
-            </nav>
-        </aside>
-        
-        <div class="w-full md:w-3/4 space-y-8">
-            <Section id="busqueda-empresa" title="1. Búsqueda de la empresa">
-                <p class="text-justify">
-                  Lo primero que debes hacer es 
-                  <span class="text-blue-500 font-bold">encontrar la empresa</span> donde vas a realizar tu práctica profesional.
-                </p>
-                <ol class="list-decimal ml-6 space-y-2 text-justify">
-                    <li>Enviar un correo o llamar a la empresa para decirles que deseas practicar allí según la vacante que encontraste y el tipo de licenciatura o ingeniería que estudiaste para que te asignen un proyecto acorde con tu carrera.</li>
-                    <li>Si no hay vacantes, puedes enviar tu currículum y carta de presentación para que te consideren en futuras oportunidades.</li>
-                    <li>Ver en el Instagram de tu facultad si suben alguna plaza para una práctica profesional.</li>
-                    <li>Si no encuentras una empresa, puedes ver la <a href="https://bolsadetrabajo.utp.ac.pa/tipo-de-trabajo/practica-profesional" target="_blank" class="text-blue-500 font-bold">bolsa de trabajo</a> de la universidad ya que tienden a añadir prácticas profesionales a las que puedes aplicar.</li>    
-                    <li>Puedes usar Linkedin para buscar prácticas profesionales acorde con tu carrera.</li>
-                </ol>
-            </Section>                           
-            
-            <Section id="acercamiento-empresa" title="2. Acercamiento a la empresa">
-                <p class="text-justify">
-                    En base a los lineamientos que indique la plaza para la práctica profesional de la empresa debes enviar tu CV, 
-                    tu hoja de vida y cualquier otra cosa que la empresa considere necesario para saber más de ti.
-            </p>                
-            </Section>
-            <Section id="entrevista" title="3. Entrevista para aplicar a la práctica profesional">
-                <p class="text-justify">
-                    Una vez enviados los documentos que te solicitaba la empresa, si consideran que cumples con el perfil que buscan
-                    te llamarán o te mandarán un correo electrónico con los datos de la entrevista (lugar, fecha, hora, etc).
-                    De pasar la entrevista debes seguir los siguientes pasos.            
-                </p>
-            </Section>
-            <Section id="seleccion-proyecto" title="4. Selección en la empresa y asignación del proyecto a desarrollar">
-                <p class="text-justify">
-                    Recibirás un correo electrónico o una llamada o el método que use la empresa para notificarte que has sido seleccionado para realizar tu práctica profesional en la empresa. 
-                    Se te informará sobre el proyecto que desarrollarás y se te asignará un supervisor, quien estará a cargo de guiarte durante la práctica. Podrás consultar con él/ella cualquier duda relacionada 
-                    con el proyecto para elaborar de manera más efectiva el anteproyecto. Es importante que este anteproyecto sea aprobado por la facultad a la que perteneces antes de iniciar tu práctica profesional.
-                </p>
-            </Section>
-            <Section id="carta-autorizacion" title="5. Confección de Carta de autorización">
-                <p class="text-justify">Una vez tengas el proyecto asignado, debes entregar una carta  dirigida a la vicedecana o decano de la FISC indicando que tienes 
-                interés de realizar tu práctica profesional en la empresa “Nombre de la empresa” <span class="font-semibold">(Ver documento para descargar)</span>.
-                Ellos verificarán tus materias pendientes y dedicarán si puedes continuar con la práctica.</p> 
-                <DownloadButton fileUrl="/documentos/carta.docx" fileName="MODELO DE CARTA PP - SOLICITUD DEL ESTUDIANTE 2025.docx" text="Descarga el modelo de la carta" />
-            </Section>
-            <Section id="aprobacion-carta" title="6. Aprobación de la carta de autorización">
-                <h2 class="flex flex-col items-start gap-2">
-                    <span class="inline-flex items-center rounded-md bg-red-700 px-2 py-1 text-lg font-medium text-red-100 ring-1 ring-red-600/10 ring-inset">
-                        <strong>¡IMPORTANTE!</strong>
-                    </span>
-                </h2>              
-                
-                <blockquote class="text-lg italic font-medium text-gray-900">
-                    <svg class="w-8 h-8 text-gray-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 14">
-                        <path d="M6 0H2a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3H2a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Zm10 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3h-1a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Z"/>
-                    </svg>
-                    <p class="text-justify">"El tiempo de espera para la aprobación de la práctica varía considerablemente y suele ser la etapa en la que más estudiantes se retiran, ya que puede tardar entre tres semanas y dos meses. Todo dependerá del período en que envíes la carta. Durante el verano, al haber menos estudiantes y no haber iniciado el período de clases regulares, las facultades pueden dedicar más tiempo a la aprobación de los anteproyectos. En cambio, durante el resto del año, el proceso puede ser más lento debido a los compromisos de las autoridades de las facultades"</p>
-                </blockquote>
-            </Section>
-            <Section id="anteproyecto" title="7. Confección del Anteproyecto">
-                <p class="text-justify">Para confeccionar el anteproyecto se deben seguir ciertos lineamientos estipulados en el reglamento o guía de cada facultad.</p>
-                <p class="text-justify">Dentro de <label class="font-semibold text-purple-700">TesisGuía</label> puedes encontrar un <a href="/ejemplos" class="text-blue-500 font-bold">ejemplo</a> general que contiene la estructura base para cualquier anteproyecto junto a su explicación.</p>
-            </Section>
-            <Section id="entrega-anteproyecto" title="8. Entrega del anteproyecto al decanato">
-                <p class="text-justify">Una vez tengas el anteproyecto listo, debes entregarlo en el decanato de tu facultad para que sea revisado y aprobado. Cada facultad tiene ciertos requisitos sobre como se debe entregar el anteproyecto.</p>
-                <p class="text-justify">Los requisitos por facultad son los siguientes:</p>
-            </Section>
-            <Section id="aprobacion-rechazo" title="9. Correo de la aprobación o rechazo del anteproyecto">
-                <p class="text-justify">Al correo de la universidad (<a href="https://correo.utp.ac.pa/" class="text-blue-500 font-bold" target="_blank">correo.utp.ac.pa</a>) debe llegarte una 
-                    carta de aprobación    o el motivo por el que han rechazado tu anteproyecto. De ser arpobado el anteproyecto, te proporcionarán además de la carta 2 documentos
-                    que son: el formulario de evaluación mensual y el formulario para el pago del seguro de vida.</p>
-                <DownloadButton
-                    fileUrl="/documentos/formulario-evaluacion.docx" 
-                    fileName="FORMULARIO DE EVALUACIÓN MENSUAL.docx" 
-                    text="Descarga el formulario de evaluación mensual"
-                 />
-                
-                <div class="mt-3"> 
-                    <DownloadButton 
-                    fileUrl="/documentos/formulario-seguro.docx"
-                    fileName="FORMULARIO PARA EL TRÁMITE DEL SEGURO DE VIDA.docx" 
-                    text="Descarga el formulario para el trámite del seguro de vida"    
+  <div class="max-w-4xl mx-auto">
+    <h1 class="text-center">Pasos para Optar por la Práctica Profesional como Opción al Trabajo de Graduación</h1>
+  </div>
+  <div class="max-w-8xl mx-auto flex flex-col md:flex-row">
+    <aside class="w-full md:w-1/3 pr-4">
+      <IndexNav items={navItems} generateTitle={generateTitle} />
+    </aside>
+    <div class="w-full md:w-3/4 space-y-8">
+      {navItems.map((item, index) => (
+        <Section id={item.href.substring(1)} title={generateTitle(index, item.text)}>
+          {item.href === "#busqueda-empresa" && (
+            <>
+              <p class="text-justify">
+                Lo primero que debes hacer es 
+                <span class="text-blue-500 font-bold">encontrar la empresa</span> donde vas a realizar tu práctica profesional.
+              </p>
+              <ol class="list-decimal ml-6 space-y-2 text-justify">
+                <li>Enviar un correo o llamar a la empresa para decirles que deseas practicar allí según la vacante que encontraste y el tipo de licenciatura o ingeniería que estudiaste para que te asignen un proyecto acorde con tu carrera.</li>
+                <li>Si no hay vacantes, puedes enviar tu currículum y carta de presentación para que te consideren en futuras oportunidades.</li>
+                <li>Ver en el Instagram de tu facultad si suben alguna plaza para una práctica profesional.</li>
+                <li>Si no encuentras una empresa, puedes ver la <a href="https://bolsadetrabajo.utp.ac.pa/tipo-de-trabajo/practica-profesional" target="_blank" class="text-blue-500 font-bold">bolsa de trabajo</a> de la universidad ya que tienden a añadir prácticas profesionales a las que puedes aplicar.</li>    
+                <li>Puedes usar Linkedin para buscar prácticas profesionales acorde con tu carrera.</li>
+              </ol>
+            </>
+          )}
+          {item.href === "#acercamiento-empresa" && (
+            <p class="text-justify">
+              En base a los lineamientos que indique la plaza para la práctica profesional de la empresa debes enviar tu CV, 
+              tu hoja de vida y cualquier otra cosa que la empresa considere necesario para saber más de ti.
+            </p>
+          )}
+          {item.href === "#entrevista" && (
+            <p class="text-justify">
+              Una vez enviados los documentos que te solicitaba la empresa, si consideran que cumples con el perfil que buscan
+              te llamarán o te mandarán un correo electrónico con los datos de la entrevista (lugar, fecha, hora, etc).
+              De pasar la entrevista debes seguir los siguientes pasos.            
+            </p>
+          )}
+          {item.href === "#seleccion-proyecto" && (
+            <p class="text-justify">
+              Recibirás un correo electrónico o una llamada o el método que use la empresa para notificarte que has sido seleccionado para realizar tu práctica profesional en la empresa. 
+              Se te informará sobre el proyecto que desarrollarás y se te asignará un supervisor, quien estará a cargo de guiarte durante la práctica. Podrás consultar con él/ella cualquier duda relacionada 
+              con el proyecto para elaborar de manera más efectiva el anteproyecto. Es importante que este anteproyecto sea aprobado por la facultad a la que perteneces antes de iniciar tu práctica profesional.
+            </p>
+          )}
+          {item.href === "#carta-autorizacion" && (
+            <>
+              <p class="text-justify">Una vez tengas el proyecto asignado, debes entregar una carta  dirigida a la vicedecana o decano de la FISC indicando que tienes 
+              interés de realizar tu práctica profesional en la empresa “Nombre de la empresa” <span class="font-semibold">(Ver documento para descargar)</span>.
+              Ellos verificarán tus materias pendientes y dedicarán si puedes continuar con la práctica.</p> 
+              <DownloadButton fileUrl="/documentos/carta.docx" fileName="MODELO DE CARTA PP - SOLICITUD DEL ESTUDIANTE 2025.docx" text="Descarga el modelo de la carta" />
+            </>
+          )}
+          {item.href === "#aprobacion-carta" && (
+            <>
+              <h2 class="flex flex-col items-start gap-2">
+                <span class="inline-flex items-center rounded-md bg-red-700 px-2 py-1 text-lg font-medium text-red-100 ring-1 ring-red-600/10 ring-inset">
+                  <strong>¡IMPORTANTE!</strong>
+                </span>
+              </h2>              
+              <blockquote class="text-lg italic font-medium text-gray-900">
+                <svg class="w-8 h-8 text-gray-400" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 14">
+                  <path d="M6 0H2a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3H2a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Zm10 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3h-1a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Z"/>
+                </svg>
+                <p class="text-justify">"El tiempo de espera para la aprobación de la práctica varía considerablemente y suele ser la etapa en la que más estudiantes se retiran, ya que puede tardar entre tres semanas y dos meses. Todo dependerá del período en que envíes la carta. Durante el verano, al haber menos estudiantes y no haber iniciado el período de clases regulares, las facultades pueden dedicar más tiempo a la aprobación de los anteproyectos. En cambio, durante el resto del año, el proceso puede ser más lento debido a los compromisos de las autoridades de las facultades"</p>
+              </blockquote>
+            </>
+          )}
+          {item.href === "#anteproyecto" && (
+            <>
+              <p class="text-justify">Para confeccionar el anteproyecto se deben seguir ciertos lineamientos estipulados en el reglamento o guía de cada facultad.</p>
+              <p class="text-justify">Dentro de <label class="font-semibold text-purple-700">TesisGuía</label> puedes encontrar un <a href="/ejemplos" class="text-blue-500 font-bold">ejemplo</a> general que contiene la estructura base para cualquier anteproyecto junto a su explicación.</p>
+            </>
+          )}
+          {item.href === "#entrega-anteproyecto" && (
+            <>
+              <p class="text-justify">Una vez tengas el anteproyecto listo, debes entregarlo en el decanato de tu facultad para que sea revisado y aprobado. Cada facultad tiene ciertos requisitos sobre como se debe entregar el anteproyecto.</p>
+              <p class="text-justify">Los requisitos por facultad son los siguientes:</p>
+            </>
+          )}
+          {item.href === "#carta-aprobacion-rechazo" && (
+            <>
+              <p class="text-justify">Al correo de la universidad (<a href="https://correo.utp.ac.pa/" class="text-blue-500 font-bold" target="_blank">correo.utp.ac.pa</a>) debe llegarte una 
+                carta de aprobación    o el motivo por el que han rechazado tu anteproyecto. De ser arpobado el anteproyecto, te proporcionarán además de la carta 2 documentos
+                que son: el formulario de evaluación mensual y el formulario para el pago del seguro de vida.</p>
+              <DownloadButton
+                fileUrl="/documentos/formulario-evaluacion.docx" 
+                fileName="FORMULARIO DE EVALUACIÓN MENSUAL.docx" 
+                text="Descarga el formulario de evaluación mensual"
+              />
+              <div class="mt-3"> 
+                <DownloadButton 
+                  fileUrl="/documentos/formulario-seguro.docx"
+                  fileName="FORMULARIO PARA EL TRÁMITE DEL SEGURO DE VIDA.docx" 
+                  text="Descarga el formulario para el trámite del seguro de vida"    
                 />
-                </div>
-            </Section>
-            <Section id="pago-seguro" title="10. Pago del seguro de vida para la práctica profesional">
-                <ol class="list-decimal ml-6 space-y-2">
-                    <li>Paga en las cajas de la universidad o en banca en línea el seguro contra accidentes. El mismo tiene un valor de B/.3.00</li>
-                    <li>Debes llenar el formulario para el pago del seguro de vida del punto anterior e ir a tu facultad para que le coloquen 
-                        <label class="text-blue-600 font-bold">la fecha, sello y firma del decano(a) o vicedecano(a)</label>, sin esto no te aprobarán la póliza.</li>
-                    <li>Debes enviar un correo a 
-                        <a href="mailto:bienestar.estudiantil@utp.ac.pa?subject=Gestión&del&seguro&contra&accidentes&body=Este%20%20es%20el%20contenido%20del%20correo." 
-                            class="text-blue-600 font-semibold hover:underline">
-                            bienestar.estudiantil@utp.ac.pa
-                        </a>
-                        con los siguientes documentos:
-                        <ul class="list-disc ml-6 mt-2">
-                            <li>Foto del recibo de caja o la captura de pantalla del pago por banca en línea.</li>
-                            <li>El formulario único de aprobación para trámite de seguro colectivo contra accidentes personales firmado y sellado.</li>
-                            <li>La nota de aprobación de la práctica profesional que te envió la secretaría de tu facultad al correo.</li>
-                            <li>El nombre de la empresa en donde vas o estás realizando la práctica.</li>
-                        </ul>
-                    </li>
-                    <li>Todos los documentos deben ser enviados en un solo correo sin responder a correos anteriores.</li>
-                    <li>Se te entrega la certificación del 1er o 2do semestre luego de enviar la documentación correcta en 3 días hábiles.</li>
-                </ol>        
-                
-                <p class="pt-2">
-                    <label class="font-bold text-2xl">Nota:</label>
-                    
-                    <span class="inline-flex items-center rounded-md bg-blue-50 p-4 mt-3 font-medium text-blue-700 ring-1 ring-blue-700/10 ring-inset">
-                        Si deseas retirar la Certificación del Seguro físicamente, debe apersonarte a las oficinas de Bienestar Estudiantil en el Edifico de Facilidades Estudiantiles y presentar fotocopia de los documentos establecidos en los puntos anteriores.
-                    </span>
-                </p>
-            </Section>
-            <Section id="firma-contratos" title="11. Firma de contratos, convenios y acuerdos">
-                <ol class="list-decimal ml-6 space-y-2">
-                    <li>Prepara la presentación</li>
-                    <li>Ensaya la defensa</li>
-                    <li>Incorpora retroalimentación</li>
-                    <li>Realiza la defensa final</li>
-                </ol>
-            </Section>
-            <Section id="evaluaciones-mensuales" title="12. Evaluaciones mensuales">
-                <ol class="list-decimal ml-6 space-y-2">
-                    <li>Prepara la presentación</li>
-                    <li>Ensaya la defensa</li>
-                    <li>Incorpora retroalimentación</li>
-                    <li>Realiza la defensa final</li>
-                </ol>
-            </Section>
-            <Section id="evidencia-trabajo" title="13. Evidencia del trabajo realizado">
-                <ol class="list-decimal ml-6 space-y-2">
-                    <li>Prepara la presentación</li>
-                    <li>Ensaya la defensa</li>
-                    <li>Incorpora retroalimentación</li>
-                    <li>Realiza la defensa final</li>
-                </ol>
-            </Section>
-            <Section id="anteproyecto-final" title="14. Confección del anteproyecto final">
-                <ol class="list-decimal ml-6 space-y-2">
-                    <li>Tiempo máximo de entrega 4 años ***************</li>
-                    <li>Ensaya la defensa</li>
-                    <li>Incorpora retroalimentación</li>
-                    <li>Realiza la defensa final</li>
-                </ol>
-            </Section>
-            <Section id="sustentacion" title="15. Sustentación del anteproyecto">
-                <ol class="list-decimal ml-6 space-y-2">
-                    <li>Prepara la presentación</li>
-                    <li>Ensaya la defensa</li>
-                    <li>Incorpora retroalimentación</li>
-                    <li>Realiza la defensa final</li>
-                </ol>
-            </Section>
-            <Section id="evaluacion-sustentacion" title="16. Evaluación de la sustentación del anteproyecto">
-                <ol class="list-decimal ml-6 space-y-2">
-                    <li>Prepara la presentación</li>
-                    <li>Ensaya la defensa</li>
-                    <li>Incorpora retroalimentación</li>
-                    <li>Realiza la defensa final</li>
-                </ol>
-            </Section>
-            <Section id="correcciones" title="17. Correcciones del anteproyecto">
-                <ol class="list-decimal ml-6 space-y-2">
-                    <li>Prepara la presentación</li>
-                    <li>Ensaya la defensa</li>
-                    <li>Incorpora retroalimentación</li>
-                    <li>Realiza la defensa final</li>
-                </ol>
-            </Section>
-            <Section id="entrega-impreso" title="18. Entrega del anteproyecto impreso al decanato">
-                <ol class="list-decimal ml-6 space-y-2">
-                    <li>Prepara la presentación</li>
-                    <li>Ensaya la defensa</li>
-                    <li>Incorpora retroalimentación</li>
-                    <li>Realiza la defensa final</li>
-                </ol>
-            </Section>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-				<Card href="/tips" title="Tips" description="" icon="M5 13l4 4L19 7" />
-				<Card href="/ejemplos" title="Ejemplos" description="" icon="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M21 21l-6 -6" />
-			</div>
-        </div>
+              </div>
+            </>
+          )}
+          {item.href === "#pago-seguro" && (
+            <>
+              <ol class="list-decimal ml-6 space-y-2">
+                <li>Paga en las cajas de la universidad o en banca en línea el seguro contra accidentes. El mismo tiene un valor de B/.3.00</li>
+                <li>Debes llenar el formulario para el pago del seguro de vida del punto anterior e ir a tu facultad para que le coloquen 
+                  <label class="text-blue-600 font-bold">la fecha, sello y firma del decano(a) o vicedecano(a)</label>, sin esto no te aprobarán la póliza.</li>
+                <li>Debes enviar un correo a 
+                  <a href="mailto:bienestar.estudiantil@utp.ac.pa?subject=Gestión&del&seguro&contra&accidentes&body=Este%20%20es%20el%20contenido%20del%20correo." 
+                    class="text-blue-600 font-semibold hover:underline">
+                    bienestar.estudiantil@utp.ac.pa
+                  </a>
+                  con los siguientes documentos:
+                  <ul class="list-disc ml-6 mt-2">
+                    <li>Foto del recibo de caja o la captura de pantalla del pago por banca en línea.</li>
+                    <li>El formulario único de aprobación para trámite de seguro colectivo contra accidentes personales firmado y sellado.</li>
+                    <li>La nota de aprobación de la práctica profesional que te envió la secretaría de tu facultad al correo.</li>
+                    <li>El nombre de la empresa en donde vas o estás realizando la práctica.</li>
+                  </ul>
+                </li>
+                <li>Todos los documentos deben ser enviados en un solo correo sin responder a correos anteriores.</li>
+                <li>Se te entrega la certificación del 1er o 2do semestre luego de enviar la documentación correcta en 3 días hábiles.</li>
+              </ol>        
+              <p class="pt-2">
+                <label class="font-bold text-2xl">Nota:</label>
+                <span class="inline-flex items-center rounded-md bg-blue-50 p-4 mt-3 font-medium text-blue-700 ring-1 ring-blue-700/10 ring-inset">
+                  Si deseas retirar la Certificación del Seguro físicamente, debe apersonarte a las oficinas de Bienestar Estudiantil en el Edifico de Facilidades Estudiantiles y presentar fotocopia de los documentos establecidos en los puntos anteriores.
+                </span>
+              </p>
+            </>
+          )}
+          {item.href === "#firma-contratos" && (
+            <ol class="list-decimal ml-6 space-y-2">
+              <li>Prepara la presentación</li>
+              <li>Ensaya la defensa</li>
+              <li>Incorpora retroalimentación</li>
+              <li>Realiza la defensa final</li>
+            </ol>
+          )}
+          {item.href === "#evaluaciones-mensuales" && (
+            <ol class="list-decimal ml-6 space-y-2">
+              <li>Prepara la presentación</li>
+              <li>Ensaya la defensa</li>
+              <li>Incorpora retroalimentación</li>
+              <li>Realiza la defensa final</li>
+            </ol>
+          )}
+          {item.href === "#evidencia-trabajo" && (
+            <ol class="list-decimal ml-6 space-y-2">
+              <li>Prepara la presentación</li>
+              <li>Ensaya la defensa</li>
+              <li>Incorpora retroalimentación</li>
+              <li>Realiza la defensa final</li>
+            </ol>
+          )}
+          {item.href === "#anteproyecto-final" && (
+            <ol class="list-decimal ml-6 space-y-2">
+              <li>Tiempo máximo de entrega 4 años ***************</li>
+              <li>Ensaya la defensa</li>
+              <li>Incorpora retroalimentación</li>
+              <li>Realiza la defensa final</li>
+            </ol>
+          )}
+          {item.href === "#sustentacion" && (
+            <ol class="list-decimal ml-6 space-y-2">
+              <li>Prepara la presentación</li>
+              <li>Ensaya la defensa</li>
+              <li>Incorpora retroalimentación</li>
+              <li>Realiza la defensa final</li>
+            </ol>
+          )}
+          {item.href === "#evaluacion-sustentacion" && (
+            <ol class="list-decimal ml-6 space-y-2">
+              <li>Prepara la presentación</li>
+              <li>Ensaya la defensa</li>
+              <li>Incorpora retroalimentación</li>
+              <li>Realiza la defensa final</li>
+            </ol>
+          )}
+          {item.href === "#correcciones" && (
+            <ol class="list-decimal ml-6 space-y-2">
+              <li>Prepara la presentación</li>
+              <li>Ensaya la defensa</li>
+              <li>Incorpora retroalimentación</li>
+              <li>Realiza la defensa final</li>
+            </ol>
+          )}
+          {item.href === "#entrega-impreso" && (
+            <ol class="list-decimal ml-6 space-y-2">
+              <li>Prepara la presentación</li>
+              <li>Ensaya la defensa</li>
+              <li>Incorpora retroalimentación</li>
+              <li>Realiza la defensa final</li>
+            </ol>
+          )}
+        </Section>
+      ))}
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <Card href="/tips" title="Tips" description="" icon="M5 13l4 4L19 7" />
+        <Card href="/ejemplos" title="Ejemplos" description="" icon="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M21 21l-6 -6" />
+      </div>
     </div>
+  </div>
 </Layout>
 
 <style>
-    .swiper {
-        width: 100%;
-        height: 600px;
-        margin-bottom: 2rem;
-    }
-    .swiper-slide {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-    .swiper-button-next,
-    .swiper-button-prev {
-        color: #fff;
-        text-shadow: 0 0 3px rgba(0,0,0,0.5);
-    }
-    .swiper-pagination-bullet {
-        background: #fff;
-    }
-    .swiper-pagination-bullet-active {
-        background: #fff;
-    }
+  .swiper {
+    width: 100%;
+    height: 600px;
+    margin-bottom: 2rem;
+  }
+  .swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .swiper-button-next,
+  .swiper-button-prev {
+    color: #fff;
+    text-shadow: 0 0 3px rgba(0,0,0,0.5);
+  }
+  .swiper-pagination-bullet {
+    background: #fff;
+  }
+  .swiper-pagination-bullet-active {
+    background: #fff;
+  }
 </style>
