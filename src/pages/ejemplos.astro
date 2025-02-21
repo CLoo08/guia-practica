@@ -34,9 +34,9 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
     
     <div class="w-full md:w-3/4 space-y-8 mb-8">
       {navItems.map((item, index) => (
-        <Section id={item.href.substring(1)} title={generateTitle(index, item.text)}>
+        <Section id={item.href.substring(1)} title={generateTitle(index, item.text)} client:load>
           {item.href === "#estructura-basica" && (
-            <div class="ml-6">
+            <div class="ml-6" client:only="astro">
               <h3 class="text-lg font-semibold mt-4">1. Portada</h3>
               <ul class="list-disc ml-6">
                 <li>UNIVERSIDAD TECNOLÓGICA DE PANAMÁ</li>
@@ -74,7 +74,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#introduccion" && (
-            <div class="ml-6 mt-4 text-wrap">
+            <div class="ml-6 mt-4 text-wrap" client:only="astro">
               <p>En la introducción se debe explicar la situación actual del sistema o proceso a crear, mejorar o reemplazar, una nueva propuesta, etc.</p>
               <ol class="list-decimal ml-6">						
                 <li>
@@ -141,7 +141,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#objetivo-general" && (
-            <div class="ml-6 mt-4">
+            <div class="ml-6 mt-4" client:only="astro">
               <p class="text-wrap">
                 El objetivo general es una declaración que describe el propósito general del proyecto.
                 Es importante que sea claro, específico y medible. Debe responder a la pregunta:
@@ -150,7 +150,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
               </p>
             </div>
 
-            <div class="ml-6 mt-4">
+            <div class="ml-6 mt-4" client:only="astro">
               <h3 class="text-lg font-semibold">Taxonomía de Bloom</h3>
 
               <blockquote class="text-lg italic font-medium text-gray-900">
@@ -258,7 +258,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#ejemplos-objetivo-general" && (
-            <div class="ml-6 mt-4">
+            <div class="ml-6 mt-4" client:only="astro">
               <p>Algunos ejemplos de objetivos generales son:</p>
               <ul class="list-disc ml-6">
                 <li><label class="text-purple-700 font-semibold">Diseñar</label> una plataforma web para la administración y seguimiento de proyectos en empresas tecnológicas, optimizando la asignación de tareas y recursos.</li>
@@ -277,7 +277,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#objetivos-especificos" && (
-            <div class="ml-6 mt-4">
+            <div class="ml-6 mt-4" client:only="astro">
               <p>
                 Un objetivo específico es una declaración que describe los resultados que se esperan alcanzar para lograr un objetivo general.
                 Se trata de las acciones concretas que se deben llevar a cabo para concretar el objetivo general. 
@@ -285,7 +285,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#ejemplos-objetivos-especificos" && (
-            <div class="ml-6 mt-4">
+            <div class="ml-6 mt-4" client:only="astro">
               <p>Así como en el objetivo general, en los objetivos específicos podemos aplicar
                 la Taxonomía de Bloom para expresar con precisión la acción que deseamos describir. 
               </p>
@@ -308,7 +308,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#plan-contenido" && (
-            <div class="ml-6 mt-4">
+            <div class="ml-6 mt-4" client:only="astro">
               <p>
                 El plan de contenido es una guía que te ayudará a organizar y estructurar tu trabajo de graduación.
                 Este plan muestra la estructura básica que puede tener pero, no quiere decir que no le puedas añadir otras
@@ -345,7 +345,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#cronograma-actividades" && (
-            <div class="ml-6 mt-4">
+            <div class="ml-6 mt-4" client:only="astro">
               <p>El cronograma de actividades es una herramienta fundamental para la planificación y seguimiento de un proyecto. 
                 Permite organizar las tareas, asignar responsabilidades y establecer fechas límite para cada actividad. 
                 Un cronograma bien diseñado facilita la gestión del tiempo y recursos, evitando retrasos y asegurando el cumplimiento de los objetivos del proyecto.
@@ -366,12 +366,12 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#ejemplos-cronogramas" && (
-            <div>
+            <div client:only="astro">
               <img src="/imagenes/cronograma-practica.webp" alt="Cronograma de actividades" id="myImg" class="zoom-img" data-url="/imagenes/cronograma-practica.webp" data-alt="Cronograma de actividades"/>
             </div>
           )}
           {item.href === "#herramientas-hardware-software" && (
-            <div class="ml-6 mt-4">
+            <div class="ml-6 mt-4" client:only="astro">
               <p>
                 Para redactar esta sección dependerá de la naturaleza de tu proyecto. Cada proyecto tiene requerimientos 
                 específicos de hardware y software que deben ser mencionados en esta sección.
@@ -384,7 +384,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#anexos" && (
-            <div class="ml-6 mt-4">
+            <div class="ml-6 mt-4" client:only="astro">
               <p>
                 Los anexos son documentos o información adicional que complementan el contenido principal del trabajo de graduación.
                 Cuando se entrega el anteproyecto para dar inicio a la práctica profesional debes incluir: 
