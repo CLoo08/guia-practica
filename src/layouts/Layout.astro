@@ -1,4 +1,6 @@
 ---
+import { SEO } from "astro-seo"
+
 // Definir la interfaz Props y extraer el título de las propiedades
 interface Props {
 	title: string;
@@ -14,16 +16,42 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 <html lang="es">
 	<head>
 		<meta charset="UTF-8" />
-		<!-- Descripción para motores de búsqueda -->
-		<meta name="description" content="Guía para redactar trabajos de graduación" />
-		<!-- Meta para viewport responsive -->
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<!-- Favicon -->
-		<link rel="icon" type="image/x-icon" href="/imagenes/favicon.ico" />
-		<!-- Script de Flowbite para componentes UI (si se usa) -->
-    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
-		<meta name="generator" content={Astro.generator} />
-		<title>{title}</title>
+		<meta name="publisher" content="Christian Loo - Desarrollador de Software" />
+		<meta name="canonical" content="https://tesisguia.vercel.app" />
+		<SEO
+			title={title}
+			description="TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional."
+			keywords="tesis, guía, pasos, asesores, sugerencias, ejemplos, universidad, tecnológica, panamá, utp, Universidad Tecnológica de Panamá, Facultad de Ingeniería en Sistemas Computacionales"
+			openGraph={{
+				basic: {
+					title: "TesisGuía - Universidad Tecnológica de Panamá",
+					type: "website",
+					site_name: "TesisGuía",
+					image: "/imagenes/logo_utp.webp",
+					url: Astro.url.href
+				},
+				optional: {
+					description: "TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
+					locale: "es_ES"
+				}
+			}}
+			twitter={{
+				card: "summary_large_image",
+				site: "@TesisGuía",
+				title: "TesisGuía",
+				description: "TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
+				image: "/imagenes/logo_utp.webp"
+			}}
+			extend={{
+				link: [{ rel: "icon", href: "/imagenes/favicon.ico" }],
+				meta: [
+					{ name: "author", content: "Christian Loo - Desarrollador de Software" },
+					{ name: "robots", content: "index, follow" },
+					{ name: "theme-color", content: "#7a1c79" }
+				]
+			}}
+		/>
 	</head>
 	<body>
 		<!-- Patrón de fondo posicionado detrás del contenido -->
