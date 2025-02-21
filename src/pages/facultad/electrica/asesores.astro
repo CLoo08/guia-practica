@@ -2,7 +2,7 @@
 import Layout from '@/layouts/Layout.astro';
 import Card from '@/components/Card.astro';
 import CardProfesor from '@/components/CardProfesor.astro';
-import dataSistemas from '@/data/data-sistemas.json';
+import dataElectrica from '@/data/data-electrica.json';
 ---
 
 <Layout title="Tesis Guía">
@@ -14,7 +14,7 @@ import dataSistemas from '@/data/data-sistemas.json';
 
         <div class="space-y-8">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                {dataSistemas.map(profesor => (
+                {dataElectrica.map(profesor => (
                     <CardProfesor 
                         name={profesor.name}
                         image={profesor.image}
