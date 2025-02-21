@@ -140,6 +140,13 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 				<p>&copy; 2025 TesisGuía</p>
 			</div>
 		</footer>
+
+    <!-- Modal HTML -->
+    <div id="myModal" class="modal space-y-0">
+      <span class="close">&times;</span>
+      <img class="modal-content" id="img01" />
+      <div id="caption"></div>
+    </div>
 	</body>
 </html>
 <!-- Estilos globales y definición del scrollbar -->
@@ -480,6 +487,8 @@ document.addEventListener('DOMContentLoaded', () => {
         modal.style.display = "none";
       }
     });
-  } 
+  } else {
+    console.error("No se encontraron los elementos del modal");
+  }
 });
 </script>
