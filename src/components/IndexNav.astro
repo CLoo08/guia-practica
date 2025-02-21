@@ -1,12 +1,6 @@
 ---
-// Definir las propiedades del componente IndexNav
-interface NavItem {
-  href: string;
-  text: string;
-}
-
-interface Props {
-  items: NavItem[];
+export interface Props {
+  items: { href: string; text: string }[];
   generateTitle: (index: number, text: string) => string;
 }
 
