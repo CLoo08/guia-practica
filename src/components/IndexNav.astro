@@ -7,16 +7,17 @@ interface NavItem {
 
 interface Props {
   items: NavItem[];
+  generateTitle: (index: number, text: string) => string;
 }
 
-const { items } = Astro.props;
+const { items, generateTitle } = Astro.props;
 ---
 
 <nav class="sticky top-20 p-6 bg-white shadow-md">
   <h2 class="text-3xl font-bold mb-4">Índice</h2>
   <ul class="space-y-2 max-h-[70vh] overflow-y-auto">
-    {items.map(item => (
-      <li><a href={item.href} class="text-blue-500 hover:underline">{item.text}</a></li>
+    {items.map((item, index) => (
+      <li><a href={item.href} class="text-blue-500 hover:underline">{generateTitle(index, item.text)}</a></li>
     ))}
   </ul>
 </nav>
