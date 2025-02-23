@@ -3,6 +3,7 @@ import Layout from '@/layouts/Layout.astro';
 import Card from '@/components/Card.astro';
 import CardProfesor from '@/components/CardProfesor.astro';
 import dataCienciasyTecnologia from '@/data/data-cienciasytecnologia.json';
+import { buildImageUrl } from '@/utils/imageUrlBuilder';
 ---
 
 <Layout title="Tesis Guía">
@@ -17,7 +18,7 @@ import dataCienciasyTecnologia from '@/data/data-cienciasytecnologia.json';
                 {dataCienciasyTecnologia.map(profesor => (
                     <CardProfesor 
                         name={profesor.name}
-                        image={profesor.image}
+                        image={buildImageUrl(profesor.image)}
                         facultad={profesor.facultad}
                         edificio={profesor.edificio}
                         posicion={profesor.posicion}
