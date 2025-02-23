@@ -21,7 +21,7 @@ const isDefaultImage = image.includes('default_portrait.png');
     <p class="card-text"><strong>Facultad:</strong> {facultad}</p>
     <p class="card-text"><strong>Edificio:</strong> {edificio}</p>
     <p class="card-text"><strong>Posición:</strong> {posicion}</p>
-    {correo && <p class="card-text"><strong>Correo:</strong> {correo}</p>}
+    {correo ? <p class="card-text"><strong>Correo:</strong> {correo}</p> : <p class="card-text"><strong>Correo:</strong> correo no registrado</p>}
   </div>
 </div>
 
