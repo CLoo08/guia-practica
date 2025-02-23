@@ -23,24 +23,24 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		<link rel="sitemap" href="/sitemap-index.xml" />
 		<SEO
 			title={title}
-			description="TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional."			
+			description="GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional."			
 			openGraph={{
 				basic: {
-					title: "TesisGuía - Universidad Tecnológica de Panamá",
+					title: "GuíaPráctica - Universidad Tecnológica de Panamá",
 					type: "website",
 					image: "/imagenes/logo_utp.webp",
 					url: Astro.url.href
 				},
 				optional: {
-					description: "TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
+					description: "GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
 					locale: "es_ES"
 				}
 			}}
 			twitter={{
 				card: "summary_large_image",
-				site: "@TesisGuía",
-				title: "TesisGuía",
-				description: "TesisGuía provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
+				site: "@GuíaPráctica",
+				title: "GuíaPráctica",
+				description: "GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
 				image: "/imagenes/logo_utp.webp"
 			}}
 			extend={{
@@ -65,7 +65,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
               <!-- Logo con enlace a basePath/home -->
               <a href={`${basePath}/`} class="flex items-center relative group">
                 <img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
-                <span class="ml-2 font-semibold text-lg">TesisGuía</span>
+                <span class="ml-2 font-semibold text-lg">GuíaPráctica</span>
               </a>
               <!-- Elementos de navegación para escritorio visibles en pantallas grandes -->
               <ul class="hidden md:flex space-x-6">
@@ -165,7 +165,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		</main>
 		<footer class="bg-[#7a1c79] text-white py-2">
 			<div class="container mx-auto px-4 text-center">
-				<p>&copy; 2025 TesisGuía</p>
+				<p>&copy; 2025 GuíaPráctica</p>
 			</div>
 		</footer>
 
