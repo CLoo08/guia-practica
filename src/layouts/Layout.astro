@@ -137,6 +137,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 					<li><a href={`${basePath}/tips`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
 					<li><a href={`${basePath}/pasos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
 					<li><a href={`${basePath}/ejemplos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
+					<li><a href={`${basePath}/asesores`} class={`hover:text-purple-200 ${currentPath.endsWith('/asesores') ? 'font-bold' : ''} inline-block`}>Asesores</a></li>
 					<li><a href={`${basePath}/sugerencias`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>             
 					</ul>
 					<!-- Menú desplegable móvil para seleccionar la facultad -->
@@ -148,12 +149,12 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 						</svg>
 					</button>
 					<ul id="dropdown-menu-mobile" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg p-0 w-[250px] lg:w-[300px] mx-auto">
-						<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
-						<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
-						<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
-						<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
-						<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
-						<li><a href="#" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
+						<li><a href="/" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
+						<li><a href="/facultad/cienciasytecnologia" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
+						<li><a href="/facultad/civil" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
+						<li><a href="/facultad/electrica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
+						<li><a href="/facultad/industrial" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
+						<li><a href="/facultad/mecanica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
 					</ul>
 					</div>
 				</div>
@@ -455,6 +456,7 @@ document.addEventListener('DOMContentLoaded', () => {
         if (faculty && selectedFaculty) {
           selectedFaculty.textContent = faculty;
           localStorage.setItem('selectedFaculty', faculty);
+          window.location.href = targetLink.href; // Redirigir a la nueva página
         }
       }
       dropdownMenu.classList.add('hidden');
@@ -467,6 +469,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const dropdownMenuMobile = document.getElementById('dropdown-menu-mobile');
   const dropdownIconMobile = document.getElementById('dropdown-icon-mobile');
   const selectedFacultyMobile = document.getElementById('selected-faculty-mobile');
+
+  // Establecer la facultad por defecto (si no está almacenada)
+  const defaultFacultyMobile = localStorage.getItem('selectedFaculty') || 'Facultad de Sistemas Computacionales';
+  if (selectedFacultyMobile) {
+    selectedFacultyMobile.textContent = defaultFacultyMobile;
+  }
+
   if (dropdownButtonMobile && dropdownMenuMobile && dropdownIconMobile && selectedFacultyMobile) {
     dropdownButtonMobile.addEventListener('click', (event) => {
       event.stopPropagation();
@@ -487,7 +496,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (faculty && selectedFacultyMobile) {
         selectedFacultyMobile.textContent = faculty;
         localStorage.setItem('selectedFaculty', faculty);
-        // Lógica de redirección...
+        window.location.href = target.closest('a').href; // Redirigir a la nueva página
       }
       dropdownMenuMobile.classList.add('hidden');
       dropdownIconMobile.classList.remove('rotate-180');
