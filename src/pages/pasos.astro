@@ -6,7 +6,6 @@ import Section from '@/components/Section.astro';
 import IndexNav from '@/components/IndexNav.astro';
 import Nota from '@/components/Nota.astro';
 import { SEO } from "astro-seo";
-
 const navItems = [
   { href: "#busqueda-empresa", text: "Búsqueda de la empresa" },
   { href: "#acercamiento-empresa", text: "Acercamiento a la empresa" },
@@ -66,7 +65,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
 />
 
 <Layout title="GuíaPráctica">
-  <div class="max-w-4xl mx-auto">
+  <div class="max-w-4xl mx-auto py-7">
     <h1 class="text-center">Pasos para Optar por la Práctica Profesional como Opción al Trabajo de Graduación</h1>
   </div>
   <div class="max-w-8xl mx-auto flex flex-col md:flex-row">
@@ -248,7 +247,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
               <p class="text-justify">Al correo de la universidad (<a href="https://correo.utp.ac.pa/" class="text-blue-500 font-bold" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" class="inline-block w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M22 4l-10 7L2 4"/></svg>correo.utp.ac.pa</a>) debe llegarte una 
                 carta de aprobación o el motivo por el que han rechazado tu anteproyecto de parte de la Lic. Sindy Delosrios. De ser aprobado el anteproyecto, te proporcionarán además de la carta, 2 documentos
                 que son: el formulario de evaluación mensual y el formulario para el trámite del seguro de vida.</p>
-              <div class="flex space-x-4">
+              <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
                 <DownloadButton
                   fileUrl="/documentos/formulario-evaluacion.docx" 
                   fileName="FORMULARIO DE EVALUACIÓN MENSUAL.docx" 
@@ -307,8 +306,14 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
           {item.href === "#evaluaciones-mensuales" && (
             <>
               <p class="text-justify">
-                Debes llenar el <span class="text-blue-500 font-bold">formulario</span> de evaluación mensual <a href="#carta-aprobacion-rechazo" class="text-blue-500 font-semibold">(ver punto 9)</a> que te proporcionaron en el correo de aprobación del anteproyecto y 
-                entregarlo en la secretaría de tu facultad.
+                Tu supervisor debe llenar el <span class="text-blue-500 font-bold">formulariode evaluación mensual</span> 
+                <a href="#carta-aprobacion-rechazo" class="text-blue-500 font-semibold">(ver punto 10)</a> que te proporcionaron en 
+                el correo de aprobación del anteproyecto y debes enviarle una foto de la evaluación mensual a tu asesor. Dependiendo,
+                de tu asesor puede que tengas que, entregarle una copia presencialmente de la evaluación.      
+              </p>
+              <p class="text-justify">
+                Al final de la práctica profesional debes tener <span class="text-blue-500 font-bold">6 evaluaciones mensuales</span>, las cuales debes guardar, ya que, cuanto entregues
+                tu anteproyecto final con los resultados de la práctiica debes también anexar las 6 evaluaciones.
               </p>
             </>
           )}
@@ -333,34 +338,52 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
           )}
           {item.href === "#revisión-español" && (
             <p class="text-justify">
-              Una vez tengas el anteproyecto final listo, debes llevarlo a un profesor(a) de español para que lo revise y te indique si hay errores
+              Una vez tengas el anteproyecto final listo, debes contactar a un profesor(a) de español para que lo revise y te indique si hay errores
               gramaticales o de redacción. Es importante que el anteproyecto final esté bien redactado y no tenga errores gramaticales para evitar
-              que sea rechazado por la facultad. Una vez corregido el anteproyecto final, el profesional que lo haya revisado debe entregarte una nota en donde
-              hace constar que el trabajo fue revisado y da su aprobación en términos de ortografía y redacción. Dicha nota debe ser entregada cuando se entregue el anteproyecto final en el decanato.
+              que sea rechazado por la facultad y te resten puntos por las faltas de ortografía.
+            </p>
+            <p>
+              Una vez corregido el anteproyecto final, el profesional que lo haya revisado debe entregarte una 
+              <span class="text-blue-500 font-semibold">nota de aprobación</span>
+              en donde hace constar que el trabajo fue revisado y da su aprobación en términos de ortografía y redacción. 
+              Dicha nota debe ser entregada cuando entregues el anteproyecto final en el decanato.
             </p>
           )}
           {item.href === "#sustentacion" && (
             <p class="text-justify">
               La sustentación del anteproyecto es una presentación que se realiza ante un jurado de la facultad en la que se explica
-              el proyecto que se desarrolló durante la práctica profesional. La sustentación debe ser preparada con anticipación y ensayada para
-              evitar errores y responder a las preguntas que puedan surgir.
+              el proyecto que se desarrolló durante la práctica profesional.
+            </p>
+            <p>
+              En la sustentación participarán 2 evaluadores más tu asesor. Los 3 te realizarán preguntas al final de la presentación para 
+              aclara sus dudas y confirmar tu dominio del tema.
+            </p>            
+            <p>  
+               La sustentación debe ser preparada con anticipación y ensayada para evitar errores y responder a las preguntas que puedan surgir.
             </p>
           )}
           {item.href === "#evaluacion-sustentacion" && (
             <p class="text-justify">
               La evaluación de la sustentación del anteproyecto es un proceso en el que el jurado de la facultad evalúa la presentación
-              del proyecto y la defensa del mismo. La evaluación se realiza en base a ciertos criterios que son establecidos por la facultad.
+              del proyecto y la defensa del mismo. La evaluación se realiza en base a los criterios que estable la facultad que se muestran en la imagen.
             </p>
+            <p>
+              El resultado de tu sustentación te lo proporcionará el jurado minutos después de debatir sobre la calificación final a puerta cerrada.
+            </p>
+            <div class="justify-center place-items-center">
+              <img src="/imagenes/evaluacion-presentacion.webp" alt='Evaluación de la presentación de la práctica profesional' id="myImg" class="zoom-img" data-url="/imagenes/evaluacion-presentacion.webp" data-alt="Evaluación de la sustentación de la práctica profesional"/>
+            </div>
           )}
           {item.href === "#correcciones" && (
             <p class="text-justify">
-              Si el jurado de la facultad considera que el anteproyecto tiene errores o que no cumple con los criterios establecidos
-              por la facultad, se te notificará para que realices las correcciones necesarias. 
+              Después de la sustentación, si el jurado de la facultad considera que el anteproyecto tiene errores o que no
+              cumple con los criterios establecidos por la facultad, se te notificará para que realices las correcciones necesarias y,
+              sea nuevamente revisado para darle el aprobado final. 
             </p>
           )}
           {item.href === "#entrega-impreso" && (
             <p class="text-justify">                            
-              Una vez tengas el anteproyecto final corregido debes imprimirlo y  entregarlo en el decanato de la facultad para que sea revisado y aprobado.
+              Una vez tengas el anteproyecto final corregido debes imprimirlo y entregarlo en el decanato de la facultad para que sea revisado y aprobado.
             </p>
           )}
         </Section>

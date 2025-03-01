@@ -2,697 +2,871 @@
   {
     "name": "AFRANCHI MURILLO, ALDO",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
-    "correo": " aldo.afranchi@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD",
+    "correo": "aldo.afranchi@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ALMAENI SANCHEZ, AHLAM ALIA",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " ahlam.almaeni@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "ahlam.almaeni@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ALMENGOR DOMINGUEZ DE CHANIS, ANGELA",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-2 CON ESTABILIDAD 30 AÑOS (65%)",
-    "correo": " angela.almengor@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-2 CON ESTABILIDAD 30 AÑOS (65%)",
+    "correo": "angela.almengor@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ALVARADO BARROSO DE ARAYA, AMARILIS DE LOS ANGELES",
     "image": "_mg_3689_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " amarilis.alvarado@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR AGREGADO ASOCIADO",
+    "correo": "amarilis.alvarado@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "ARABA CEDEÑO DE RUIZ, ANNA MAGALY",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " anna.araba1@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "anna.araba1@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "AROSEMENA CACERES, KARLA CRISTINA",
     "image": "_mg_3623_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-    "correo": " karla.arosemena@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "karla.arosemena@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "AROSEMENA LUGO, MARTIN ALBERTO",
     "image": "6.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " martin.arosemena@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR AGREGADO ASOCIADO",
+    "correo": "martin.arosemena@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "AVILA MURILLO, CARLOS",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " carlos.avila@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
+    "correo": "carlos.avila@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "BARAHONA BARRIOS, RAUL ARMANDO",
     "image": "23.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " raul.barahona@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "raul.barahona@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "BARRAZA DE JUSTINIANI, JANITZA DEL CARMEN",
     "image": "_mg_3656_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-    "correo": " janitza.barraza@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
+    "correo": "janitza.barraza@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "BATISTA HIM, EMILIO JOSE",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-    "correo": " emilio.batista1@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "emilio.batista1@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "BELIZ OSORIO, NICHOLAS BENJAMIN",
     "image": "_mg_3597.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " nicholas.beliz@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "nicholas.beliz@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "BENNETT VALLEJOS, GLORIA JACQUELINE",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " gloria.bennett@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
+    "correo": "gloria.bennett@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "BERNAL CASTILLO, BIEL RADOMIRO",
     "image": "img_5164.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-    "correo": " biel.bernal@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "biel.bernal@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "BONILLA ESPINOSA, WALTER ALBERTO",
     "image": "img_5225.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " walter.bonilla@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "walter.bonilla@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "BONILLA MORALES, BELEN BETZAIDA",
     "image": "img_5166.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " belen.bonilla@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "belen.bonilla@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "CANO ACOSTA, ELIA ESTHER",
     "image": "4-206-161-6c965c8d5b.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-    "correo": " elia.cano@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
+    "correo": "elia.cano@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "CASTILLO GARCÍA, VANESSA ISABEL",
     "image": "img_5193.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " vanessa.castillo@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "vanessa.castillo@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "CASTILLO GONZALEZ DE KROL, FELICITA DEL CARMEN",
     "image": "_mg_3661_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " felicita.castillo@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "felicita.castillo@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "CASTILLO SALDAÑA DE VALENCIA, ARIS LINET",
     "image": "_mg_3679_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " aris.castillo@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR AGREGADO ASOCIADO",
+    "correo": "aris.castillo@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "CEDEÑO MORENO, DENIS ELVIRA",
     "image": "denis_cedeno_8-319-986.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 25 AÑOS (50%)",
-    "correo": " denis.cedeno@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 25 AÑOS (50%)",
+    "correo": "denis.cedeno@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CHAN LEI, RICARDO ALBERTO",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 30 AÑOS (65%)",
-    "correo": " ricardo.chan1@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 30 AÑOS (65%)",
+    "correo": "ricardo.chan1@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CHERIGO VALDES, MAYLIN ITZEL",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " maylin.cherigo@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "maylin.cherigo@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CHIRU FIGUEROA, JOSE JAVIER",
     "image": "_mg_5293.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " jose.chiru1@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "jose.chiru1@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "CLUNIE BEAUFOND DE , CLIFTON EDUARDO",
     "image": "5.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " clifton.clunie@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": " clifton.clunie@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "CONCEPCION MIRANDA, TOMAS JAVIER",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3",
-    "correo": " tomas.concepcion1@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "tomas.concepcion1@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CORDERO CLARK DE HERNANDEZ, ANA GLORIA",
     "image": "_mg_3600.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " ana.cordero@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "ana.cordero@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "COTES MERCHANT, SERGIO ALFREDO",
     "image": "77682163e3b705fe.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " sergio.cotes@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "sergio.cotes@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "CUETO GONZALEZ, DORIS JANETTE",
     "image": "_mg_3626_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " doris.cueto@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "doris.cueto@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "DUTARI LAM, EMILIO",
     "image": "img_5066.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " emilio.dutari@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
+    "correo": "emilio.dutari@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "FUENTES TELLO, VICTOR ALEXIS",
     "image": "img_5155.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " victor.fuentes@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "victor.fuentes@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "GARCIA DAVIS, ERNESTO JOSE",
     "image": "f246d7f8f790f8ee.JPG",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-    "correo": " ernesto.garcia@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "ernesto.garcia@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "GARRIDO ACHONG, GIOVANA EVIDELIA",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " giovana.garrido@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "giovana.garrido@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "GARRIDO MENDOZA, GERALIS GISELA",
     "image": "_mg_3586.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " geralis.garrido@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "geralis.garrido@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "GOMEZ ANDRION, LUDIA BRUNILDA",
     "image": "4.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " ludia.gomez@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "ludia.gomez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "GONZALEZ MONTERO, JESUS EUGENIO",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-    "correo": " jesus.gonzalez@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
+    "correo": "jesus.gonzalez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "GUERRA BARROSO, ALCIDES",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " alcides.guerra@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "alcides.guerra@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "GUTIERREZ ROSALES, DORIS ELENA",
     "image": "_mg_3595_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " doris.gutierrez@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "doris.gutierrez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "HARRIS LEWIS, GINA IVETH",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-    "correo": " gina.harris@utp.ac.pa"
+    "correo": "gina.harris@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "HART MC FARLANE, KATHYA SVETLANA",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " kathia.hart@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "kathia.hart@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "HERRERA DOMINGUEZ, JEREMIAS",
     "image": "_mg_4377.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " Jeremias.herrera@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "Jeremias.herrera@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "HOLNES DE TOPPIN, LYDIA TERESA",
     "image": "122.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " lydia.holnes@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "lydia.holnes@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "JIMENEZ BINNS, SAMUEL JONADAD",
     "image": "img_5080.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3",
-    "correo": " samuel.jimenez@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "samuel.jimenez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "JIPSION PINO DE , ARMANDO ALBERTO",
     "image": "_mg_3675_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " armando.jipsion@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "armando.jipsion@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "JOHNSON DE HERRERA, JEANNETTE JAMILETTE",
     "image": "_mg_3644_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " jeannette.johnson@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "jeannette.johnson@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "LEZCANO CONCEPCION, JULIO ARIEL",
     "image": "_mg_3646_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " julio.lezcano@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "julio.lezcano@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "LEZCANO PITTY, HENRY JAVIER",
     "image": "img_5064.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " henry.lezcano@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
+    "correo": "henry.lezcano@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "LOPEZ CABRERA, VICTOR",
     "image": "_mg_3666_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " victor.lopez@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "victor.lopez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "MADRID MORENO, ROBERTO ESMERALDO",
     "image": "img_5074.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-    "correo": " roberto.madrid@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
+    "correo": "roberto.madrid@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "MARTIN, ALY MANUEL",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 30 AÑOS (65%)",
-    "correo": " aly.martin@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 30 AÑOS (65%)",
+    "correo": "aly.martin@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MARTINEZ HURTADO, LUIS ADONAY",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-    "correo": " luis.martinez10@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
+    "correo": "luis.martinez10@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MARTINEZ RIVERA, GUSTAVO",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " gustavo.martinez@utp.ac.pa"
+    "correo": "gustavo.martinez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MC LEAN RUIZ, JOSE ANTONIO",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
-    "correo": " jose.mclean@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "jose.mclean@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MIGUELENA LEON DE , RAMFIS",
     "image": "_mg_3708.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " ramfis.miguelena@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "ramfis.miguelena@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "MIRANDA SANCHEZ, GENIER ALEXIS",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
     "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " genier.miranda@utp.ac.pa"
+    "correo": " genier.miranda@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MORALES SALAZAR, NESTOR IVAN",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " nestor.morales@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 25 AÑOS (50%)",
+    "correo": "nestor.morales@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MORENO RODRIGUEZ, GIANKARIS GENIVA",
     "image": "img_5178.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-    "correo": " giankaris.moreno@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD",
+    "correo": "giankaris.moreno@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "MORENO RODRIGUEZ, JOSE ALBERTO",
     "image": "img_5176.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " jose.moreno3@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "jose.moreno3@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "MOSCOTE SALDAÑA, ALEXIS ARIEL",
     "image": "img_4239-2.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " alexis.moscote@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
+    "correo": "alexis.moscote@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MURILLO FERNANDEZ DE VELASQUEZ, MITZI MARIELA",
     "image": "_mg_3568.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " mitzi.murillo@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": " mitzi.murillo@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "PEREZ, SHARON LISSETH",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": null
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "PICOTA CANO, PAULO ALBERTO",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": null
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "QUINTERO RIVAS, ERIKA YUNIVA",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-    "correo": " erika.quintero@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD",
+    "correo": "erika.quintero@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "RAMOS SALDAÑA, CRISPINA",
     "image": "_mg_3651_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " crispina.ramos@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR AGREGADO ASOCIADO",
+    "correo": "crispina.ramos@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "RANGEL ORTIZ, JOSE CARLOS",
     "image": "img_5170.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-    "correo": " jose.rangel@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
+    "correo": "jose.rangel@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "RILEY DE LEON, JEANETTE VICTORIA",
     "image": "img_5112.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INVESTIGADOR REGULAR AUXILIAR 35 AÑOS (75%)",
-    "correo": " jeanette.riley@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INVESTIGADOR REGULAR AUXILIAR 35 AÑOS (75%)",
+    "correo": "jeanette.riley@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "RODRIGUEZ MARTINEZ DE , KEXY ANDI",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INVESTIGADOR ESPECIAL CON ESTABILIDAD (10 AÑOS) 15%",
-    "correo": " kexy.rodriguez@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INVESTIGADOR ESPECIAL CON ESTABILIDAD (10 AÑOS) 15%",
+    "correo": "kexy.rodriguez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "ROJAS CARILLO, IVAN GUILLERMO",
     "image": "img_5073.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-    "correo": " ivan.rojas@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
+    "correo": "ivan.rojas@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ROVETTO RIOS DE , CARLOS ALVINO",
     "image": "4-276-338-32e819fe1a.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " carlos.rovetto@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR AGREGADO ASOCIADO",
+    "correo": "carlos.rovetto@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "RUILOBA GARCIA, OMAIRA ESTHER",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " omaira.ruiloba@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "omaira.ruiloba@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "SAMANIEGO FERRABONE, NICOLAS ANTONIO",
     "image": "_mg_3588.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " nicolas.samaniego@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "nicolas.samaniego@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "SAMANIEGO GONZALEZ, EUCLIDES",
     "image": "_mg_3618_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-    "correo": " euclides.samaniego@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
+    "correo": "euclides.samaniego@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "SANCHEZ GALAN FRAUCA DE , JAVIER ENRIQUE",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
-    "correo": " javier.sanchezgalan@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
+    "correo": "javier.sanchezgalan@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "SANCHEZ RUILOBA DE CHING, JACQUELINE IVETTE",
     "image": "_mg_3614_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " jacqueline.sanchez@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "jacqueline.sanchez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "SANCHEZ SANCHEZ, MARLINA ELIZABETH",
     "image": "_mg_3583_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-    "correo": " marlina.sanchez@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD",
+    "correo": "marlina.sanchez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "SERRACIN RODRIGUEZ, EUCLIDES",
     "image": "_mg_4410.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " euclides.serracin@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "euclides.serracin@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "TORRES DE CLUNIE, GISELA ESPERANZA",
     "image": "web.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " gisela.clunie@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "gisela.clunie@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "TUÑON CASTILLO, MODALDO ANTONIO",
     "image": "_mg_4407.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " modaldo.tunon@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "modaldo.tunon@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "VALDERRAMA BAHAMONDEZ, ELBA DEL CARMEN",
     "image": "_mg_3633_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 15 AÑOS (25%)",
-    "correo": " elba.valderrama@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 15 AÑOS (25%)",
+    "correo": "elba.valderrama@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "VARGAS DE FUERTES, LAILA ALINA",
     "image": "img_5195.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " laila.vargas@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "laila.vargas@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "VARGAS LOMBARDO, MIGUEL",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
-    "correo": " miguel.vargas@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
+    "correo": "miguel.vargas@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "VERGARA DOMINGUEZ, DILSA ENEIDA",
     "image": "_mg_3676_0.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " dilsa.vergara@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "dilsa.vergara@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "YANGUEZ CERVANTES, NILDA ROSA",
     "image": "img_5092.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " nilda.yanguez@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "nilda.yanguez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "ZAMAN BOTACIO DE MIGUELENA, YOLANDA HAYDEE",
     "image": "img_5084.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " yolanda.zaman@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "yolanda.zaman@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "ZAMBRANO ZAMBRANO, ROGER AUGUSTO",
     "image": "img_5185.jpg",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " roger.zambrano@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
+    "correo": " roger.zambrano@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ZAMORA AROSEMENA, JUAN ANTONIO",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " juan.zamora@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "juan.zamora@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "ZURITA MC COURTHEY, ARMANDO ALBERTO",
     "image": "../../imagenes/default_portrait.webp",
-    "facultad": " FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
-    "edificio": " EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " armando.zurita@utp.ac.pa"
+    "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
+    "edificio": "EDIFICIO # 3 (CVLS)",
+    "posicion": "INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
+    "correo": "armando.zurita@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
   }
 ]

@@ -60,103 +60,121 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 				<!-- Contenedor principal de navegación -->
 				<nav class="container mx-auto px-4">
 				<!-- Sección superior del encabezado: logo, elementos de navegación y menú desplegable -->
-				<div class="flex items-center justify-between">
-					<div class="flex items-center space-x-6">
-					<!-- Logo con enlace a basePath/home -->
-					<a href={`${basePath}/`} class="flex items-center relative group">
-						<img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
-						<span class="ml-2 font-semibold text-lg">GuíaPráctica</span>
-					</a>
-					<!-- Elementos de navegación para escritorio visibles en pantallas grandes -->
-					<ul class="hidden md:flex space-x-6">
-						<li><a href={`${basePath}/tips`} class={`hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''} inline-block`}>Tips y Consejos</a></li>
-						<li><a href={`${basePath}/pasos`} class={`hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''} inline-block`}>Pasos a Seguir</a></li>
-						<li><a href={`${basePath}/ejemplos`} class={`hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''} inline-block`}>Ejemplos</a></li>
-						<li><a href={`${basePath}/asesores`} class={`hover:text-purple-200 ${currentPath.endsWith('/asesores') ? 'font-bold' : ''} inline-block`}>Asesores</a></li>
-						<li><a href={`${basePath}/sugerencias`} class={`hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''} inline-block`}>Sugerencias</a></li>
-					</ul>
-					<!-- Menú desplegable de facultad para escritorio -->
-					<div class="hidden md:block relative">
-						<!-- Botón para seleccionar facultad -->
-						<button id="dropdown-button" type="button" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[330px]">
-						<!-- Mostrar la facultad seleccionada -->
-						<span id="selected-faculty" class="">Facultad de Sistemas Computacionales</span>
-						<!-- Ícono de flecha que se rota al abrir/cerrar el menú -->
-						<svg id="dropdown-icon" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-						</svg>
-						</button>
-						<!-- Enlaces en el menú desplegable para seleccionar la facultad -->
-						<ul id="dropdown-menu" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg w-80 justify-start">
-						<li>
-							<a href="/" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">
-							Facultad de Sistemas Computacionales
-							</a>
-						</li>
-						<li>
-							<a href="/facultad/cienciasytecnologia" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">
-							Facultad de Ciencias y Tecnología
-							</a>
-						</li>
-						<li>
-							<a href="/facultad/civil" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">
-							Facultad de Ingeniería Civil
-							</a>
-						</li>
-						<li>
-							<a href="/facultad/electrica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">
-							Facultad de Ingeniería Eléctrica
-							</a>
-						</li>
-						<li>
-							<a href="/facultad/industrial" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">
-							Facultad de Ingeniería Industrial
-							</a>
-						</li>
-						<li>
-							<a href="/facultad/mecanica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">
-							Facultad de Ingeniería Mecánica
-							</a>
-						</li>
-						</ul>
-					</div>
-					</div>
-					
-					<!-- Botón de menú móvil (visible en pantallas md y menores) -->
-					<div class="relative md:hidden">
-					<button id="menu-button" class="text-white focus:outline-none" aria-label="Menú de navegación móvil">
-						<svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
-						</svg>
-					</button>
+				<div class="flex lg:flex-row flex-row items-center justify-between w-full lg:w-auto">
+					<!-- Menú móvil usando flex-row y regresando a normal en md -->
+					<div class="flex lg:flex-row flex-row items-center justify-between w-full lg:w-auto">
+							<!-- Logo y nombre (aparecerá a la derecha en móvil) -->
+							<div class="flex items-center mr-5">
+								<a href={`${basePath}/`} class="flex items-center relative group">
+									<img src="/imagenes/logo_utp.webp" alt="logo de la Universidad Tecnológica de Panamá" aria-label="Logo Universidad Tecnológica de Panamá" class="w-16 h-16 bg-white rounded-full p-px" />
+									<span class="ml-2 font-semibold text-lg">GuíaPráctica</span>
+								</a>
+							</div>
+
+							<!-- Botón de menú móvil (ahora aparecerá a la izquierda en móvil) -->
+							<div class="block lg:hidden">
+								<button id="menu-button" class="text-white focus:outline-none" aria-label="Menú de navegación móvil">
+									<svg id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+										stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-menu-2">
+										<path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+										<path d="M4 6l16 0" />
+										<path d="M4 12l16 0" />
+										<path d="M4 18l16 0" />
+									</svg>
+									<svg id="close-icon" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" 
+										stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-x hidden">
+										<path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+										<path d="M18 6l-12 12" />
+										<path d="M6 6l12 12" />
+									</svg>
+								</button>
+							</div>
+
+						<!-- Resto del menú de navegación para desktop -->
+						<div class="hidden lg:flex items-center space-x-6">
+							<!-- Elementos de navegación para escritorio visibles en pantallas grandes -->
+							<ul class="hidden lg:flex space-x-6">
+								<li><a href={`${basePath}/tips`} class={`hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''} inline-block`}>Tips</a></li>
+								<li><a href={`${basePath}/pasos`} class={`hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''} inline-block`}>Pasos a Seguir</a></li>
+								<li><a href={`${basePath}/ejemplos`} class={`hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''} inline-block`}>Ejemplos</a></li>
+								<li><a href={`${basePath}/asesores`} class={`hover:text-purple-200 ${currentPath.endsWith('/asesores') ? 'font-bold' : ''} inline-block`}>Asesores</a></li>
+								<li><a href={`${basePath}/sugerencias`} class={`hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''} inline-block`}>Sugerencias</a></li>
+							</ul>
+							<!-- Menú desplegable de facultad para escritorio -->
+							<div class="hidden lg:block relative">
+								<!-- Botón para seleccionar facultad -->
+								<button id="dropdown-button" type="button" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[330px]">
+								<!-- Mostrar la facultad seleccionada -->
+								<span id="selected-faculty" class="">Facultad de Sistemas Computacionales</span>
+								<!-- Ícono de flecha que se rota al abrir/cerrar el menú -->
+								<svg id="dropdown-icon" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+								</svg>
+								</button>
+								<!-- Enlaces en el menú desplegable para seleccionar la facultad -->
+								<ul id="dropdown-menu" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg w-80 justify-start">
+								<li>
+									<a href="/" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">
+									Facultad de Sistemas Computacionales
+									</a>
+								</li>
+								<li>
+									<a href="/facultad/cienciasytecnologia" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">
+									Facultad de Ciencias y Tecnología
+									</a>
+								</li>
+								<li>
+									<a href="/facultad/civil" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">
+									Facultad de Ingeniería Civil
+									</a>
+								</li>
+								<li>
+									<a href="/facultad/electrica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">
+									Facultad de Ingeniería Eléctrica
+									</a>
+								</li>
+								<li>
+									<a href="/facultad/industrial" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">
+									Facultad de Ingeniería Industrial
+									</a>
+								</li>
+								<li>
+									<a href="/facultad/mecanica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">
+									Facultad de Ingeniería Mecánica
+									</a>
+								</li>
+								</ul>
+							</div>
+						</div>
 					</div>
 				</div>
 				<!-- Elementos del menú móvil (excepto el desplegable) -->
-				<div id="mobile-menu" class="hidden md:hidden text-center">
-					<ul class="mt-4 space-y-2 text-left">
-					<li><a href={`${basePath}/tips`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
-					<li><a href={`${basePath}/pasos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
-					<li><a href={`${basePath}/ejemplos`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
-					<li><a href={`${basePath}/asesores`} class={`hover:text-purple-200 ${currentPath.endsWith('/asesores') ? 'font-bold' : ''} inline-block`}>Asesores</a></li>
-					<li><a href={`${basePath}/sugerencias`} class={`block text-white hover:text-purple-200 ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>             
-					</ul>
-					<!-- Menú desplegable móvil para seleccionar la facultad -->
-					<div class="mt-4">
-					<button id="dropdown-button-mobile" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[250px] lg:w-[330px] mx-auto">
-						<span id="selected-faculty-mobile" class="">Facultad de Sistemas Computacionales</span>
-						<svg id="dropdown-icon-mobile" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-						<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
-						</svg>
-					</button>
-					<ul id="dropdown-menu-mobile" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg p-0 w-[250px] lg:w-[300px] mx-auto">
-						<li><a href="/" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
-						<li><a href="/facultad/cienciasytecnologia" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
-						<li><a href="/facultad/civil" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
-						<li><a href="/facultad/electrica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
-						<li><a href="/facultad/industrial" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
-						<li><a href="/facultad/mecanica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
-					</ul>
+				<div id="mobile-menu" class="hidden lg:hidden fixed top-20 left-0 right-0 bg-[#7a1c79] z-40 h-[calc(100vh-5rem)]">
+					<!-- Menú desplegable móvil para seleccionar la facultad primero -->
+					<div class="mb-6 pt-4">
+						<button id="dropdown-button-mobile" class="bg-white text-gray-700 p-3 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[90%] max-w-[400px] mx-auto">
+							<span id="selected-faculty-mobile" class="text-base">Facultad de Sistemas Computacionales</span>
+							<svg id="dropdown-icon-mobile" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+							</svg>
+						</button>
+						<ul id="dropdown-menu-mobile" class="hidden bg-white text-gray-700 mt-2 rounded-md shadow-lg p-0 w-[90%] max-w-[400px] mx-auto relative">
+							<li><a href="/" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
+							<li><a href="/facultad/cienciasytecnologia" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
+							<li><a href="/facultad/civil" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
+							<li><a href="/facultad/electrica" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
+							<li><a href="/facultad/industrial" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
+							<li><a href="/facultad/mecanica" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
+						</ul>
 					</div>
+					<!-- Enlaces de navegación después del dropdown -->
+					<ul class="space-y-4 text-center">
+						<li><a href={`${basePath}/tips`} class={`block text-white hover:text-purple-200 text-lg ${currentPath.endsWith('/tips') ? 'font-bold' : ''}`}>Tips y Consejos</a></li>
+						<li><a href={`${basePath}/pasos`} class={`block text-white hover:text-purple-200 text-lg ${currentPath.endsWith('/pasos') ? 'font-bold' : ''}`}>Pasos a Seguir</a></li>
+						<li><a href={`${basePath}/ejemplos`} class={`block text-white hover:text-purple-200 text-lg ${currentPath.endsWith('/ejemplos') ? 'font-bold' : ''}`}>Ejemplos</a></li>
+						<li><a href={`${basePath}/asesores`} class={`block text-white hover:text-purple-200 text-lg ${currentPath.endsWith('/asesores') ? 'font-bold' : ''}`}>Asesores</a></li>
+						<li><a href={`${basePath}/sugerencias`} class={`block text-white hover:text-purple-200 text-lg ${currentPath.endsWith('/sugerencias') ? 'font-bold' : ''}`}>Sugerencias</a></li>             
+					</ul>
 				</div>
 				</nav>
 			</header>
@@ -200,10 +218,12 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 	}
 	main {
 		flex: 1;
+		margin-top: 5rem;
 	}
 	h1, h2, h3, h4, h5, h6 {
 		color: rgb(var(--accent-dark));
-		margin-bottom: 1rem;
+		font-weight: 600;
+		margin-bottom: 0.5rem;
 	}
 	h1 {
 		font-size: 2.5rem;
@@ -346,7 +366,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 			color: #fff;
 		}
 	}
-	@media only screen and (max-width: 768px) {
+	@media only screen and (max-width: 1024px) {
 		.modal-content {
 			width: 100%;
 			max-width: 95vw;
@@ -364,14 +384,18 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		}
 		#dropdown-menu-mobile {
 			width: 90% !important;
-			font-size: 0.75rem !important;
+			font-size: 1rem !important;
 		}
 		#dropdown-menu-mobile li a {
-			padding: 0.5rem 0.75rem !important;
+			padding: 0.875rem 1rem !important;
 		}
 		#dropdown-button {
 			width: 200px !important;
 			font-size: 0.875rem !important;
+		}
+		#dropdown-button-mobile {
+			font-size: 1.1rem !important;
+			padding: 0.75rem 1rem !important;
 		}
 	}
 	@media only screen and (max-width: 1200px) {
@@ -402,6 +426,26 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 	a.font-bold {
 		font-weight: bold !important;
 	}
+	/* Estilos para el menú móvil */
+	#mobile-menu {
+		min-height: 100vh;
+		overflow-y: auto;
+		transition: all 0.3s ease;
+	}
+
+	/* Asegurar que el header tenga posición relativa para el menú móvil */
+	header {
+		position: fixed;
+		top: 0;
+		left: 0;
+		right: 0;
+		z-index: 50;
+	}
+
+	/* Estilo para el dropdown móvil */
+	#dropdown-menu-mobile {
+		z-index: 60;
+	}
 </style>
 <!--
   Sección de JavaScript:
@@ -413,12 +457,17 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 -->
 <script>
 document.addEventListener('DOMContentLoaded', () => {
-  // Alternar menú móvil
+  // Alternar menú móvil e iconos
   const menuButton = document.getElementById('menu-button');
   const mobileMenu = document.getElementById('mobile-menu');
-  if (menuButton && mobileMenu) {
+  const menuIcon = document.getElementById('menu-icon');
+  const closeIcon = document.getElementById('close-icon');
+
+  if (menuButton && mobileMenu && menuIcon && closeIcon) {
     menuButton.addEventListener('click', () => {
       mobileMenu.classList.toggle('hidden');
+      menuIcon.classList.toggle('hidden');
+      closeIcon.classList.toggle('hidden');
     });
   }
   

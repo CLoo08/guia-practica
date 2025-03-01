@@ -5,7 +5,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
-      "correo": " ildeman.abrego@utp.ac.pa"
+      "correo": " ildeman.abrego@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "ABREGO PEÑALBA, FERNANDO DONALDO",
@@ -13,7 +15,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "ACOSTA VARELA, NADJA DINORAH",
@@ -21,7 +25,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " nadja.acosta@utp.ac.pa"
+      "correo": " nadja.acosta@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "AGRAZAL OLMOS, ANGELA ADELAIDA",
@@ -29,7 +35,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " angela.agrazal@utp.ac.pa"
+      "correo": " angela.agrazal@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "AGUDO PINZON, NARCISO",
@@ -37,7 +45,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " narciso.agudo@utp.ac.pa"
+      "correo": " narciso.agudo@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "AGUILAR GOMEZ, FRANCK ANTONIO",
@@ -45,7 +55,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "AGUILAR RODRIGUEZ, SILVERIA",
@@ -53,7 +65,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " silveria.aguilar@utp.ac.pa"
+      "correo": " silveria.aguilar@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "ALEMAN RODRIGUEZ, CESIAH",
@@ -61,7 +75,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " cesiah.aleman@utp.ac.pa"
+      "correo": " cesiah.aleman@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "ALONSO URRIOLA, YANETH DEL CARMEN",
@@ -69,7 +85,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "ARANDA CAMPINES, JUAN CARLOS",
@@ -77,7 +95,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " juan.aranda1@utp.ac.pa"
+      "correo": " juan.aranda1@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "ARAUZ CUEVAS, ISMAEL",
@@ -85,7 +105,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " ismael.arauz@utp.ac.pa"
+      "correo": " ismael.arauz@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "ARAUZ NAVARRETE, JUAN ALBERTO",
@@ -93,7 +115,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " juan.arauz2@utp.ac.pa"
+      "correo": " juan.arauz2@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "AROSEMENA CHEN, SAMANTHA BEVERLY",
@@ -101,7 +125,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "ARROCHA RODRIGUEZ, IDULFO HUMBERTO",
@@ -109,7 +135,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR",
-      "correo": " idulfo.arrocha@utp.ac.pa"
+      "correo": " idulfo.arrocha@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "ATENCIO, DARIANA ANALEIDY",
@@ -117,7 +145,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
-      "correo": " dariana.atencio@utp.ac.pa"
+      "correo": " dariana.atencio@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "ATENCIO DEGRACIA, EDGAR AMETH",
@@ -125,7 +155,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " edgar.atencio1@utp.ac.pa"
+      "correo": " edgar.atencio1@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "ATENCIO RAMOS, ELIAS FELIPE",
@@ -133,7 +165,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "BALLESTEROS CERRUD, BOLIVAR",
@@ -141,7 +175,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO 35 AÑOS (75%)",
-      "correo": " bolivar.ballesteros@utp.ac.pa"
+      "correo": " bolivar.ballesteros@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "BALLESTEROS TRISTAN DE CALVO, MILAGRO EUGENIA",
@@ -149,7 +185,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 20 AÑOS (40%)",
-      "correo": " milagro.ballesteros@utp.ac.pa"
+      "correo": " milagro.ballesteros@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "BARRIA MONTES, JULIO CESAR",
@@ -157,7 +195,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " julio.barria@utp.ac.pa"
+      "correo": " julio.barria@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "BASO MADRID, DEIDAMIA ESTHER",
@@ -165,7 +205,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " deidamia.baso@utp.ac.pa"
+      "correo": " deidamia.baso@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "BATISTA CANO, YESENIA ISABEL",
@@ -173,7 +215,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "BENITEZ VALENCIA, RICARDO MAURICIO",
@@ -181,7 +225,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " ricardo.benitez@utp.ac.pa"
+      "correo": " ricardo.benitez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "BENNETT SMITH DE DE GRACIA, MARGARITA",
@@ -189,7 +235,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "BERMUDEZ RODRIGUEZ, ABEL",
@@ -197,7 +245,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " abel.bermudez@utp.ac.pa"
+      "correo": " abel.bermudez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "BETHANCOURT DE MITRE, GRICELDA",
@@ -205,7 +255,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " gricelda.bethancourt@utp.ac.pa"
+      "correo": " gricelda.bethancourt@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "BOSQUEZ CONTRERAS, DAVID ARNULFO",
@@ -213,7 +265,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "CABALLERO CASTILLO, CRISTHIAN AMETH",
@@ -221,7 +275,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "CABALLERO ORTIZ, CECILIA",
@@ -229,7 +285,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CABALLERO TORRES DE CHAVARRIA, KELSY MAITEE",
@@ -237,7 +295,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " kelsy.chavarria@utp.ac.pa"
+      "correo": " kelsy.chavarria@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CABALLERO VALDES DE GONZALEZ, HEYDHY IRASEMA",
@@ -245,7 +305,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CAMARENA SANCHEZ, DIGNA ESTHER",
@@ -253,7 +315,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO 35 AÑOS (75%)",
-      "correo": " digna.camarena@utp.ac.pa"
+      "correo": " digna.camarena@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "CAMARGO VERGARA, LUIS ANTONIO",
@@ -261,7 +325,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " luis.camargo@utp.ac.pa"
+      "correo": " luis.camargo@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CAMPBELL, ZENAIDA MARIA",
@@ -269,7 +335,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " zenaida.campbell@utp.ac.pa"
+      "correo": " zenaida.campbell@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CAMPOS OTERO, ALFREDO",
@@ -277,7 +345,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INVESTIGADOR ESPECIAL EVENTUAL",
-      "correo": " alfredo.campos@utp.ac.pa"
+      "correo": " alfredo.campos@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "CARRASCO FLORES, ARACELY",
@@ -285,7 +355,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CARRASCO TORRERO, HUMBERTO ELIAS",
@@ -293,7 +365,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " humberto.carrasco@utp.ac.pa"
+      "correo": " humberto.carrasco@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "CARVAJAL BERNAL, LISANDRO",
@@ -301,7 +375,10 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " lisandro.carvajal@utp.ac.pa"
+      "correo": " lisandro.carvajal@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
+      
     },
     {
       "name": "CASTILLERO DE SINGH, DALIDA ELVIRA",
@@ -309,7 +386,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " dalida.singh@utp.ac.pa"
+      "correo": " dalida.singh@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CASTILLO DE QUIEL, ALBA PRISCILLA",
@@ -317,7 +396,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " alba.castillo@utp.ac.pa"
+      "correo": " alba.castillo@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "CASTILLO MUÑOZ, EDUARDO AHAMED",
@@ -325,7 +406,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " eduardo.castillo4@utp.ac.pa"
+      "correo": " eduardo.castillo4@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CASTILLO RODRIGUEZ, SAMUEL AUGUSTO",
@@ -333,7 +416,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "CASTRO PINILLA, ELISA ISABEL",
@@ -341,7 +426,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CEDEÑO CAMARENA, JUAN DAVID",
@@ -349,7 +436,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "CEDEÑO MEREL, LUIS CARLOS",
@@ -357,7 +446,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " luis.cedeno@utp.ac.pa"
+      "correo": " luis.cedeno@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CHACON, JOSE ANGEL",
@@ -365,7 +456,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CHEN AROSEMENA, ALMA ISABEL",
@@ -373,7 +466,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 10 AÑOS (15%)",
-      "correo": " alma.chen@utp.ac.pa"
+      "correo": " alma.chen@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "CHING PRADO, ELEICER ANTONIO",
@@ -381,7 +476,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-      "correo": " eleicer.ching@utp.ac.pa"
+      "correo": " eleicer.ching@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "COLLANTES COLLANTES, JUAN RAMON",
@@ -389,7 +486,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-      "correo": " juan.collantes@utp.ac.pa"
+      "correo": " juan.collantes@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "CONCEPCION RODRIGUEZ, EDUARDO IVAN",
@@ -397,7 +496,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 15 AÑOS (25%)",
-      "correo": " eduardo.concepcion1@utp.ac.pa"
+      "correo": " eduardo.concepcion1@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "CORREA ACOSTA, JHONNY EDMITH",
@@ -405,7 +506,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 15 AÑOS (25%)",
-      "correo": " jhonny.correa@utp.ac.pa"
+      "correo": " jhonny.correa@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "CORTES CARVAJAL, DAMARYS ONELDA",
@@ -413,7 +516,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " damarys.cortes@utp.ac.pa"
+      "correo": " damarys.cortes@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "CRUZ, ALEJANDRA MARIA",
@@ -421,7 +526,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "CRUZ QUIROS, YARIELDA YOLANDA",
@@ -429,7 +536,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " yarielda.cruz@utp.ac.pa"
+      "correo": " yarielda.cruz@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "DE DIEGO VASQUEZ, ISELGIS JANETH",
@@ -437,7 +546,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "DE SEDAS ORTEGA, JUAN CARLOS",
@@ -445,7 +556,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "DELGADO CASTILLO DE TOVIO, SADIA ALIXA",
@@ -453,7 +566,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " sadia.delgado@utp.ac.pa"
+      "correo": " sadia.delgado@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "DIAZ CASTILLO, ABDIEL IVAN",
@@ -461,7 +576,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " abdiel.diaz3@utp.ac.pa"
+      "correo": " abdiel.diaz3@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "DIAZ RODRIGUEZ, ALBANO",
@@ -469,7 +586,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " albano.diaz@utp.ac.pa"
+      "correo": " albano.diaz@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DUARTE SALAZAR, ANNETTE",
@@ -477,7 +596,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "ESCOBAR SALINAS, MARISOL ELOISA",
@@ -485,7 +606,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
-      "correo": " marisol.escobar@utp.ac.pa"
+      "correo": " marisol.escobar@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "ESCUDERO CEDEÑO, ALCIBIADES NOEL",
@@ -493,7 +616,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "ESPINOSA PEÑA, CARLOS ENRIQUE",
@@ -501,7 +626,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "ESPINOSA PEREZ, NELLYS JUTHYTH",
@@ -509,7 +636,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Exactas"
     },
     {
       "name": "EUSON GASKIN, MERCEDES ELIZABETH",
@@ -517,7 +646,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "Departamento de Ciencias Sociales y Humanísticas"
     },
     {
       "name": "FALCONETT FERNANDEZ, JOSE EUNIMIO",
@@ -525,7 +656,9 @@
       "facultad": " FACULTAD DE CIENCIAS Y TECNOLOGÍA",
       "edificio": " EDIFICIO # 3 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-      "correo": " jose.falconett@utp.ac.pa"
+      "correo": " jose.falconett@utp.ac.pa",
+      "activo": true,
+      "departamento": "Departamento de Ciencias Naturales"
     },
     {
       "name": "FERNANDEZ ARCIA, ILIANA LIZETH",
