@@ -182,9 +182,13 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 			<main class="container mx-auto px-4 py-4">
 				<slot />
 			</main>
-			<footer class="bg-[#7a1c79] text-white py-3">
+			<footer class="bg-[#7a1c79] text-white py-3 rounded-t-3xl">
 				<div class="container mx-auto px-4 text-center">
-					<p>&copy; 2025 GuíaPráctica</p>
+					<div class="flex justify-center items-center h-8 gap-2">
+						<p class="m-0">&copy; 2025 GuíaPráctica</p>
+						<span class="text-lg">•</span>
+						<a href="https://utp.ac.pa/" target="_blank" class="hover:text-purple-200 m-0">Universidad Tecnológica de Panamá</a>
+					</div>
 				</div>
 			</footer>
 			<!-- Modal HTML -->
@@ -433,7 +437,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		transition: all 0.3s ease;
 	}
 
-	/* Asegurar que el header tenga posición relativa para el menú móvil */
+	/* Header fixed solo en móvil y tablet */
 	header {
 		position: fixed;
 		top: 0;
@@ -442,7 +446,22 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		z-index: 50;
 	}
 
-	/* Estilo para el dropdown móvil */
+	/* Margen superior para el contenido solo en móvil y tablet */
+	main {
+		margin-top: 5rem;
+	}
+
+	/* Cambiar a posición normal en desktop */
+	@media (min-width: 1024px) {
+		header {
+			position: relative;
+		}
+		main {
+			margin-top: 0;
+		}
+	}
+
+	/* Resto de estilos para el dropdown */
 	#dropdown-menu-mobile {
 		z-index: 60;
 	}
