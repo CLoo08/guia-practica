@@ -247,6 +247,10 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 		line-height: 1.6;
 		margin-bottom: 1rem;
 	}
+	 /* Estilo para el enlace activo */
+	a.active {
+    	font-weight: bold;
+  	}
 	/* Estilos personalizados para el scrollbar */
 	::-webkit-scrollbar {
 		width: 7px;
@@ -608,5 +612,18 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     console.error("No se encontraron los elementos del modal");
   }
+
+  // Obtener la URL actual
+  const currentPath = window.location.pathname;
+
+  // Seleccionar todos los enlaces
+  const links = document.querySelectorAll('a');
+
+  // Iterar sobre los enlaces y marcar el activo
+  links.forEach(link => {
+    if (link.getAttribute('href') === currentPath) {
+      link.classList.add('active');
+    }
+  });
 });
 </script>
