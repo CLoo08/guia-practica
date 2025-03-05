@@ -5,7 +5,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " lino.aparicio@utp.ac.pa"
+      "correo": " lino.aparicio@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ATENCIO GUERRA, JOSE LUCINIO",
@@ -13,7 +15,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " jose.atencio@utp.ac.pa"
+      "correo": " jose.atencio@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BARAZARTE CONTE, RONALD YOEL",
@@ -21,7 +25,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " ronald.barazarte@utp.ac.pa"
+      "correo": " ronald.barazarte@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BARRIA DONADO, OSCAR EMILIO",
@@ -29,7 +35,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " oscar.barria@utp.ac.pa"
+      "correo": " oscar.barria@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BELTRAN AYALA, JOSE MANUEL",
@@ -37,7 +45,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " jose.beltran@utp.ac.pa"
+      "correo": " jose.beltran@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BOLAÑOS, ABDIEL",
@@ -45,7 +55,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " abdiel.bolanos@utp.ac.pa"
+      "correo": " abdiel.bolanos@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CABALLERO ARROCHA, FILADELFIO",
@@ -53,7 +65,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " filadelfio.caballero@utp.ac.pa"
+      "correo": " filadelfio.caballero@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CACERES HERNANDEZ, DANILO",
@@ -61,7 +75,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " danilo.caceres@utp.ac.pa"
+      "correo": " danilo.caceres@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CACERES MARQUEZ, CRISTAL DARYERIS",
@@ -85,7 +101,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 15 AÑOS (25%)",
-      "correo": " dorindo.cardenas@utp.ac.pa"
+      "correo": " dorindo.cardenas@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CASTILLO LEZCANO, JESUS ANGEL",
@@ -101,7 +119,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " francisco.cedeno1@utp.ac.pa"
+      "correo": " francisco.cedeno1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CERVANTES BARRAGAN, DANIEL ARTURO",
@@ -109,7 +129,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " daniel.cervantes@utp.ac.pa"
+      "correo": " daniel.cervantes@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CHANG JORDAN, IGNACIO JACINTO",
@@ -117,7 +139,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " ignacio.chang@utp.ac.pa"
+      "correo": " ignacio.chang@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CHONG CHEN, ARNULFO DAVID",
@@ -125,7 +149,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " arnulfo.chong@utp.ac.pa"
+      "correo": " arnulfo.chong@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CHONG MENDOZA, EDGARD BASILIO KAY",
@@ -133,7 +159,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " edgard.chong@utp.ac.pa"
+      "correo": " edgard.chong@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CHONG SANCHEZ, RUBEN AMET",
@@ -141,7 +169,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " ruben.chong@utp.ac.pa"
+      "correo": " ruben.chong@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "COLLADO OSES, ALFREDO ELIAS",
@@ -149,7 +179,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " alfredo.collado@utp.ac.pa"
+      "correo": " alfredo.collado@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CORDOBA ALAIN, DAVID AUGUSTO",
@@ -157,7 +189,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " david.cordoba@utp.ac.pa"
+      "correo": " david.cordoba@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CORRO LOPEZ, YURIAN INES",
@@ -181,7 +215,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " pedro.deleon@utp.ac.pa"
+      "correo": " pedro.deleon@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DE OBALDIA PASTOR, ANDRES GUSTAVO",
@@ -197,7 +233,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " martha.deycaza@utp.ac.pa"
+      "correo": " martha.deycaza@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ESCOBAR SALINAS, ANAYANSI",
@@ -205,7 +243,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " anayansi.escobar@utp.ac.pa"
+      "correo": " anayansi.escobar@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "FERNANDEZ AGUILAR, KARIELIS LISSETT",
@@ -213,7 +253,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " karielis.fernandez@utp.ac.pa"
+      "correo": " karielis.fernandez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GARCIA GONZALEZ, ANTONY DE JESUS",
@@ -221,7 +263,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INVESTIGADOR ESPECIAL EVENTUAL",
-      "correo": " antony.garcia@utp.ac.pa"
+      "correo": " antony.garcia@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GARCIA PRENS, KRISTALL LSETH",
@@ -245,7 +289,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO)",
-      "correo": " guadalupe.gonzalez@utp.ac.pa"
+      "correo": " guadalupe.gonzalez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GONZALEZ JARAMILLO, ALEXI OSVALDO",
@@ -253,7 +299,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " alexi.gonzalez@utp.ac.pa"
+      "correo": " alexi.gonzalez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GUEVARA ATENCIO, VIELKA LIZBETH",
@@ -261,7 +309,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " vielka.guevara@utp.ac.pa"
+      "correo": " vielka.guevara@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GUEVARA CEDEÑO, JESSICA YARELYS",
@@ -269,7 +319,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 15 AÑOS (25%)",
-      "correo": " jessica.guevara@utp.ac.pa"
+      "correo": " jessica.guevara@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HALL MITRE, EDILBERTO",
@@ -277,7 +329,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " edilberto.hall@utp.ac.pa"
+      "correo": " edilberto.hall@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HAYOT ZAPATEIRO, JUAN MIGUEL",
@@ -301,7 +355,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " angel.hernandez3@utp.ac.pa"
+      "correo": " angel.hernandez3@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HURTADO MOSQUERA, DORANSE",
@@ -309,7 +365,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " doranse.hurtado@utp.ac.pa"
+      "correo": " doranse.hurtado@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "IBARRA DE LAN, LUZMILA ANTONIA",
@@ -317,7 +375,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-2 CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " luzmila.ibarra@utp.ac.pa"
+      "correo": " luzmila.ibarra@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "IRIBARREN ARANDA, GUSTAVO ENRIQUE",
@@ -325,7 +385,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " gustavo.iribarren@utp.ac.pa"
+      "correo": " gustavo.iribarren@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LAM SANCHEZ, RICARDO JOSUE",
@@ -341,7 +403,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " aixa.lasso@utp.ac.pa"
+      "correo": " aixa.lasso@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LEONELLI GONZALEZ, MARCO",
@@ -365,7 +429,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " medardo.logreira@utp.ac.pa"
+      "correo": " medardo.logreira@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LOPEZ CABALLERO, RAUL ERNESTO",
@@ -389,7 +455,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " anaclevis.lozano@utp.ac.pa"
+      "correo": " anaclevis.lozano@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LU CARRERA, ALEJANDRA DELFINA",
@@ -405,7 +473,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " roberto.matheus@utp.ac.pa"
+      "correo": " roberto.matheus@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MAYTA THACHAR, ALCIBIADES",
@@ -413,7 +483,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " alcibiades.mayta@utp.ac.pa"
+      "correo": " alcibiades.mayta@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MEDINA CERRUD, CARLOS ALBERTO",
@@ -421,7 +493,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-      "correo": " carlos.medina@utp.ac.pa"
+      "correo": " carlos.medina@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MENA BAZAN, ALEJANDRO ENRIQUE",
@@ -429,7 +503,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " alejandro.mena@utp.ac.pa"
+      "correo": " alejandro.mena@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MENDOZA HERRERA, ELIAS",
@@ -437,7 +513,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " elias.mendoza@utp.ac.pa"
+      "correo": " elias.mendoza@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MERCHAN SPIEGEL, FERNANDO",
@@ -445,7 +523,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 15 AÑOS (25%)",
-      "correo": " fernando.merchan@utp.ac.pa"
+      "correo": " fernando.merchan@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MOJICA CHONG, IVAN OVIDIO",
@@ -461,7 +541,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 30 AÑOS (65%)",
-      "correo": " hector.montes1@utp.ac.pa"
+      "correo": " hector.montes1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MONTILLA BATISTA, ANIBAL ANTONIO",
@@ -469,7 +551,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " anibal.montilla@utp.ac.pa"
+      "correo": " anibal.montilla@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MORALES MAGALLON, JAIRA MELISSA",
@@ -485,7 +569,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " waldo.moran@utp.ac.pa"
+      "correo": " waldo.moran@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MORENO CAMPOS, RICARDO",
@@ -509,7 +595,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " carlos.mosquera@utp.ac.pa"
+      "correo": " carlos.mosquera@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MUÑOZ DIAZ, RIGOBERTO ANTONIO",
@@ -517,7 +605,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " rigoberto.munoz@utp.ac.pa"
+      "correo": " rigoberto.munoz@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MUÑOZ RIOS, EDWIN ORLANDO",
@@ -525,7 +615,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " edwin.munoz1@utp.ac.pa"
+      "correo": " edwin.munoz1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "OCHOA SANDOVAL, MIJAIL",
@@ -533,7 +625,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " mijail.ochoa@utp.ac.pa"
+      "correo": " mijail.ochoa@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "OREFICE HERNANDEZ, SAUL",
@@ -549,7 +643,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " raul.palacio@utp.ac.pa"
+      "correo": " raul.palacio@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PAREDES DE VASQUEZ, MARCELA",
@@ -557,7 +653,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-      "correo": " marcela.paredes@utp.ac.pa"
+      "correo": " marcela.paredes@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PEREA FRANCIS, RAUL HERNANDO",
@@ -565,7 +663,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " raul.perea@utp.ac.pa"
+      "correo": " raul.perea@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PEREZ, RAUL GUILLERMO",
@@ -573,7 +673,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " raul.perez@utp.ac.pa"
+      "correo": " raul.perez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PETROCELLI ROJAS, ITALO ROQUE",
@@ -581,7 +683,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " italo.petrocelli@utp.ac.pa"
+      "correo": " italo.petrocelli@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PITANO PERALTA, TELVIN NORIEL",
@@ -605,7 +709,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " sherlie.portugal@utp.ac.pa"
+      "correo": " sherlie.portugal@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "POVEDA POVEDA, HECTOR ENRIQUE",
@@ -613,7 +719,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 10 AÑOS (15%)",
-      "correo": " hector.poveda@utp.ac.pa"
+      "correo": " hector.poveda@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "QUIEL SERRANO, JULIO ARMANDO",
@@ -621,7 +729,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " julio.quiel@utp.ac.pa"
+      "correo": " julio.quiel@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "QUINTERO BERNAL, JUAN JOSE",
@@ -629,7 +739,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " juan.quintero@utp.ac.pa"
+      "correo": " juan.quintero@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "QUIROZ CORDOBA, ALBERTO ANTONIO",
@@ -637,7 +749,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " alberto.quiroz@utp.ac.pa"
+      "correo": " alberto.quiroz@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "REYES ORTEGA, ERICK EDUARDO",
@@ -677,7 +791,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " orlando.rodriguez2@utp.ac.pa"
+      "correo": " orlando.rodriguez2@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ CHONG, JUAN CARLOS",
@@ -693,7 +809,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": " yeisy.rodriguez@utp.ac.pa"
+      "correo": " yeisy.rodriguez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SALAMIN CERRUD, JONATHAN SAMUEL",
@@ -709,7 +827,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " jorge.salvatierra@utp.ac.pa"
+      "correo": " jorge.salvatierra@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SANFILIPPO LEONE, CARLOS NELLO",
@@ -717,7 +837,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " carlos.sanfilippo@utp.ac.pa"
+      "correo": " carlos.sanfilippo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SANTOS LEMOS, AURELIO ALEXIS",
@@ -725,7 +847,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO 35 AÑOS (75%)",
-      "correo": " aurelio.santos@utp.ac.pa"
+      "correo": " aurelio.santos@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SERRANO PITTI, JUVENTINO ENCARNACION",
@@ -749,7 +873,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " miguel.talavera@utp.ac.pa"
+      "correo": " miguel.talavera@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "URRIOLA GONZALEZ, JEAN CARLOS",
@@ -765,7 +891,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 15 AÑOS (25%)",
-      "correo": " salvador.vargas@utp.ac.pa"
+      "correo": " salvador.vargas@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VILLAMIL CRESPO, GINA ISABELLA",
@@ -781,7 +909,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " alejandro.von@utp.ac.pa"
+      "correo": " alejandro.von@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ZAMBRANO NUÑEZ DE ROJAS, MAYTEE",
@@ -789,7 +919,9 @@
       "facultad": " FACULTAD DE INGENIERÍA ELÉCTRICA",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
-      "correo": " maytee.zambrano@utp.ac.pa"
+      "correo": " maytee.zambrano@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ZARATE ALZAMORA, VICTOR FERNANDO",

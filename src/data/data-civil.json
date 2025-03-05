@@ -5,7 +5,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " hector.acevedo@utp.ac.pa"
+      "correo": " hector.acevedo@utp.ac.pa",
+      "activo": true,
+      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
     },
     {
       "name": "AMBULO MELENDEZ, LEONCIO",
@@ -13,7 +15,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " leoncio.ambulo@utp.ac.pa"
+      "correo": " leoncio.ambulo@utp.ac.pa",
+      "activo": true,
+      "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
     },
     {
       "name": "ARGUELLES CUESTA, ESTHER MARIA",
@@ -21,7 +25,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " esther.arguelles@utp.ac.pa"
+      "correo": " esther.arguelles@utp.ac.pa",
+      "activo": true,
+      "departamento": "DEPARTAMENTO DE CIENCIAS MARÍTIMA Y PORTUARIAS"
     },
     {
       "name": "BARAHONA GONZALEZ, LUIS ANTONIO",
@@ -29,7 +35,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " luis.barahona@utp.ac.pa"
+      "correo": " luis.barahona@utp.ac.pa",
+      "activo": true,
+      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
     },
     {
       "name": "BARRIOS LUCK, RAMON ANTONIO",
@@ -37,7 +45,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " ramon.barrios@utp.ac.pa"
+      "correo": " ramon.barrios@utp.ac.pa",
+      "activo": true,
+      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
     },
     {
       "name": "BATISTA MORENO, ALEXIS OMAR",
@@ -45,7 +55,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " alexis.batista1@utp.ac.pa"
+      "correo": " alexis.batista1@utp.ac.pa",
+      "activo": true,
+      "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
     },
     {
       "name": "BONILLA PIMENTEL DE ORTIZ, ELDA EDITH",
@@ -53,7 +65,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": null
+      "correo": null,
+      "activo": true,
+      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
     },
     {
       "name": "BREA HERNANDEZ, JUAN BAUTISTA",
@@ -61,7 +75,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " juan.brea@utp.ac.pa"
+      "correo": " juan.brea@utp.ac.pa",
+      "activo": true,
+      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
     },
     {
       "name": "CABALLERO MORRISON, KAREN ELENA",
@@ -69,7 +85,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " karen.caballero@utp.ac.pa"
+      "correo": " karen.caballero@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CAMAÑO CEREZO, LICENIO GILBERTO",
@@ -77,7 +95,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " licenio.camano@utp.ac.pa"
+      "correo": " licenio.camano@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CANDANEDO GUEVARA, MARTIN EDMUNDO",
@@ -85,7 +105,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " martin.candanedo@utp.ac.pa"
+      "correo": " martin.candanedo@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CANTO RODRIGUEZ, ALIDES MOISES",
@@ -93,7 +115,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " alides.canto@utp.ac.pa"
+      "correo": " alides.canto@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CARDENAS DE GRACIA, CENOBIO ERNESTO",
@@ -101,7 +125,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " cenobio.cardenas@utp.ac.pa"
+      "correo": " cenobio.cardenas@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CARRERA DELGADO, MATIAS",
@@ -109,7 +135,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " matias.carrera@utp.ac.pa"
+      "correo": " matias.carrera@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CASTILLERO CASTILLERO, MANUEL ARMANDO",
@@ -117,7 +145,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " manuel.castillero@utp.ac.pa"
+      "correo": " manuel.castillero@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CEDEÑO BARRIA, DAVID",
@@ -125,7 +155,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " david.cedeno@utp.ac.pa"
+      "correo": " david.cedeno@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CEDEÑO GUERRERO, NELSON DANIEL",
@@ -133,7 +165,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " nelson.cedeno@utp.ac.pa"
+      "correo": " nelson.cedeno@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CRUZ BONILLA, FLORELIA DEL CARMEN",
@@ -141,7 +175,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " florelia.cruz@utp.ac.pa"
+      "correo": " florelia.cruz@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DIAZ BRAVO, CESAR ALIPIO",
@@ -149,7 +185,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " cesar.diaz1@utp.ac.pa"
+      "correo": " cesar.diaz1@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DOMINGUEZ LECKY, VICCELDA MARIA",
@@ -157,7 +195,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 15 AÑOS (25%)",
-      "correo": " viccelda.dominguez@utp.ac.pa"
+      "correo": " viccelda.dominguez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DOMINGUEZ QUINTERO, LUIS ALBERTO",
@@ -165,7 +205,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " luis.dominguez4@utp.ac.pa"
+      "correo": " luis.dominguez4@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ELIZONDO CANDANEDO, RAUL FRANCISCO",
@@ -173,7 +215,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " raul.elizondo@utp.ac.pa"
+      "correo": " raul.elizondo@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ESCUDERO BUSTAMANTE, VALENTIN",
@@ -181,7 +225,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " valentin.escudero@utp.ac.pa"
+      "correo": " valentin.escudero@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ESPINOSA SANCHEZ, RIOMAR",
@@ -189,7 +235,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " riomar.espinosa@utp.ac.pa"
+      "correo": " riomar.espinosa@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ESQUIVEL LORENZO, ELIAS",
@@ -197,7 +245,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
-      "correo": " elias.esquivel@utp.ac.pa"
+      "correo": " elias.esquivel@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "FLOREZ TABOADA, HERNANDO JOSE",
@@ -205,7 +255,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " hernando.florez@utp.ac.pa"
+      "correo": " hernando.florez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GALLARDO MONTEMAYOR, HARMODIO",
@@ -221,7 +273,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " lorenzo.galvan@utp.ac.pa"
+      "correo": " lorenzo.galvan@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GARCIA MARAÑA, KARINA DEL ROSARIO",
@@ -229,7 +283,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
-      "correo": " karina.garcia@utp.ac.pa"
+      "correo": " karina.garcia@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GIONO MARIN, FRANCO",
@@ -237,7 +293,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " franco.giono@utp.ac.pa"
+      "correo": " franco.giono@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GIRON CANTO, RAUL ALFREDO",
@@ -245,7 +303,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " raul.giron@utp.ac.pa"
+      "correo": " raul.giron@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GONZALEZ SAÑUDO, FRANCISCO JOSE",
@@ -253,7 +313,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " francisco.gonzalez6@utp.ac.pa"
+      "correo": " francisco.gonzalez6@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GRAJALES SAAVEDRA, FRANCISCO JAVIER",
@@ -261,7 +323,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " francisco.grajales@utp.ac.pa"
+      "correo": " francisco.grajales@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GRANT SAMANIEGO, JOSE CONCEPCION",
@@ -269,7 +333,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " jose.grant@utp.ac.pa"
+      "correo": " jose.grant@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GREY GARIBALDI, ARIEL ANTONIO",
@@ -277,7 +343,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 15 AÑOS (25%)",
-      "correo": " ariel.grey@utp.ac.pa"
+      "correo": " ariel.grey@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GUERRA SAVAL, GISSELLE ESTHER",
@@ -285,7 +353,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " gisselle.guerra@utp.ac.pa"
+      "correo": " gisselle.guerra@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GUEVARA MEJIA, TOMAS",
@@ -293,7 +363,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " tomas.guevara1@utp.ac.pa"
+      "correo": " tomas.guevara1@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HARRIS VALIENTE, ANGELINO EMILIO",
@@ -301,7 +373,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " angelino.harris@utp.ac.pa"
+      "correo": " angelino.harris@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HASSELL TORRES, AMADOR",
@@ -309,7 +383,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " amador.hassell@utp.ac.pa"
+      "correo": " amador.hassell@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HERNANDEZ GOMEZ DE KOWALCZYK, ZULEIKA JUDITH",
@@ -317,7 +393,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": " zuleika.hernandez@utp.ac.pa"
+      "correo": " zuleika.hernandez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HERRERA HERRERA, ALFREDO ISAAC",
@@ -325,7 +403,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " alfredo.herrera@utp.ac.pa"
+      "correo": " alfredo.herrera@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HIGUERA GOMEZ, LYDIA JESSICCA",
@@ -333,7 +413,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " lydia.higuera@utp.ac.pa"
+      "correo": " lydia.higuera@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HUANG LIN, CHUN QUAN",
@@ -341,7 +423,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " chun.huang@utp.ac.pa"
+      "correo": " chun.huang@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ICAZA MASCARIN, ANALISSA",
@@ -349,7 +433,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " analissa.icaza@utp.ac.pa"
+      "correo": " analissa.icaza@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "IGLESIAS GUERRA, ESIQUIO IVAN",
@@ -365,7 +451,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " ulises.jimenez@utp.ac.pa"
+      "correo": " ulises.jimenez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "JOHNSON LEE, GINA MICHELLE",
@@ -381,7 +469,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " sidia.justavino@utp.ac.pa"
+      "correo": " sidia.justavino@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LAGUNA CAICEDO, ANGELA BRASILIA",
@@ -389,7 +479,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " angela.laguna@utp.ac.pa"
+      "correo": " angela.laguna@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LAM GONZALEZ, EUFEMIA DEL CARMEN",
@@ -413,7 +505,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " hallain.lezcano@utp.ac.pa"
+      "correo": " hallain.lezcano@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LI LIM, SADDY",
@@ -437,7 +531,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " roberto.loo@utp.ac.pa"
+      "correo": " roberto.loo@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LOPEZ MILLAN, MARILYN YAHIRA",
@@ -445,7 +541,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " marilyn.lopez@utp.ac.pa"
+      "correo": " marilyn.lopez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LORENZO ALVEO, ROMAN BERNARDO",
@@ -453,7 +551,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " roman.lorenzo@utp.ac.pa"
+      "correo": " roman.lorenzo@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MANZANE SEGURA, MEHIDYS TERESA",
@@ -461,7 +561,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " mehidys.manzane@utp.ac.pa"
+      "correo": " mehidys.manzane@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MARENGO POLO, GILBERTO EMANUEL",
@@ -477,7 +579,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
-      "correo": " ernesto.martinez@utp.ac.pa"
+      "correo": " ernesto.martinez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MARTIZ MORAN, GRACIELA MARIA",
@@ -485,7 +589,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " graciela.martiz@utp.ac.pa"
+      "correo": " graciela.martiz@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MEJIA BARBA, GEORGE ENRIQUE",
@@ -501,7 +607,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " everardo.meza@utp.ac.pa"
+      "correo": " everardo.meza@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MEZA MACIAS, EVERARDO CRISTOBAL",
@@ -525,7 +633,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " maria.millan@utp.ac.pa"
+      "correo": " maria.millan@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MIRANDA OTERO, JULIO CESAR",
@@ -533,7 +643,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " julio.miranda@utp.ac.pa"
+      "correo": " julio.miranda@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MOJICA ABREGO, ALEXIS OGEDY",
@@ -541,7 +653,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " alexis.mojica@utp.ac.pa"
+      "correo": " alexis.mojica@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MOJICA MOJICA, VIANETH YISSELL",
@@ -557,7 +671,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " maximo.molina@utp.ac.pa"
+      "correo": " maximo.molina@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MORALES SANTAMARIA, MASSIEL MIROSLAVA",
@@ -573,7 +689,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " felipe.moreno@utp.ac.pa"
+      "correo": " felipe.moreno@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MORGAN HAY, LUIS ALBERTO",
@@ -581,7 +699,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " luis.morgan@utp.ac.pa"
+      "correo": " luis.morgan@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MUÑOZ SAMUDIO, LUIS GABRIEL",
@@ -589,7 +709,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " luis.munoz@utp.ac.pa"
+      "correo": " luis.munoz@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MUÑOZ URRIOLA, MELISABEL DEL CARMEN",
@@ -597,7 +719,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " melisabel.munoz@utp.ac.pa"
+      "correo": " melisabel.munoz@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "NAVARRO, ALGIS ULISES",
@@ -605,7 +729,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " algis.navarro@utp.ac.pa"
+      "correo": " algis.navarro@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "NAVARRO VANUCHI, JAVIER",
@@ -613,7 +739,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " javier.navarro@utp.ac.pa"
+      "correo": " javier.navarro@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "NG PUGA, KA LAI NIEVE",
@@ -621,7 +749,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " kalai.ng@utp.ac.pa"
+      "correo": " kalai.ng@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "NIETO GONZALEZ, CARLOS ANIBAL",
@@ -629,7 +759,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
-      "correo": " carlos.nieto2@utp.ac.pa"
+      "correo": " carlos.nieto2@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "NUÑEZ, MARIA DEL ROSARIO",
@@ -637,7 +769,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " maria.nunez@utp.ac.pa"
+      "correo": " maria.nunez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "OSORIO UGARTE, HAYDEE ISABEL",
@@ -645,7 +779,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " haydee.osorio@utp.ac.pa"
+      "correo": " haydee.osorio@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PALACIOS GONZALEZ, JOSE ROLANDO",
@@ -653,7 +789,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " jose.palacios@utp.ac.pa"
+      "correo": " jose.palacios@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PALACIOS RODRIGUEZ, YIRA ELIZABETH",
@@ -669,7 +807,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " cesar.palacios@utp.ac.pa"
+      "correo": " cesar.palacios@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PASTOR PIMENTEL, SEABELL ANNETTE",
@@ -685,7 +825,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-      "correo": " maria.peralta@utp.ac.pa"
+      "correo": " maria.peralta@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PEREGRINA BONILLA, AARON ABDIEL",
@@ -717,7 +859,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " jorge.quijada@utp.ac.pa"
+      "correo": " jorge.quijada@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "QUINLAND GUDIÑO, JAQUELINE",
@@ -725,7 +869,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1 CON ESTABILIDAD",
-      "correo": " jaqueline.quinland@utp.ac.pa"
+      "correo": " jaqueline.quinland@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "QUIROS ROVIRA, MOHAMAR",
@@ -741,7 +887,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " oscar.ramirez@utp.ac.pa"
+      "correo": " oscar.ramirez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RAMOS ARIPES, YUBAN PASTOR",
@@ -749,7 +897,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " yuban.ramos@utp.ac.pa"
+      "correo": " yuban.ramos@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "REYES BATISTA, ESTEPHANY DEL CARMEN",
@@ -765,7 +915,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " salvador.rodriguez@utp.ac.pa"
+      "correo": " salvador.rodriguez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ GUTIERREZ, RITA DIONELA",
@@ -773,7 +925,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " AYUDANTE DE INVESTIGADOR",
-      "correo": " rita.rodriguez1@utp.ac.pa"
+      "correo": " rita.rodriguez1@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ HARRISON, FELIX ANTONIO",
@@ -781,7 +935,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " felix.rodriguez@utp.ac.pa"
+      "correo": " felix.rodriguez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ TORIBIO, MANUEL ANTONIO",
@@ -789,7 +945,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " manuel.rodriguez7@utp.ac.pa"
+      "correo": " manuel.rodriguez7@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RUIZ AMBULO, BETZY ANAIS",
@@ -797,7 +955,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " betzy.ruiz@utp.ac.pa"
+      "correo": " betzy.ruiz@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SAAVEDRA ACOSTA, NICSA GLADYS",
@@ -813,7 +973,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " casilda.saavedra@utp.ac.pa"
+      "correo": " casilda.saavedra@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SABET-RASEKH CASTILLO, DORSA IRAN",
@@ -829,7 +991,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " deeyvid.saez@utp.ac.pa"
+      "correo": " deeyvid.saez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SALADO CASTILLO, JUAN GUSTAVO",
@@ -837,7 +1001,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " juan.salado1@utp.ac.pa"
+      "correo": " juan.salado1@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SALAZAR HIN, ALBERTO",
@@ -845,7 +1011,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
-      "correo": " alberto.salazar1@utp.ac.pa"
+      "correo": " alberto.salazar1@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SALDAÑA ORTEGA, ELIO MANUEL",
@@ -853,7 +1021,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " elio.saldana@utp.ac.pa"
+      "correo": " elio.saldana@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SAMANIEGO DE LEON, HECTOR SAMUEL",
@@ -869,7 +1039,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " jose.samaniego1@utp.ac.pa"
+      "correo": " jose.samaniego1@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SANCHEZ SARMIENTO DE JARAMILLO, LILIA DEL CARMEN",
@@ -877,7 +1049,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " lilia.sanchez@utp.ac.pa"
+      "correo": " lilia.sanchez@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SANDOVAL FERNANDEZ, HILLARY SOLEY",
@@ -901,7 +1075,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " marina.saval@utp.ac.pa"
+      "correo": " marina.saval@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SEDELMEIER ESCOBAR, HERBERT HANS",
@@ -917,7 +1093,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO 35 AÑOS (75%)",
-      "correo": " brenda.serracin@utp.ac.pa"
+      "correo": " brenda.serracin@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SERRANO GONZALEZ, LETICIA RAQUEL",
@@ -949,7 +1127,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " enrique.tenorio@utp.ac.pa"
+      "correo": " enrique.tenorio@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "TORRES HERNANDEZ DE CUMBRERA, MARGARITA EDITH",
@@ -957,7 +1137,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " margarita.torres@utp.ac.pa"
+      "correo": " margarita.torres@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "TREJOS GOBEA, BERNARDITA",
@@ -965,7 +1147,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " bernardita.trejos@utp.ac.pa"
+      "correo": " bernardita.trejos@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ULLOA ISAZA, DANIEL RAMON",
@@ -973,7 +1157,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " daniel.ulloa@utp.ac.pa"
+      "correo": " daniel.ulloa@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VALDES ATENCIO, JOSE DE LA CRUZ",
@@ -989,7 +1175,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " vivian.valenzuela@utp.ac.pa"
+      "correo": " vivian.valenzuela@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VALLESTER ESPINO, ERICK NAPOLEON",
@@ -997,7 +1185,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " erick.vallester@utp.ac.pa"
+      "correo": " erick.vallester@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VARGAS VERGARA, RAMIRO ELIAS",
@@ -1005,7 +1195,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
-      "correo": " ramiro.vargas@utp.ac.pa"
+      "correo": " ramiro.vargas@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VASQUEZ ARMIEN, MARJA YARIBETT",
@@ -1021,7 +1213,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " ruben.vega@utp.ac.pa"
+      "correo": " ruben.vega@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VELARDE DIAZ, FABIO",
@@ -1037,7 +1231,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " miguel.vergara@utp.ac.pa"
+      "correo": " miguel.vergara@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VERGARA CHEN, CARLOS ADRIAN",
@@ -1045,7 +1241,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " carlos.vergara3@utp.ac.pa"
+      "correo": " carlos.vergara3@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VERGARA VERGARA, NICOMEDES ALEXIS",
@@ -1053,7 +1251,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " nicomedes.vergara@utp.ac.pa"
+      "correo": " nicomedes.vergara@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VILLARREAL VERGARA DE GUIZADO, OBDULIA ODALINA",
@@ -1061,7 +1261,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " obdulia.villarreal@utp.ac.pa"
+      "correo": " obdulia.villarreal@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "WONG CHONG, OSCAR",
@@ -1069,7 +1271,9 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " oscar.wong@utp.ac.pa"
+      "correo": " oscar.wong@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "WONG DIAZ, DAVID",
@@ -1077,6 +1281,8 @@
       "facultad": " FACULTAD DE INGENIERÍA CIVIL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " david.wong@utp.ac.pa"
+      "correo": " david.wong@utp.ac.pa",
+      "activo": true,
+      "departamento": "Sin departamento"
     }
 ]

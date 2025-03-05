@@ -1,6 +1,5 @@
 ---
 import Layout from '@/layouts/Layout.astro';
-import Card from '@/components/Card.astro';
 import CardProfesor from '@/components/CardProfesor.astro';
 import dataSistemas from '@/data/data-sistemas.json';
 import { buildImageUrl } from '@/utils/imageUrlBuilder';
@@ -8,35 +7,41 @@ import { buildImageUrl } from '@/utils/imageUrlBuilder';
 const departamentos = [...new Set(dataSistemas.map(profesor => profesor.departamento).filter(departamento => departamento))];
 
 // Configuración de paginación
-const itemsPerPage = 9; // Cambiado a 9 cards por página
+const itemsPerPage = 12;
 const filteredProfesores = dataSistemas.filter(profesor => profesor.activo);
 const totalPages = Math.ceil(filteredProfesores.length / itemsPerPage);
 ---
 
 <Layout title="GuíaPráctica">
-    <div class="max-w-8xl mx-auto">
-        <section class="flex flex-col items-center">
-            <img src="imagenes/logos_facultades/logo_fisc.webp" alt="Logo de la Facultad de Sistemas Computacionales" class="w-40 h-40 object-cover rounded-lg"/>
-            <h1 class="text-center">Asesores de la Facultad de Ingeniería de Sistemas Computacionales</h1>
+    <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Sección del título y logo -->
+        <section class="flex flex-col items-center py-8">
+            <img src="imagenes/logos_facultades/logo_fisc.webp" alt="Logo de la Facultad de Sistemas Computacionales" class="w-32 h-32 sm:w-40 sm:h-40 object-cover rounded-lg mb-4 sm:mb-6"/>
+            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-center text-gray-800">Asesores de la Facultad de Ingeniería de Sistemas Computacionales</h1>
         </section>
         
         <div class="space-y-8">
-            <div class="flex items-center justify-center mb-4 space-x-3">
-                <label class="font-medium">Filtra por departamento: </label>
-                <select id="departamentoFilter" class="p-2 border rounded">
+            <!-- Filtro -->
+            <div class="flex flex-col sm:flex-row items-center justify-center mb-8 space-y-4 sm:space-y-0 sm:space-x-4">
+                <label class="font-medium text-gray-700 text-sm sm:text-base">Filtra por departamento:</label>
+                <select 
+                    id="departamentoFilter" 
+                    class="p-2 border rounded-lg text-gray-700 text-sm sm:text-base w-full sm:w-auto"
+                >
                     <option value="">Todos los Departamentos</option>
                     {departamentos.map(departamento => (
                         <option value={departamento}>{departamento}</option>
                     ))}
                 </select>
             </div>
-            <div id="profesor-list" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            <!-- Lista de profesores -->
+            <div id="profesor-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
                 {filteredProfesores.map(profesor => (
                     <div class="profesor-card hidden" data-departamento={profesor.departamento}>
                         <CardProfesor 
                             name={profesor.name}
                             image={buildImageUrl(profesor.image)}
-                            facultad={profesor.facultad}
                             edificio={profesor.edificio}
                             posicion={profesor.posicion}
                             correo={profesor.correo}
@@ -44,21 +49,19 @@ const totalPages = Math.ceil(filteredProfesores.length / itemsPerPage);
                     </div>
                 ))}
             </div>  
-            <div class="pagination-controls flex justify-center items-center gap-4 mt-6">
-                <button id="prevPage" class="px-4 py-2 bg-purple-600 text-white rounded-lg disabled:opacity-50 disabled:cursor-not-allowed">
+
+            <!-- Paginación -->
+            <div class="pagination-controls flex justify-center items-center gap-4 mt-8">
+                <button id="prevPage" class="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm sm:text-base">
                     Anterior
                 </button>
-                <span id="pageInfo" class="text-lg font-medium">
+                <span id="pageInfo" class="text-lg font-medium text-gray-700 sm:text-base">
                     Página <span id="currentPage">1</span> de <span id="totalPages">{totalPages}</span>
                 </span>
-                <button id="nextPage" class="px-4 py-2 bg-purple-600 text-white rounded-lg disabled:opacity-50 disabled:cursor-not-allowed">
+                <button id="nextPage" class="px-4 py-2 bg-purple-600 text-white rounded-lg hover:bg-purple-700 transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm sm:text-base">
                     Siguiente
                 </button>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <Card href="/ejemplos" title="Ejemplos" icon="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M21 21l-6 -6" />
-                <Card href="/sugerencias" title="Sugerencias" icon="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1z M14 13l1 -2 M8 18v-1a4 4 0 0 0 -4 -4h-1 M10 12l1.5 -3" />                
-            </div> 
         </div>
     </div>
 
@@ -139,6 +142,65 @@ const totalPages = Math.ceil(filteredProfesores.length / itemsPerPage);
     <style>
         .filter-hidden {
             display: none !important;
+        }
+
+        /* Ajustes adicionales para responsividad */
+        @media (max-width: 640px) {
+            .card {
+                max-width: 100%; /* Asegura que las tarjetas no excedan el ancho en móviles */
+            }
+
+            .card-header {
+                height: 150px; /* Altura reducida para móviles */
+            }
+
+            .card-body {
+                padding: 0.5rem; /* Menos padding en móviles */
+            }
+
+            .card-title {
+                font-size: 0.9rem; /* Tamaño de fuente más pequeño en móviles */
+            }
+
+            .card-text {
+                font-size: 0.75rem; /* Tamaño de fuente más pequeño en móviles */
+            }
+        }
+
+        /* Ajustes para pantallas de 425px */
+        @media (max-width: 425px) {
+            .card-header {
+                height: 130px; /* Altura más reducida para pantallas pequeñas */
+            }
+            .card-img {
+                padding: 6px; /* Reducir padding para aprovechar mejor el espacio */
+            }
+        }
+
+        /* Ajustes para pantallas de 375px */
+        @media (max-width: 375px) {
+            .card-header {
+                height: 110px; /* Altura aún más reducida */
+            }
+            .card-img {
+                padding: 4px; /* Padding mínimo */
+            }
+        }
+
+        /* Ajustes para pantallas de 320px */
+        @media (max-width: 320px) {
+            .card-header {
+                height: 90px; /* Altura mínima para pantallas muy pequeñas */
+            }
+            .card-img {
+                padding: 2px; /* Padding mínimo */
+            }
+            .card-title {
+                font-size: 0.8rem; /* Reducir tamaño del título */
+            }
+            .card-text {
+                font-size: 0.65rem; /* Reducir tamaño del texto */
+            }
         }
     </style>
 </Layout>

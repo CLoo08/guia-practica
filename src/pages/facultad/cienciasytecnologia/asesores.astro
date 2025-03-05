@@ -7,7 +7,7 @@ import { buildImageUrl } from '@/utils/imageUrlBuilder';
 
 const departamentos = [...new Set(dataCienciasyTecnologia.map(profesor => profesor.departamento).filter(departamento => departamento))];
 // Configuración de paginación
-const itemsPerPage = 9; // Cambiado a 9 cards por página
+const itemsPerPage = 12; // Cambiado a 9 cards por página
 const filteredProfesores = dataCienciasyTecnologia.filter(profesor => profesor.activo);
 const totalPages = Math.ceil(filteredProfesores.length / itemsPerPage);
 ---
@@ -35,7 +35,6 @@ const totalPages = Math.ceil(filteredProfesores.length / itemsPerPage);
                         <CardProfesor 
                             name={profesor.name}
                             image={buildImageUrl(profesor.image)}
-                            facultad={profesor.facultad}
                             edificio={profesor.edificio}
                             posicion={profesor.posicion}
                             correo={profesor.correo}

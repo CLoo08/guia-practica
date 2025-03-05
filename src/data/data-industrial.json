@@ -5,7 +5,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": " maritza.aguilar@utp.ac.pa"
+      "correo": " maritza.aguilar@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ALONZO CHRISTOPHER, ALBERTO MANUEL",
@@ -13,7 +15,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " alberto.alonzo@utp.ac.pa"
+      "correo": " alberto.alonzo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ALVARADO URRUTIA, SANTA LIBRADA",
@@ -21,7 +25,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " santa.alvarado@utp.ac.pa"
+      "correo": " santa.alvarado@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ALVAREZ ALVARADO, HUMBERTO RAMON",
@@ -29,7 +35,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " humberto.alvarez@utp.ac.pa"
+      "correo": " humberto.alvarez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ALZAMORA FAJARDO, ALEXIS ARTURO",
@@ -53,7 +61,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " julio.arango@utp.ac.pa"
+      "correo": " julio.arango@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ARAUZ ARAUZ DE TAKAKUWA, RITA DEL CARMEN",
@@ -61,7 +71,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " rita.arauz@utp.ac.pa"
+      "correo": " rita.arauz@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ARCHIBOLD ALVEAR DE MC PHERSON, MARIANA ISABEL",
@@ -69,7 +81,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " mariana.mcpherson1@utp.ac.pa"
+      "correo": " mariana.mcpherson1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ARENAS CARR, NIURCA AMELIA",
@@ -77,7 +91,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " niurca.arenas@utp.ac.pa"
+      "correo": " niurca.arenas@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ARGUDO PARDO, PEDRO",
@@ -85,7 +101,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " pedro.argudo@utp.ac.pa"
+      "correo": " pedro.argudo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "AUSTIN WARD, SIMON ELOY",
@@ -93,7 +111,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " simon.austin@utp.ac.pa"
+      "correo": " simon.austin@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "AVILA BATISTA, LUIS ENRIQUE",
@@ -101,7 +121,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " luis.avila@utp.ac.pa"
+      "correo": " luis.avila@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BAEZA ORTIZ, ERICK PEDRO",
@@ -109,7 +131,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " erick.baeza@utp.ac.pa"
+      "correo": " erick.baeza@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BARRIA DE MARTINEZ, VILMA ESTHER",
@@ -117,7 +141,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " vilma.barria@utp.ac.pa"
+      "correo": " vilma.barria@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BARRIA RIASCO, YESENIA YAMILETH",
@@ -125,7 +151,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " yesenia.barria@utp.ac.pa"
+      "correo": " yesenia.barria@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BARRIA RODRIGUEZ, JAVIER",
@@ -133,7 +161,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " javier.barria@utp.ac.pa"
+      "correo": " javier.barria@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BARRIA WEST, NICOLE ROXANA",
@@ -141,7 +171,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " nicole.barria@utp.ac.pa"
+      "correo": " nicole.barria@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BARSAN DE SALDAÑA, MARIA",
@@ -149,7 +181,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " maria.barsan@utp.ac.pa"
+      "correo": " maria.barsan@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BATISTA MENDIETA, DELVA ODALYS",
@@ -157,7 +191,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-      "correo": " delva.batista@utp.ac.pa"
+      "correo": " delva.batista@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BATISTA PEREZ DE MUÑOZ, LIBIA EDITH",
@@ -165,7 +201,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 25 AÑOS (50%)",
-      "correo": " libia.batista@utp.ac.pa"
+      "correo": " libia.batista@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BATISTA QUINTERO, ANNA PATRICIA",
@@ -173,7 +211,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " anna.batista@utp.ac.pa"
+      "correo": " anna.batista@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BENITEZ, JOSE RAMON",
@@ -181,7 +221,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " jose.benitez1@utp.ac.pa"
+      "correo": " jose.benitez1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BLANCO BARRIOS, LUIS ENRIQUE",
@@ -189,7 +231,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " luis.blanco@utp.ac.pa"
+      "correo": " luis.blanco@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BOSQUEZ AGUILAR, PATRICIO DANIEL",
@@ -197,7 +241,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " patricio.bosquez@utp.ac.pa"
+      "correo": " patricio.bosquez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BOSQUEZ ESPINOSA, ELVIS PASTOR",
@@ -205,7 +251,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " elvis.bosquez@utp.ac.pa"
+      "correo": " elvis.bosquez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BRACHO BERNAL, NIDIA ESTHER",
@@ -213,7 +261,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " nidia.bracho@utp.ac.pa"
+      "correo": " nidia.bracho@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BRADDICK BRAHAM, LUIS ALBERTO",
@@ -221,7 +271,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " luis.braddick@utp.ac.pa"
+      "correo": " luis.braddick@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "BROWN RIGGS, CARLOS LIZANDRO",
@@ -229,7 +281,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " carlos.brown@utp.ac.pa"
+      "correo": " carlos.brown@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CABALLERO DE CAMACHO, NERY MIXILA",
@@ -237,7 +291,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " nery.caballero@utp.ac.pa"
+      "correo": " nery.caballero@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CABALLERO ESTRIBI, ILKA MARISSA",
@@ -253,7 +309,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " ricardo.cajina@utp.ac.pa"
+      "correo": " ricardo.cajina@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CAMARGO DE , JOSEFINA",
@@ -261,7 +319,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO)",
-      "correo": " josefina.camargo@utp.ac.pa"
+      "correo": " josefina.camargo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CARDENAS DE LEON, MARIEL ITZEL",
@@ -277,7 +337,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " alina.cardoze@utp.ac.pa"
+      "correo": " alina.cardoze@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CASTAÑO REYES, CARMEN ELIZABETH",
@@ -285,7 +347,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " carmen.castano@utp.ac.pa"
+      "correo": " carmen.castano@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CENTELLA COLLADO, VICTOR RAMON",
@@ -293,7 +357,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " victor.centella@utp.ac.pa"
+      "correo": " victor.centella@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CERRUD VASQUEZ, ARMANDO",
@@ -301,7 +367,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " armando.cerrud@utp.ac.pa"
+      "correo": " armando.cerrud@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CHARLES FERRARI, ROBERTO IVAN",
@@ -309,7 +377,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " roberto.charles@utp.ac.pa"
+      "correo": " roberto.charles@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CHARRIS GARCIA, EDGAR ANTONIO",
@@ -325,7 +395,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " ariel.cordoba1@utp.ac.pa"
+      "correo": " ariel.cordoba1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CORDOBA AMORES, ELIDA TIRSA",
@@ -333,7 +405,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-      "correo": " elida.cordoba@utp.ac.pa"
+      "correo": " elida.cordoba@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CORREA DOMINGUEZ, JUSTO PASTOR",
@@ -341,7 +415,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " justo.correa@utp.ac.pa"
+      "correo": " justo.correa@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CORREA FLORES DE , SANDY LUZ",
@@ -349,7 +425,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " sandy.correa@utp.ac.pa"
+      "correo": " sandy.correa@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "COULOTTE CARDA, ISAAC ALBERTO",
@@ -357,7 +435,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": " isaac.coulotte@utp.ac.pa"
+      "correo": " isaac.coulotte@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CRUZ SANCHEZ, GILBERTO",
@@ -365,7 +445,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " gilberto.cruz@utp.ac.pa"
+      "correo": " gilberto.cruz@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "CRUZ TORRES, RIGOBERTO",
@@ -373,7 +455,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " rigoberto.cruz@utp.ac.pa"
+      "correo": " rigoberto.cruz@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DALY AYARZA, KARIM ROBERTO",
@@ -381,7 +465,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " karim.daly@utp.ac.pa"
+      "correo": " karim.daly@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DAVIS DE MORENO, YAMILET YOVIRA",
@@ -389,7 +475,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " yamilet.davis@utp.ac.pa"
+      "correo": " yamilet.davis@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DE BOUTAUD MONTERO, ALEJANDRINA AQUILINA",
@@ -397,7 +485,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " alejandrina.boutaud@utp.ac.pa"
+      "correo": " alejandrina.boutaud@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DE GRACIA HARRISON, RAUL",
@@ -405,7 +495,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " raul.degracia1@utp.ac.pa"
+      "correo": " raul.degracia1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DE LA CRUZ LUCK, NUELY CECILIA",
@@ -413,7 +505,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " nuely.delacruz@utp.ac.pa"
+      "correo": " nuely.delacruz@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DE LA GUARDIA GONZALEZ, GABRIELA CECILIA",
@@ -429,7 +523,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " alexander.dominguez3@utp.ac.pa"
+      "correo": " alexander.dominguez3@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "DORATI MALDONADO, YAZMIN DANIXSA",
@@ -437,7 +533,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " yazmin.dorati@utp.ac.pa"
+      "correo": " yazmin.dorati@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ESPINOZA HERNANDEZ, ANDY DICK",
@@ -445,7 +543,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " andy.espinoza@utp.ac.pa"
+      "correo": " andy.espinoza@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ESQUIVEL AROSEMENA, ROXANA ITZEL",
@@ -453,7 +553,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " roxana.esquivel@utp.ac.pa"
+      "correo": " roxana.esquivel@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "FALCON ORTEGA, MELVIN ABDIEL",
@@ -461,7 +563,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " melvin.falcon@utp.ac.pa"
+      "correo": " melvin.falcon@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "FLORES FERNANDEZ, JOSE MANUEL",
@@ -469,7 +573,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " jose.flores3@utp.ac.pa"
+      "correo": " jose.flores3@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GALINDO ALABARCA, MAYURI CECIBELL",
@@ -477,7 +583,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 15 AÑOS (25%)",
-      "correo": " mayuri.galindo@utp.ac.pa"
+      "correo": " mayuri.galindo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GARCES DEL CID, CORNELIO",
@@ -485,7 +593,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " cornelio.garces@utp.ac.pa"
+      "correo": " cornelio.garces@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GARCIA BERNAL DE BENITEZ, DELIA RAQUEL",
@@ -493,7 +603,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " delia.garcia@utp.ac.pa"
+      "correo": " delia.garcia@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GARRIDO IBARRA, RICAURTE",
@@ -501,7 +613,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " ricaurte.garrido@utp.ac.pa"
+      "correo": " ricaurte.garrido@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GOMEZ CEDEÑO, MILENA GINIRA",
@@ -509,7 +623,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " milena.gomez@utp.ac.pa"
+      "correo": " milena.gomez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GOMEZ MORENO, TOMAS",
@@ -517,7 +633,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " tomas.gomez@utp.ac.pa"
+      "correo": " tomas.gomez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GONZALEZ DE PRADO, ENITH GLORIELA",
@@ -525,7 +643,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " enith.gonzalez@utp.ac.pa"
+      "correo": " enith.gonzalez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GONZALEZ MEDINA, PAOLA LISETH",
@@ -533,7 +653,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " paola.gonzalez1@utp.ac.pa"
+      "correo": " paola.gonzalez1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GONZALEZ MONTILLA, ANGEL OVIDIO",
@@ -541,7 +663,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " angel.gonzalez10@utp.ac.pa"
+      "correo": " angel.gonzalez10@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GONZALEZ MORA, HENRY JOEL",
@@ -549,7 +673,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " henry.gonzalez@utp.ac.pa"
+      "correo": " henry.gonzalez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GONZALEZ RAMOS, EDDY",
@@ -557,7 +683,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " eddy.gonzalez@utp.ac.pa"
+      "correo": " eddy.gonzalez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GONZALEZ ROMERO, DALVIS EDECIA",
@@ -565,7 +693,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " dalvis.gonzalez@utp.ac.pa"
+      "correo": " dalvis.gonzalez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GRAELL POVAZ, MARGA ALEXANDRA",
@@ -573,7 +703,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " marga.graell@utp.ac.pa"
+      "correo": " marga.graell@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GUERRA MORALES DE CASTILLO, ZOILA YADIRA",
@@ -581,7 +713,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " zoila.castillo@utp.ac.pa"
+      "correo": " zoila.castillo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "GUEVARA ARJONA, DALYS BETY",
@@ -589,7 +723,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " dalys.guevara@utp.ac.pa"
+      "correo": " dalys.guevara@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HERNANDEZ FERRO, JOSE ROBERTO",
@@ -597,7 +733,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " jose.hernandez13@utp.ac.pa"
+      "correo": " jose.hernandez13@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HERNANDEZ PLAZA, ESMERALDA",
@@ -605,7 +743,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " esmeralda.hernandez@utp.ac.pa"
+      "correo": " esmeralda.hernandez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "HIDALGO ZAMORA, JUDITH ORLANDA",
@@ -613,7 +753,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " judith.hidalgo@utp.ac.pa"
+      "correo": " judith.hidalgo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "IBARRA VEGA, WILFREDO ABEL",
@@ -621,7 +763,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " wilfredo.ibarra@utp.ac.pa"
+      "correo": " wilfredo.ibarra@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "JAEN LAO, AURA ISABEL",
@@ -629,7 +773,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " aura.jaen@utp.ac.pa"
+      "correo": " aura.jaen@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "JIMENEZ, FRANCISCO FRANKLIN",
@@ -637,7 +783,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " francisco.jimenez1@utp.ac.pa"
+      "correo": " francisco.jimenez1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "JIMENEZ, DAVID ALEXIS",
@@ -661,7 +809,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " alfredo.jimenez@utp.ac.pa"
+      "correo": " alfredo.jimenez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LAY CARDENAS, OLGA ROSA",
@@ -669,7 +819,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " olga.lay@utp.ac.pa"
+      "correo": " olga.lay@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LAY MOLINAR, VANESSA DEL CARMEN",
@@ -677,7 +829,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1 CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " vanessa.lay@utp.ac.pa"
+      "correo": " vanessa.lay@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LEGUIZAMO GONZALEZ, SATURNINO",
@@ -685,7 +839,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " saturnino.leguisamo@utp.ac.pa"
+      "correo": " saturnino.leguisamo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LOPEZ LOKAN, FARRAH LINETH",
@@ -701,7 +857,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " cesar.lopez@utp.ac.pa"
+      "correo": " cesar.lopez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LOPEZ TUÑON, RIGOBERTO",
@@ -709,7 +867,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " rigoberto.lopez1@utp.ac.pa"
+      "correo": " rigoberto.lopez1@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LOZANO IRIBARREN, ALBERTO ANTONIO",
@@ -717,7 +877,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " alberto.lozano@utp.ac.pa"
+      "correo": " alberto.lozano@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "LUCAS SALDARRIAGA, EDWIN ALBERTO",
@@ -725,7 +887,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " edwin.lucas@utp.ac.pa"
+      "correo": " edwin.lucas@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MADRID MARQUEZ, SONIA EMERITA",
@@ -741,7 +905,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " baudilio.marquez@utp.ac.pa"
+      "correo": " baudilio.marquez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MARTINEZ AGUILAR, LURIBEL",
@@ -757,7 +923,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " ivan.martinez@utp.ac.pa"
+      "correo": " ivan.martinez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MARTINEZ GUERRA, ELVIS ANTONIO",
@@ -781,7 +949,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " gustavo.mascarin@utp.ac.pa"
+      "correo": " gustavo.mascarin@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MEJIA AROSEMENA, SAHORY MERCEDES",
@@ -789,7 +959,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO)",
-      "correo": " sahory.mejia@utp.ac.pa"
+      "correo": " sahory.mejia@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MIRANDA LARA DE RAMOS, NORIS",
@@ -797,7 +969,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " noris.miranda@utp.ac.pa"
+      "correo": " noris.miranda@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MOLINAR GONZALEZ, GILBERTO ENRIQUE",
@@ -805,7 +979,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " gilberto.molinar@utp.ac.pa"
+      "correo": " gilberto.molinar@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MONTEZA ROBLES, JUVENAL",
@@ -813,7 +989,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " juvenal.monteza@utp.ac.pa"
+      "correo": " juvenal.monteza@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MONZON PAGAN, JOSE RAYMUNDO",
@@ -829,7 +1007,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " luis.morales19@utp.ac.pa"
+      "correo": " luis.morales19@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MORALES MIRANDA, ALICIA",
@@ -837,7 +1017,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " alicia.morales@utp.ac.pa"
+      "correo": " alicia.morales@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MORAN SALAZAR, JUAN JOSE",
@@ -845,7 +1027,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " juan.moran@utp.ac.pa"
+      "correo": " juan.moran@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MORENO CASTILLERO DE HINES, TERESA MERCEDES",
@@ -853,7 +1037,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " teresa.moreno@utp.ac.pa"
+      "correo": " teresa.moreno@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "MORENO CASTILLO, JACKELINE MARIBEL",
@@ -861,7 +1047,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " jackeline.moreno@utp.ac.pa"
+      "correo": " jackeline.moreno@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "NG CORRALES, DIANA GISELLE",
@@ -869,7 +1057,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " diana.ng@utp.ac.pa"
+      "correo": " diana.ng@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "NG CORRALES, LISBETH DEL CARMEN",
@@ -877,7 +1067,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " lisbeth.ng@utp.ac.pa"
+      "correo": " lisbeth.ng@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "OLIVA GONZALEZ, ROLANDO ANTONIO",
@@ -885,7 +1077,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " rolando.oliva@utp.ac.pa"
+      "correo": " rolando.oliva@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ORTIZ GONZALEZ, SIGERICO",
@@ -893,7 +1087,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 20 AÑOS (40%)",
-      "correo": " sigerico.ortiz@utp.ac.pa"
+      "correo": " sigerico.ortiz@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PEÑA RODRGUEZ, JORGE EDWIN",
@@ -901,7 +1097,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " jorge.pena@utp.ac.pa"
+      "correo": " jorge.pena@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PEÑALBA ACHURRA, VANESA ELIZABETH",
@@ -909,7 +1107,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " vanesa.penalba@utp.ac.pa"
+      "correo": " vanesa.penalba@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "PERNETT HENRIQUEZ, LUIS GABRIEL",
@@ -917,7 +1117,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " luis.pernett@utp.ac.pa"
+      "correo": " luis.pernett@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "POLO PIMENTEL, EMILIANO",
@@ -925,7 +1127,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": " emiliano.polo@utp.ac.pa"
+      "correo": " emiliano.polo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "POMBO ESCOBAR, ELINA",
@@ -933,7 +1137,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " elina.pombo@utp.ac.pa"
+      "correo": " elina.pombo@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "QUEZADA FLORES, RONALD",
@@ -941,7 +1147,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " ronald.quezada@utp.ac.pa"
+      "correo": " ronald.quezada@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "QUIEL CASTILLO, EMMANUEL ARMANDO",
@@ -981,7 +1189,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " eugenia.reseda@utp.ac.pa"
+      "correo": " eugenia.reseda@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RIVERA GONZALEZ, RICARDO EFREN",
@@ -989,7 +1199,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " ricardo.rivera@utp.ac.pa"
+      "correo": " ricardo.rivera@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RIVERA RIVERA, JOSE JUSTINIANO",
@@ -997,7 +1209,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " jose.rivera10@utp.ac.pa"
+      "correo": " jose.rivera10@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RIVERA WALKER, RICARDO ADOLFO",
@@ -1005,7 +1219,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " ricardo.rivera6@utp.ac.pa"
+      "correo": " ricardo.rivera6@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ ADAMES, IVETTE MARITZA",
@@ -1013,7 +1229,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " ivette.rodriguez@utp.ac.pa"
+      "correo": " ivette.rodriguez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ BATISTA, ALCIBIADES",
@@ -1021,7 +1239,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " alcibiades.rodriguez@utp.ac.pa"
+      "correo": " alcibiades.rodriguez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ JARAMILLO, GISELA MARCELINA",
@@ -1029,7 +1249,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " gisela.rodriguez@utp.ac.pa"
+      "correo": " gisela.rodriguez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ LASSO, IRAIDA MAGALY",
@@ -1037,7 +1259,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": " iraida.rodriguez@utp.ac.pa"
+      "correo": " iraida.rodriguez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ MARQUINEZ DE DE ICAZA, JEANNETTE DEL CARMEN",
@@ -1053,7 +1277,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " jovana.rodriguez@utp.ac.pa"
+      "correo": " jovana.rodriguez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ PEREZ, DIOGENES ALBERTO",
@@ -1061,7 +1287,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " diogenes.rodriguez@utp.ac.pa"
+      "correo": " diogenes.rodriguez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RODRIGUEZ PEREZ, MAGDALA IRINA",
@@ -1069,7 +1297,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " magdala.rodriguez@utp.ac.pa"
+      "correo": " magdala.rodriguez@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "ROMERO CARR, NURIA YAXIELA",
@@ -1093,7 +1323,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " teresa.rowe@utp.ac.pa"
+      "correo": " teresa.rowe@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "RUIZ RUIZ, ISRAEL ANTONIO",
@@ -1101,7 +1333,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " israel.ruiz@utp.ac.pa"
+      "correo": " israel.ruiz@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SALGADO BERNAL, ELIZABETH",
@@ -1109,7 +1343,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " elizabeth.salgado@utp.ac.pa"
+      "correo": " elizabeth.salgado@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SANCHEZ ESCARTIN, BETHSY ELISIA",
@@ -1133,7 +1369,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " analida.sanjur@utp.ac.pa"
+      "correo": " analida.sanjur@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SANJUR HERRERA, ISAIAS",
@@ -1141,7 +1379,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " isaias.sanjur@utp.ac.pa"
+      "correo": " isaias.sanjur@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SANTAMARIA RODRIGUEZ, ICENIT",
@@ -1149,7 +1389,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " icenit.santamaria@utp.ac.pa"
+      "correo": " icenit.santamaria@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SATURNO BARAHONA, MONICA DEL CARMEN",
@@ -1165,7 +1407,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " ricardo.serrano@utp.ac.pa"
+      "correo": " ricardo.serrano@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SEVILLA SANDOVAL, SONIA DEL SOCORRO",
@@ -1173,7 +1417,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " sonia.sevilla@utp.ac.pa"
+      "correo": " sonia.sevilla@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SOLER MENDIZABAL, YELENA ESTHER",
@@ -1181,7 +1427,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " yelena.soler@utp.ac.pa"
+      "correo": " yelena.soler@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "SOLIS BARAHONA, SOTERO ERNESTO",
@@ -1189,7 +1437,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " sotero.solis@utp.ac.pa"
+      "correo": " sotero.solis@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "TORRES CEDEÑO, NESTOR ENRIQUE",
@@ -1197,7 +1447,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " nestor.torres@utp.ac.pa"
+      "correo": " nestor.torres@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "TORRES MOLINARES, CECIBEL ITZEL",
@@ -1205,7 +1457,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " cecibel.torres@utp.ac.pa"
+      "correo": " cecibel.torres@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "TORRES ORTEGA, PRAXEDES ANTONIO",
@@ -1213,7 +1467,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " praxedes.torres@utp.ac.pa"
+      "correo": " praxedes.torres@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "URIETA MARIN, IZAEL",
@@ -1221,7 +1477,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " izael.urieta@utp.ac.pa"
+      "correo": " izael.urieta@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VALDES GONDOLA, FRANCISCO",
@@ -1229,7 +1487,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " francisco.valdes@utp.ac.pa"
+      "correo": " francisco.valdes@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VALDIVIESO REYES, ERICK BENIGNO",
@@ -1237,7 +1497,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-3",
-      "correo": " erick.valdivieso@utp.ac.pa"
+      "correo": " erick.valdivieso@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VARGAS GONZALEZ, ELIS ABDIEL",
@@ -1245,7 +1507,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " elis.vargas@utp.ac.pa"
+      "correo": " elis.vargas@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VEGA GUEVARA, LUIS ENRIQUE",
@@ -1253,7 +1517,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " luis.vega@utp.ac.pa"
+      "correo": " luis.vega@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VERGARA VILLARREAL, GABRIEL",
@@ -1261,7 +1527,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " gabriel.vergara@utp.ac.pa"
+      "correo": " gabriel.vergara@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VILLARREAL GALVEZ, ALEX MANUEL",
@@ -1269,7 +1537,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " INSTRUCTOR A-1",
-      "correo": " alex.villarreal@utp.ac.pa"
+      "correo": " alex.villarreal@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VILLARREAL MELGAR, YURI ANTONIO",
@@ -1277,7 +1547,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " yuri.villarreal@utp.ac.pa"
+      "correo": " yuri.villarreal@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VILLEGAS LONDOÑO DE VILLEGAS, LAURA VICTORIA",
@@ -1285,7 +1557,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 25 AÑOS (50%)",
-      "correo": " laura.villegas@utp.ac.pa"
+      "correo": " laura.villegas@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "VIRZI DELIJA, VIANETTE VESNA",
@@ -1293,7 +1567,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " vianette.virzi@utp.ac.pa"
+      "correo": " vianette.virzi@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "WATSON SKIPTON, ANDRETI ADRIAN",
@@ -1301,7 +1577,9 @@
       "facultad": " FACULTAD DE INGENIERÍA INDUSTRIAL",
       "edificio": " EDIFICIO # 1 (CVLS)",
       "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " andreti.watson@utp.ac.pa"
+      "correo": " andreti.watson@utp.ac.pa",      
+      "activo": true,
+      "departamento": "Sin departamento"
     },
     {
       "name": "YANISSELLI MOLINA, GIANCARLO",

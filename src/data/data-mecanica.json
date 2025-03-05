@@ -5,7 +5,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " jessie.abrego@utp.ac.pa"
+    "correo": " jessie.abrego@utp.ac.pa",    
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ACOSTA PEÑALBA, CRISTIAN ANTONIO",
@@ -13,7 +15,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " cristian.acosta@utp.ac.pa"
+    "correo": " cristian.acosta@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "AGUILAR GALLARDO, ORLANDO ALEXIS",
@@ -21,7 +25,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-    "correo": " orlando.aguilar@utp.ac.pa"
+    "correo": " orlando.aguilar@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ALDEANO DELGADO, COBY ANTONIO",
@@ -37,7 +43,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-    "correo": " jaroslava.allen@utp.ac.pa"
+    "correo": " jaroslava.allen@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ALMANZA VALDES, TERESIN ABDIEL",
@@ -53,7 +61,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " jose.andrion1@utp.ac.pa"
+    "correo": " jose.andrion1@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ATENCIO OCHOA, PACIFICO ISAAC",
@@ -61,7 +71,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " pacifico.atencio@utp.ac.pa"
+    "correo": " pacifico.atencio@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "AYARZA SANCHES, IAN DANIEL",
@@ -85,7 +97,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " ilka.banfield@utp.ac.pa"
+    "correo": " ilka.banfield@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "BAZAN BOLAÑOS, TOMAS",
@@ -93,7 +107,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " tomas.bazan@utp.ac.pa"
+    "correo": " tomas.bazan@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "BETHANCOURT POMARES DE ESCOBAR, GEOMARA ALICIA",
@@ -101,7 +117,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " geomara.bethancourt@utp.ac.pa"
+    "correo": " geomara.bethancourt@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "BLANDON RODRIGUEZ, JUAN",
@@ -109,7 +127,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-    "correo": " juan.blandon@utp.ac.pa"
+    "correo": " juan.blandon@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "BOYD PEREZ, WAGNER ENRIQUE",
@@ -117,7 +137,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " wagner.boyd@utp.ac.pa"
+    "correo": " wagner.boyd@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "BOYD VERGARA, ALEJANDRO GABRIEL",
@@ -133,7 +155,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " olmedo.caceres1@utp.ac.pa"
+    "correo": " olmedo.caceres1@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CASTILLO BALBOA, FERNANDO",
@@ -141,7 +165,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO 35 AÑOS (75%)",
-    "correo": " fernando.castillo@utp.ac.pa"
+    "correo": " fernando.castillo@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CASTILLO PINZON, FERNANDO JOSE",
@@ -165,7 +191,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " gloria.cedeno@utp.ac.pa"
+    "correo": " gloria.cedeno@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CEDEÑO RODRIGUEZ, YOXSALY YAMILETH",
@@ -181,7 +209,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " manuel.cereijo@utp.ac.pa"
+    "correo": " manuel.cereijo@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CERRUD VILLALOBOS, EDUARDO ENRIQUE",
@@ -189,7 +219,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " eduardo.cerrud@utp.ac.pa"
+    "correo": " eduardo.cerrud@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CESPEDES MORANTE DE DIAZ, MARIA ELIZABETH",
@@ -197,7 +229,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO 35 AÑOS (75%)",
-    "correo": " maria.cespedes@utp.ac.pa"
+    "correo": " maria.cespedes@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CHANG LIU, JIMMY",
@@ -205,7 +239,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " jimmy.chang@utp.ac.pa"
+    "correo": " jimmy.chang@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CHANG QIU, YUNG FUN",
@@ -213,7 +249,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " yung.chang@utp.ac.pa"
+    "correo": " yung.chang@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CHEN AUSTIN, MIGUEL ALEJANDRO",
@@ -221,7 +259,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
-    "correo": " miguel.chen@utp.ac.pa"
+    "correo": " miguel.chen@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CHUNG CAMARGO, KATHERINE LISSETTE",
@@ -237,7 +277,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-2 CON ESTABILIDAD 35 AÑOS (75%)",
-    "correo": " esteban.coronado@utp.ac.pa"
+    "correo": " esteban.coronado@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "CORONADO SANCHEZ, GILBERTO",
@@ -245,7 +287,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " gilberto.coronado@utp.ac.pa"
+    "correo": " gilberto.coronado@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "DE LA CRUZ ARCIA, JORGE ENRIQUE",
@@ -253,7 +297,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " jorge.cruzarcia@utp.ac.pa"
+    "correo": " jorge.cruzarcia@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "DE LEON MORENO, DORIS JULIA",
@@ -261,7 +307,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " doris.leon@utp.ac.pa"
+    "correo": " doris.leon@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "DIAZ GONZALEZ, JOVANNY ARIEL",
@@ -269,7 +317,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " jovanny.diaz@utp.ac.pa"
+    "correo": " jovanny.diaz@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "DOMINGUEZ CERRUD, RENAUL",
@@ -285,7 +335,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-    "correo": " carmen.dominguez@utp.ac.pa"
+    "correo": " carmen.dominguez@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "DUKE WALKER, VASCO OMAR",
@@ -293,7 +345,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " vasco.duke@utp.ac.pa"
+    "correo": " vasco.duke@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "DURAN CASTILLO, GUADALUPE DEL CARMEN",
@@ -301,7 +355,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " guadalupe.duran@utp.ac.pa"
+    "correo": " guadalupe.duran@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ESPINO KANT, FIDIAS ANTONIO",
@@ -309,7 +365,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " fidias.espino@utp.ac.pa"
+    "correo": " fidias.espino@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "FRANCO OJO, JORGE ISAAC",
@@ -317,7 +375,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-    "correo": " jorge.franco@utp.ac.pa"
+    "correo": " jorge.franco@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "FRIAS SOTO DE UREÑA, ELSI AMADIN",
@@ -325,7 +385,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " elsi.frias@utp.ac.pa"
+    "correo": " elsi.frias@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "FUENTES RODRIGUEZ, ORLANDO JAIR",
@@ -341,7 +403,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " alexis.gaitan1@utp.ac.pa"
+    "correo": " alexis.gaitan1@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "GALAGARZA MARTINEZ, EDSON STEVENS",
@@ -357,7 +421,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " elvis.garcia3@utp.ac.pa"
+    "correo": " elvis.garcia3@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "GARCIA SANJUR, GABRIEL GEARMEIN",
@@ -373,7 +439,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-    "correo": " oscar.garibaldi@utp.ac.pa"
+    "correo": " oscar.garibaldi@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "GONZALEZ BARRANTES, DANIEL SAJONI",
@@ -389,7 +457,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
-    "correo": " griselda.gonzalez@utp.ac.pa"
+    "correo": " griselda.gonzalez@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "GONZALEZ SERRUD, SERGIO EFRAIN",
@@ -405,7 +475,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " sohan.gordhanbhai@utp.ac.pa"
+    "correo": " sohan.gordhanbhai@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "HENRIQUEZ ESPINOSA, FELIX RAMON",
@@ -413,7 +485,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-    "correo": " felix.henriquez@utp.ac.pa"
+    "correo": " felix.henriquez@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "HENRIQUEZ MENDOZA, GIL BLAS",
@@ -421,7 +495,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-    "correo": " gilblas.henriquez@utp.ac.pa"
+    "correo": " gilblas.henriquez@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "HERNANDEZ CIGARRUISTA, GEMILY NOHELI",
@@ -437,7 +513,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " anet.herrera@utp.ac.pa"
+    "correo": " anet.herrera@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "HERRERA MARIN, LISSETTE YASSIEL",
@@ -453,7 +531,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " plinio.hines@utp.ac.pa"
+    "correo": " plinio.hines@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "JAKITS NIETO, CHRISTOPHER THOMAS",
@@ -469,7 +549,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO)",
-    "correo": " arthur.james@utp.ac.pa"
+    "correo": " arthur.james@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "JARAMILLO CHANG, CESAR AUGUSTO",
@@ -477,7 +559,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " cesar.jaramillo@utp.ac.pa"
+    "correo": " cesar.jaramillo@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "JIMENEZ JOHN, MILAGROS YAVEL",
@@ -493,7 +577,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 15 AÑOS (25%)",
-    "correo": " miguel.jovane@utp.ac.pa"
+    "correo": " miguel.jovane@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "LAM VARGAS, ESTEBAN",
@@ -501,7 +587,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-    "correo": " esteban.lam@utp.ac.pa"
+    "correo": " esteban.lam@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "LECARO BARRIOS, GIULIANA PAOLA",
@@ -549,7 +637,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " vielkis.castillo@utp.ac.pa"
+    "correo": " vielkis.castillo@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "LOPEZ GALLEGOS, GABRIEL OMAR",
@@ -565,7 +655,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " guillermo.lopez2@utp.ac.pa"
+    "correo": " guillermo.lopez2@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MACIAS LOMBARDO, EMELINA DEL CARMEN",
@@ -573,7 +665,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " emelina.macias@utp.ac.pa"
+    "correo": " emelina.macias@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MADRID CASTILLO, PAUL EDUARDO",
@@ -581,7 +675,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " paul.madrid@utp.ac.pa"
+    "correo": " paul.madrid@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MARIN MORALES, FRANCISCO GUILLERMO",
@@ -589,7 +685,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " francisco.marin2@utp.ac.pa"
+    "correo": " francisco.marin2@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MARRIAGA QUINTERO, ANA LUCIA",
@@ -613,7 +711,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " evelyn.mascarin@utp.ac.pa"
+    "correo": " evelyn.mascarin@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MEDINA GONZALEZ, IVAN JAVIER",
@@ -621,7 +721,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " ivan.medina@utp.ac.pa"
+    "correo": " ivan.medina@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MON ALVARADO, RICARDO ANTONIO",
@@ -629,7 +731,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-    "correo": " ricardo.mon@utp.ac.pa"
+    "correo": " ricardo.mon@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MOORE VILLARREAL, MIRTHA YADIRA",
@@ -637,7 +741,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " mirtha.moore@utp.ac.pa"
+    "correo": " mirtha.moore@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MORA GUERRA, DAFNI YENIVETH",
@@ -645,7 +751,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO)",
-    "correo": " dafni.mora@utp.ac.pa"
+    "correo": " dafni.mora@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "MORENO, MIGUEL JOSE",
@@ -669,7 +777,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " santo.mudarra@utp.ac.pa"
+    "correo": " santo.mudarra@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "OJO REYES, ALEXIS",
@@ -677,7 +787,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " alexis.ojo@utp.ac.pa"
+    "correo": " alexis.ojo@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ORTEGA CASTRO, DUGEIDIS YORQUELIS",
@@ -685,7 +797,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " dugeidis.ortega@utp.ac.pa"
+    "correo": " dugeidis.ortega@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ORTEGA DEL ROSARIO, MARIA DE LOS ANGELES",
@@ -693,7 +807,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
-    "correo": " maria.ortega@utp.ac.pa"
+    "correo": " maria.ortega@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ORTEGA MAYORGA, ARIAKNA ELIZABET",
@@ -709,7 +825,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " paola.palacios@utp.ac.pa"
+    "correo": " paola.palacios@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "PARKER BOSQUEZ, ERIC ADOLFO",
@@ -717,7 +835,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " eric.parker@utp.ac.pa"
+    "correo": " eric.parker@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "PEÑA AGUILERA, FELIPE GREGORIO",
@@ -725,7 +845,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " felipe.pena@utp.ac.pa"
+    "correo": " felipe.pena@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "PEÑA CHAVEZ, WILFREDO JAVIER",
@@ -733,7 +855,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " wilfredo.pena@utp.ac.pa"
+    "correo": " wilfredo.pena@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "PEÑA JORDAN, CARLOS ALBERTO",
@@ -749,7 +873,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " ricardo.perez5@utp.ac.pa"
+    "correo": " ricardo.perez5@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "PINTO CARDENAS, FRANCISCO JAVIER",
@@ -765,7 +891,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " cesar.pinzon1@utp.ac.pa"
+    "correo": " cesar.pinzon1@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "PLAZAOLA, CARLOS RAMON",
@@ -773,7 +901,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " carlos.plazaola@utp.ac.pa"
+    "correo": " carlos.plazaola@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "PORTILLO LOPEZ, DIMAS ELOY",
@@ -781,7 +911,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-    "correo": " dimas.portillo@utp.ac.pa"
+    "correo": " dimas.portillo@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "QUINTERO FUENTES, LUIS ALBERTO",
@@ -789,7 +921,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-    "correo": " luis.quintero2@utp.ac.pa"
+    "correo": " luis.quintero2@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "QUINTERO QUINTERO, EZEQUIEL ENRIQUE",
@@ -797,7 +931,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " ezequiel.quintero1@utp.ac.pa"
+    "correo": " ezequiel.quintero1@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "REYES RODRIGUEZ, RICARDO ALFONSO",
@@ -805,7 +941,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " ricardo.reyes1@utp.ac.pa"
+    "correo": " ricardo.reyes1@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "REYNA BARRIA, JAHIR ANTONIO",
@@ -813,7 +951,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-1",
-    "correo": " jahir.reyna@utp.ac.pa"
+    "correo": " jahir.reyna@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "RIVERA GONZALEZ, CARLOS ALBERTO",
@@ -829,7 +969,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-    "correo": " humberto.rodriguez@utp.ac.pa"
+    "correo": " humberto.rodriguez@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "RODRIGUEZ PEREZ, AMILKAR NORIEL",
@@ -837,7 +979,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " amilkar.rodriguez@utp.ac.pa"
+    "correo": " amilkar.rodriguez@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "ROSS ZANET FLETCHER, JOSE FERNANDO",
@@ -853,7 +997,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " lino.ruiz@utp.ac.pa"
+    "correo": " lino.ruiz@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "SANCHEZ FLOREZ, HUMBERTO ARNOLDO",
@@ -861,7 +1007,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " humberto.sanchez1@utp.ac.pa"
+    "correo": " humberto.sanchez1@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "SANCHEZ GUERRERO, ERICK ELOY",
@@ -869,7 +1017,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " erick.sanchez@utp.ac.pa"
+    "correo": " erick.sanchez@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "SANCHEZ URRUTIA, VICTOR JOSE",
@@ -877,7 +1027,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
-    "correo": " victor.sanchez@utp.ac.pa"
+    "correo": " victor.sanchez@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "SANJUR EVANS, DILAN ALBERTO",
@@ -893,7 +1045,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " justo.santamaria@utp.ac.pa"
+    "correo": " justo.santamaria@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "SANTANA GOVEA, MARIEL ALEXIS",
@@ -901,7 +1055,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " mariel.santana@utp.ac.pa"
+    "correo": " mariel.santana@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "SILVERA LOPEZ, RAFAEL MOISES",
@@ -909,7 +1065,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO 35 AÑOS (75%)",
-    "correo": " rafael.silvera@utp.ac.pa"
+    "correo": " rafael.silvera@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "STANZIOLA MARTÍNEZ, EDUARDO ANTONIO",
@@ -941,7 +1099,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " gregorio.tunon@utp.ac.pa"
+    "correo": " gregorio.tunon@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "VALDES GONZALEZ, NITZA ESTHER",
@@ -949,7 +1109,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " nitza.valdes@utp.ac.pa"
+    "correo": " nitza.valdes@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "VALDES PINTO, HORRACE VEARL",
@@ -957,7 +1119,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " INSTRUCTOR A-3",
-    "correo": " horrace.valdes@utp.ac.pa"
+    "correo": " horrace.valdes@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "VARGAS CORTEZ, SAID YASSER",
@@ -973,7 +1137,9 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " benigno.vargas@utp.ac.pa"
+    "correo": " benigno.vargas@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   },
   {
     "name": "VÁSQUEZ, ERIC",
@@ -1005,6 +1171,8 @@
     "facultad": " FACULTAD DE INGENIERÍA MECÁNICA",
     "edificio": " EDIFICIO # 1 (CVLS)",
     "posicion": " PROFESOR ESPECIAL EVENTUAL",
-    "correo": " irving.villarreal2@utp.ac.pa"
+    "correo": " irving.villarreal2@utp.ac.pa",      
+    "activo": true,
+    "departamento": "Sin departamento"
   }
 ]
