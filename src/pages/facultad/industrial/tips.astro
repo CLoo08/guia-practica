@@ -1,65 +1,263 @@
 ---
-import Layout from '@/layouts/Layout.astro';
-import Card from '@/components/Card.astro';
+// Importar componentes
 import CardTips from '@/components/CardTips.astro';
-import { SEO } from "astro-seo"
+import Layout from '@/layouts/Layout.astro';
+import Bombilla from '@/components/iconos/Bombilla.astro';
+import Dotsnueve from '@/components/iconos/Dotsnueve.astro';
+import DotsEsquina from '@/components/iconos/DotsEsquina.astro';
 
-// Definir la interfaz Props y extraer el título de las propiedades
-interface Props {
-	title: string;
-}
-
-const { title } = Astro.props;
+// Datos de ejemplo para los testimonios
+const testimonials = [
+  {
+    id: '1',
+    quote: `
+      <ul class="list-disc ml-6 space-y-2 text-xl">
+        <li>Estilo formal y riguroso. Emplear lenguaje técnico preciso.</li>
+		<li>Evita coloquialismos</li>
+        <li>Estructura lógica y concisa.</li>
+		<li>Párrafos breves con jerarquía clara (introducción, desarrollo, conclusión).</li>
+        <li>Haz una revisión exhaustiva de tu ortográfica ycoherencia argumental</li>
+		<li>¡Recuerda mantén un formato unificado!</li>
+      </ul>
+    `,
+    name: 'Redacción y Estilo',
+    username: '@eleditor',
+    avatar: '/imagenes/tips/ilustracion-redaccion.webp',
+    size: 'small',
+    image: '/imagenes/tips/redaccion.webp'
+  },
+  {
+    id: '2',
+    quote: `
+      <ul class="list-disc ml-6 space-y-3 mt-8 text-xl">
+        <li>Establece un cronograma realista.</li>
+        <li>Dedica tiempo específico para la investigación.</li>
+        <li>Reserva tiempo para revisiones y correcciones.</li>
+        <li>Mantén reuniones regulares con tu asesor.</li>
+      </ul>
+    `,
+    name: 'Organización del Tiempo',
+    username: '@eltiempoesoro',
+    avatar: '/imagenes/tips/agenda.webp',
+    size: 'small',
+    image: '/imagenes/tips/gestion-del-tiempo.webp'
+  },
+  {
+    id: '3',
+    quote: `
+      <ul class="list-disc ml-6 space-y-3 mt-8 text-xl">
+        <li>Utiliza fuentes académicas confiables.</li>
+        <li>Mantén un registro detallado de tus referencias.</li>
+        <li>Contrasta diferentes fuentes de información.</li>
+        <li>Utiliza el formato APA o IEEE para escribir tus referencias.</li>
+      </ul>
+    `,
+    name: 'Investigación',
+    username: '@brennagoyette',
+    avatar: '/imagenes/tips/avatar-investigacion.webp',
+    size: 'small',
+    image: '/imagenes/tips/investigacion.webp'
+  },
+  {
+    id: '4',
+    quote: `  
+		<ul class="list-disc ml-6 mt-8 text-xl">
+			<li>Sigue el formato establecido por tu facultad.</li>
+			<li>Mantén consistencia en la presentación.</li>
+			<li>Incluye gráficos y tablas relevantes.</li>
+			<li>Se conciso, no te extiendas de más.</li>
+		</ul>
+    `,
+    name: 'Presentación',
+    username: '',
+    avatar: '/imagenes/tips/avatar-presentacion.webp',
+    size: 'small',
+    image: '/imagenes/tips/presentacion.webp'
+  },
+  {
+    id: '5',
+    quote: `  
+		<ul class="list-disc ml-6 mt-8 text-xl">
+			<li>SGuía completa de redacción académica</li>
+			<li>Herramientas para gestión del tiempo</li>
+			<li>Plantillas de presentación profesional</li>
+		</ul>
+    `,
+    name: 'Recursos Adicionales',
+    username: '',
+    avatar: '/imagenes/tips/avatar-recursos.webp',
+    size: 'small',
+    image: '/imagenes/tips/recursos.webp'
+  }
+];
 ---
 
-<SEO
-	title="GuíaPráctica - Tips de la Facultad de Ingeniería en Sistemas Computacionales"
-	description="GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional."	
-	openGraph={{
-		basic: {
-			title: "GuíaPráctica - Universidad Tecnológica de Panamá",
-			type: "website",
-			image: "/imagenes/logo_utp.webp",
-			url: Astro.url.href
-		},
-		optional: {
-			description: "GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
-			locale: "es_ES"
-		}
-	}}
-	twitter={{
-		card: "summary_large_image",
-		site: "@GuíaPráctica",
-		title: "GuíaPráctica",
-		description: "GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
-		image: "/imagenes/logo_utp.webp"
-	}}
-	extend={{
-		link: [{ rel: "icon", href: "/imagenes/favicon.ico" }],
-		meta: [
-			{ name: "author", content: "Christian Loo - Desarrollador de Software" },
-			{ name: "robots", content: "index, follow" },
-			{ name: "theme-color", content: "#7a1c79" }
-		]
-	}}
-/>
-
 <Layout title="GuíaPráctica">
-	<div class="container mx-auto">		
-		<div class="space-y-8">
-			<CardTips/>
-
-			<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-				<Card href="/pasos" title="Pasos a Seguir" description="" icon="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1z M14 13l1 -2 M8 18v-1a4 4 0 0 0 -4 -4h-1 M10 12l1.5 -3" />
-				<Card href="/ejemplos" title="Ejemplos" description=""  icon="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M21 21l-6 -6" />
+	<CardTips>
+		<!-- Bloque 1: Título principal -->
+		<div class="col-span-3 md:col-span-3 bg-[#deb71d] rounded-lg shadow-md p-4 flex flex-col justify-center relative">
+			<!-- Bombilla como fondo -->
+			<div class="absolute top-[0%] right-[0%] rotate-45 z-0">
+				<Bombilla 
+					class="w-56 h-56 opacity-30" 
+					stroke="rgba(255, 255, 255, 0.5)" 
+					fill="rgba(255, 255, 255, 0.1)"
+				/>
+			</div>  
+			<!-- Dots -->
+			<div class="absolute bottom-4 left-4 rotate-180 z-0">
+				<DotsEsquina
+					class="w-20 h-20 sm:w-28 sm:h-28 lg:w-40 lg:h-40"
+					stroke="rgba(255, 255, 255, 0.5)"
+					fill="rgba(255, 255, 255, 0.1)"
+				/>
+			</div>
+			<!-- Contenido principal -->
+			<h1 class="text-5xl font-bold text-slate-900 z-10">Tips y Consejos Prácticos</h1>
+			<h2 class="text-3xl font-semibold mt-2 text-white z-10">¡Elabora tu proyecto como un profesional!</h2>
+			<p class="text-xl font-medium p-4 text-white mt-2 bg-green-800 rounded-lg inline-block w-fit z-10">
+			Estructura clara, contenido impecable y presentación que enamora.
+			</p>
+		</div>
+  
+		<!-- Bloque 2: Redacción y Estilo -->
+		<div class="col-span-3 md:col-span-3 col-start-1 row-start-2 md:row-start-2 relative rounded-lg shadow-md overflow-hidden">
+			{testimonials[0]?.image && (
+			<img
+				src={testimonials[0].image}
+				alt={testimonials[0].name}
+				class="absolute inset-0 w-full h-full object-cover"
+			/>
+			)}
+			<!-- Capa oscura para contraste -->
+			<div class="absolute inset-0 bg-black bg-opacity-70"></div>
+			<!-- Contenedor del contenido superpuesto -->
+			<div class="relative z-10 p-4 h-full flex flex-col">
+				<div class="quote overflow-y-auto text-white text-sm flex-grow mt-4" set:html={testimonials[0]?.quote}></div>
+				<div class="author flex items-center mt-4">
+					{testimonials[0]?.avatar && (
+					<img src={testimonials[0].avatar} alt={testimonials[0].name} class="w-10 h-10 rounded-full mr-3" />
+					)}
+					<div>
+					<label class="font-semibold text-white text-base">{testimonials[0]?.name}</label>
+					<p class="text-base text-gray-200">{testimonials[0]?.username}</p>
+					</div>
+				</div>
 			</div>
 		</div>
-	</div>
-</Layout>
-
-<style>
-	.container {
-    	max-width: 1200px;
-    	margin: 0 auto;
-  	}
-</style>
+  
+		<!-- Bloque 3: Organización del Tiempo -->
+		<div class="col-span-3 md:col-span-3 col-start-1 row-start-3 md:row-start-3 relative rounded-lg shadow-md overflow-hidden">
+			{testimonials[1]?.image && (
+			<img src={testimonials[1].image} alt={testimonials[1].name} class="absolute inset-0 w-full h-full object-cover" />
+			)}
+			<!-- Capa oscura para contraste -->
+			<div class="absolute inset-0 bg-black bg-opacity-70"></div>
+			<!-- Contenedor del contenido superpuesto -->
+			<div class="relative z-10 p-4 h-full flex flex-col">
+			<div class="quote overflow-y-auto text-white text-sm flex-grow" set:html={testimonials[1]?.quote}></div>
+			<div class="author flex items-center mt-4">
+				{testimonials[1]?.avatar && (
+				<img src={testimonials[1].avatar} alt={testimonials[1].name} class="w-10 h-10 rounded-full mr-3" />
+				)}
+				<div>
+				<label class="font-semibold text-white text-base">{testimonials[1]?.name}</label>
+				<p class="text-base text-gray-200">{testimonials[1]?.username}</p>
+				</div>
+			</div>
+			</div>
+		</div>
+  
+		<!-- Bloque 4: Fuentes -->
+		<div class="col-span-2 md:col-span-2 col-start-1 row-start-4 md:row-start-4 relative rounded-lg shadow-md overflow-hidden">
+			{testimonials[2]?.image && (
+			<img src={testimonials[2].image} alt={testimonials[2].name} class="absolute inset-0 w-full h-full object-cover" />
+			)}
+			<!-- Capa oscura para contraste -->
+			<div class="absolute inset-0 bg-black bg-opacity-70"></div>
+			<!-- Contenedor del contenido superpuesto -->
+			<div class="relative z-10 p-4 h-full flex flex-col">
+				<div class="quote overflow-y-auto text-white text-sm flex-grow" set:html={testimonials[2]?.quote}></div>
+				<div class="author flex items-center mt-4">
+					{testimonials[2]?.avatar && (
+					<img src={testimonials[2].avatar} alt={testimonials[2].name} class="w-10 h-10 rounded-full mr-3" />
+					)}
+					<div>
+					<label class="font-semibold text-white text-base">{testimonials[2]?.name}</label>
+					<p class="text-base text-gray-200">{testimonials[2]?.username}</p>
+					</div>
+				</div>
+			</div>
+	  	</div>
+  
+		<!-- Bloque 5: Botón de acción -->
+		<div class="col-span-1 md:col-span-1 md:col-start-3 row-start-4 md:row-start-4 bg-purple-600 rounded-lg shadow-md flex flex-col justify-center items-center text-center text-white p-4">
+			<h3 class="text-2xl font-bold">¿Listo para empezar?</h3>
+			<p class="text-lg font-semibold mt-2">Descubre los pasos para empezar tu práctica</p>
+			<a href="/pasos" class="mt-4 px-4 py-2 bg-white text-purple-600 rounded-full font-semibold hover:bg-purple-100 transition duration-300">Ver Pasos</a>
+		</div>
+  
+		<!-- Bloque 6: Imagen de relleno -->
+		<div class="col-span-2 md:col-span-2 row-span-3 md:row-span-3 col-start-4 md:col-start-4 row-start-1 md:row-start-1 bg-white rounded-lg shadow-md overflow-hidden">
+			<img src="/imagenes/tips/ilustracion-redaccion.webp" alt="Ilustración Redacción" class="w-full h-full object-cover" />
+		</div>
+  
+	  	<!-- Bloque 7: Recursos adicionales -->
+		<div class="col-span-2 row-span-2 col-start-4 row-start-4 relative rounded-lg shadow-md overflow-hidden">
+			{testimonials[4]?.image && (
+			<img 
+				src={testimonials[4].image} 
+				alt={testimonials[4].name} 
+				class="absolute inset-0 w-full h-full object-cover" 
+			/>
+			)}
+			
+			<!-- Capa oscura para contraste -->
+			<div class="absolute inset-0 bg-black bg-opacity-70"></div>
+			
+			<!-- Contenido principal -->
+			<div class="relative z-10 p-4 h-full flex flex-col">
+			<div 
+				class="quote overflow-y-auto text-white text-base flex-grow mt-4" 
+				set:html={testimonials[4]?.quote} 
+			></div>
+			
+			<div class="author flex items-center mt-4">
+				{testimonials[4]?.avatar && (
+				<img 
+					src={testimonials[4].avatar} 
+					alt={testimonials[4].name} 
+					class="w-10 h-10 rounded-full mr-3" 
+				/>
+				)}
+				<div>
+				<label class="font-semibold text-white text-lg">{testimonials[4]?.name}</label>
+				<p class="text-sm text-gray-200">{testimonials[4]?.username}</p>
+				</div>
+			</div>
+			</div>
+		</div>
+  
+		<!-- Bloque 8: Pie de página -->
+		<div class="col-span-3 md:col-span-3 row-start-5 md:row-start-5 relative rounded-lg shadow-md flex items-center justify-center">
+			{testimonials[3]?.image && (
+				<>
+					<!-- Imagen de fondo -->
+					<img src={testimonials[3].image} alt="Fondo" class="absolute inset-0 w-full h-full object-cover rounded-lg" />
+					<!-- Capa oscura para contraste -->
+					<div class="absolute inset-0 bg-black bg-opacity-70 rounded-lg"></div>
+					<!-- Contenido superpuesto -->
+					<div class="relative z-10 text-white px-3 text-left max-w-xl">
+					<h2 class="text-xl sm:text-2xl md:text-3xl font-bold text-white leading-tight mb-2">
+						Presentación - Haz que tu proyecto destaque como 
+						<span class="text-yellow-400">magia</span>.
+					</h2>
+					<p class="text-base sm:text-lg md:text-xl text-gray-200">
+						Sigue el formato establecido por tu facultad. Mantén consistencia en la presentación. Incluye gráficos y tablas relevantes. Se conciso, no te extiendas de más.
+					</p>        
+					</div>
+				</>
+			)}
+	  	</div>
+	</CardTips>
+  </Layout>

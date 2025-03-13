@@ -182,11 +182,10 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 			<main class="container mx-auto px-4 py-4">
 				<slot />
 			</main>
-			<footer class="bg-[#7a1c79] text-white py-3 sm:py-4 rounded-t-3xl">
+			<footer class="bg-[#7a1c79] text-white py-3 sm:py-4 rounded-t-[40px]">
 				<div class="container mx-auto px-4 text-center">
 					<div class="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-4">
-						<p class="m-0 text-sm sm:text-base">&copy; 2025 GuíaPráctica</p>
-						<span class="text-lg hidden sm:inline">•</span>
+						<img src="/imagenes/logo_utp_blanco.webp" alt="Logo en blanco de la Universidad Tecnológica de Panamá" class="w-10 h-10 sm:w-12 sm:h-12">												
 						<a 
 							href="https://utp.ac.pa/" 
 							target="_blank" 
@@ -194,6 +193,8 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 						>
 							Universidad Tecnológica de Panamá
 						</a>
+						<span class="text-lg hidden sm:inline">•</span>
+						<label class="m-0 text-sm sm:text-base">&copy; 2025 GuíaPráctica</label>
 					</div>
 				</div>
 			</footer>

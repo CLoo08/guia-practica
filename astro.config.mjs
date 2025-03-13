@@ -4,5 +4,12 @@ import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
   site: 'https://tesisguia.vercel.app', 
-  integrations: [tailwind(), sitemap()]
+  integrations: [tailwind(), sitemap()],
+  vite: {
+    resolve: {
+      alias: {
+        '@': '/src'
+      }
+    }
+  }
 });

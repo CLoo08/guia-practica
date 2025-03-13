@@ -15,15 +15,15 @@ const totalPages = Math.ceil(filteredProfesores.length / itemsPerPage);
 <Layout title="GuíaPráctica">
     <div class="max-w-8xl mx-auto">
         <section class="flex flex-col items-center">
-            <img src="../../imagenes/logos_facultades/logo_fcyt.webp" alt="Logo de la Facultad de Ingeniería de Ciencias y Tecnología" class="w-40 h-40 object-cover rounded-lg"/>
-            <h1 class="text-center">Asesores de la Facultad de Ciencias y Tecnología</h1>
+            <img src="../../imagenes/logos_facultades/logo_fic.webp" alt="Logo de la Facultad de Ingeniería de Ciencias y Tecnología" class="w-40 h-40 object-cover rounded-lg"/>
+            <h1 class="text-center">Asesores de la Facultad de Ingeniería Civil</h1>
         </section>
 
         <div class="space-y-8">
             <div class="flex items-center justify-center mb-4 space-x-3">
                 <label class="font-medium">Filtra por departamento: </label>
                 <select id="departamentoFilter" class="p-2 border rounded">
-                    <option value="">Todos los Departamentos</option>
+                    <option value="">TODOS LOS DEPARTAMENTOS</option>
                     {departamentos.map(departamento => (
                         <option value={departamento}>{departamento}</option>
                     ))}
