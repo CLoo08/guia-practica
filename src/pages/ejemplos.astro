@@ -4,6 +4,7 @@ import Layout from '../layouts/Layout.astro';
 import Section from '../components/Section.astro';
 import Modal from '../components/Modal.astro';
 import IndexNav from '../components/IndexNav.astro';
+import TituloPagina from '@/components/TituloPagina.astro';
 
 const navItems = [
   { href: "#estructura-basica", text: "Estructura Básica del Anteproyecto" },
@@ -23,8 +24,8 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
 ---
 
 <Layout title="GuíaPráctica">
-  <div class="max-w-4xl mx-auto">
-    <h1 class="text-center">Ejemplos y Estructuras</h1>
+  <div class="max-w-4xl mx-auto py-7">
+    <TituloPagina title="Ejemplos y Estructuras" />
   </div>
   
   <div class="max-w-8xl mx-auto flex flex-col md:flex-row">

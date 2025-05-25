@@ -2,6 +2,7 @@
 import Layout from '@/layouts/Layout.astro';
 import Card from '@/components/Card.astro';
 import CardProfesor from '@/components/CardProfesor.astro';
+import TituloPagina from '@/components/TituloPagina.astro';
 import dataSistemas from '@/data/data-sistemas.json';
 import { buildImageUrl } from '@/utils/imageUrlBuilder';
 
@@ -16,15 +17,22 @@ const totalPages = Math.ceil(filteredProfesores.length / itemsPerPage);
 <Layout title="GuíaPráctica">
     <div class="max-w-8xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Sección del título y logo -->
-        <section class="flex flex-col items-center py-8">
-            <img src="imagenes/logos_facultades/logo_fisc.webp" alt="Logo de la Facultad de Sistemas Computacionales" class="w-32 h-32 sm:w-40 sm:h-40 object-cover rounded-lg mb-4 sm:mb-6"/>
-            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-center text-gray-800">Asesores de la Facultad de Ingeniería de Sistemas Computacionales</h1>
+        <section class="flex flex-col items-center px-4 sm:px-6">
+            <img 
+                src="imagenes/logos_facultades/logo_fisc.webp" 
+                alt="Logo de la Facultad de Sistemas Computacionales" 
+                class="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 object-cover rounded-lg mb-3 sm:mb-4"
+            />
+            <div class="w-full max-w-3xl mx-auto">
+                <TituloPagina title="Asesores de la Facultad de Ingeniería de Sistemas Computacionales" />
+            </div>
         </section>
-        
+                
+        <!-- Sección de contenido -->
         <div class="space-y-8">
             <!-- Filtro -->
-            <div class="flex flex-col sm:flex-row items-center justify-center mb-8 space-y-4 sm:space-y-0 sm:space-x-4">
-                <label class="font-medium text-gray-700 text-base sm:text-base">Filtra por departamento:</label>
+            <div class="flex flex-col sm:flex-row items-center justify-center mb-8 mt-4 space-y-4 sm:space-y-0 sm:space-x-4">
+                <label class="font-semibold text-gray-700 text-lg sm:text-xl">Filtra por departamento:</label>
                 <select 
                     id="departamentoFilter" 
                     class="p-2 border rounded-lg text-gray-700 text-sm sm:text-base w-full sm:w-64 md:w-80"

@@ -6,6 +6,7 @@ import Section from '@/components/Section.astro';
 import IndexNav from '@/components/IndexNav.astro';
 import Nota from '@/components/Nota.astro';
 import { SEO } from "astro-seo";
+import TituloPagina from '@/components/TituloPagina.astro';
 const navItems = [
   { href: "#busqueda-empresa", text: "Búsqueda de la empresa" },
   { href: "#acercamiento-empresa", text: "Acercamiento a la empresa" },
@@ -66,8 +67,9 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
 
 <Layout title="GuíaPráctica">
   <div class="max-w-4xl mx-auto py-7">
-    <h1 class="text-center">Pasos para Optar por la Práctica Profesional como Opción al Trabajo de Graduación</h1>
+    <TituloPagina title="Pasos para Optar por la Práctica Profesional como Opción al Trabajo de Graduación" />
   </div>
+
   <div class="max-w-8xl mx-auto flex flex-col md:flex-row">
     <aside class="w-full md:w-1/3 pr-4">
       <IndexNav items={navItems} generateTitle={generateTitle} />
