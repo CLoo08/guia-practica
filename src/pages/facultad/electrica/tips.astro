@@ -145,6 +145,8 @@ const testimonials = [
 			<img
 				src={testimonials[0].image}
 				alt={testimonials[0].name}
+				loading="eager"
+    			decoding="async"
 				class="absolute inset-0 w-full h-full object-cover"
 			/>
 			)}
@@ -155,7 +157,12 @@ const testimonials = [
 				<div class="quote overflow-y-auto text-white text-sm" set:html={testimonials[0].quote}></div>
 				<div class="author flex items-center">
 					{testimonials[0].avatar && (
-					<img src={testimonials[0].avatar} alt={testimonials[0].name} class="w-10 h-10 rounded-full mr-3 object-cover" />
+					<img 
+						src={testimonials[0].avatar} 
+						alt={testimonials[0].name} 
+						loading="eager"
+						decoding="async"						
+						class="w-10 h-10 rounded-full mr-3 object-cover" />
 					)}
 					<div>
 					<label class="font-semibold text-white text-base">{testimonials[0].name}</label>
@@ -168,7 +175,12 @@ const testimonials = [
 		<!-- Bloque 3: Organización del Tiempo -->
 		<div class="col-span-1 sm:col-span-1 md:col-span-2 md:col-start-1 md:row-start-3 relative rounded-lg shadow-md overflow-hidden -mt-1 min-h-[180px]">
 			{testimonials[1].image && (
-			<img src={testimonials[1].image} alt={testimonials[1].name} class="absolute inset-0 w-full h-full object-cover" />
+			<img 
+				src={testimonials[1].image} 
+				alt={testimonials[1].name} 
+				loading="eager"
+				decoding="async"
+				class="absolute inset-0 w-full h-full object-cover" />
 			)}
 			<!-- Capa oscura para contraste -->
 			<div class="absolute inset-0 bg-black bg-opacity-70"></div>
@@ -177,7 +189,13 @@ const testimonials = [
 				<div class="quote overflow-y-auto text-white text-sm" set:html={testimonials[1].quote}></div>
 				<div class="author flex items-center">
 					{testimonials[1].avatar && (
-					<img src={testimonials[1].avatar} alt={testimonials[1].name} class="w-10 h-10 rounded-full mr-3 object-cover" />
+					<img 
+						src={testimonials[1].avatar} 
+						alt={testimonials[1].name} 
+						loading="eager"
+    					decoding="async"
+						class="w-10 h-10 rounded-full mr-3 object-cover" 						
+					/>
 					)}
 					<div>
 					<label class="font-semibold text-white text-base">{testimonials[1].name}</label>
@@ -190,7 +208,12 @@ const testimonials = [
 		<!-- Bloque 4: Fuentes -->
 		<div class="col-span-1 sm:col-span-1 md:col-span-2 md:col-start-1 md:row-start-4 relative rounded-lg shadow-md overflow-hidden -mt-1 min-h-[180px]">
 			{testimonials[2].image && (
-			<img src={testimonials[2].image} alt={testimonials[2].name} class="absolute inset-0 w-full h-full object-cover" />
+			<img 
+				src={testimonials[2].image} 
+				alt={testimonials[2].name} 
+				loading="eager"
+				decoding="async"
+				class="absolute inset-0 w-full h-full object-cover" />
 			)}
 			<!-- Capa oscura para contraste -->
 			<div class="absolute inset-0 bg-black bg-opacity-70"></div>
@@ -213,7 +236,7 @@ const testimonials = [
 		<div class="col-span-1 sm:col-span-1 md:col-span-1 md:col-start-3 md:row-start-4 bg-purple-600 rounded-lg shadow-md flex flex-col justify-center items-center text-center text-white p-3 sm:p-4">
 			<h3 class="text-2xl font-bold">¿Listo para empezar?</h3>
 			<p class="text-lg font-semibold mt-2">Descubre los pasos para empezar tu práctica</p>
-			<a href="/inicio" class="mt-4 bg-white text-purple-600 px-6 py-2 rounded-full font-semibold hover:bg-purple-100 transition-colors">
+			<a href="/pasos" class="mt-4 bg-white text-purple-600 px-6 py-2 rounded-full font-semibold hover:bg-purple-100 transition-colors">
 				¡Comienza ahora!
 			</a>
 		</div>
@@ -221,7 +244,13 @@ const testimonials = [
 		<!-- Bloque 6: Asesor -->
 		<div class="col-span-1 sm:col-span-1 md:col-span-3 md:col-start-3 md:row-start-2 relative rounded-lg shadow-md overflow-hidden -mt-1 min-h-[180px]">
 			{testimonials[5].image && (
-			<img src={testimonials[5].image} alt={testimonials[5].name} class="absolute inset-0 w-full h-full object-cover" />
+			<img 
+				src={testimonials[5].image} 
+				alt={testimonials[5].name} 
+				loading="eager"
+    			decoding="async"
+				class="absolute inset-0 w-full h-full object-cover" 
+			/>
 			)}
 			<!-- Capa oscura para contraste -->
 			<div class="absolute inset-0 bg-black bg-opacity-70"></div>
@@ -230,7 +259,12 @@ const testimonials = [
 				<div class="quote overflow-y-auto text-white text-sm" set:html={testimonials[5].quote}></div>
 				<div class="author flex items-center">
 					{testimonials[5].avatar && (
-					<img src={testimonials[5].avatar} alt={testimonials[5].name} class="w-10 h-10 rounded-full mr-3 object-cover" />
+					<img 
+						src={testimonials[5].avatar} 
+						alt={testimonials[5].name} 
+						loading="eager"
+						decoding="async"
+						class="w-10 h-10 rounded-full mr-3 object-cover" />
 					)}
 					<div>
 					<label class="font-semibold text-white text-base">{testimonials[5].name}</label>
@@ -243,7 +277,12 @@ const testimonials = [
 		<!-- Bloque 7: Presentación -->
 		<div class="col-span-1 sm:col-span-1 md:col-span-3 md:col-start-3 md:row-start-3 relative rounded-lg shadow-md overflow-hidden -mt-1 min-h-[180px]">
 			{testimonials[3].image && (
-			<img src={testimonials[3].image} alt={testimonials[3].name} class="absolute inset-0 w-full h-full object-cover" />
+			<img 
+				src={testimonials[3].image} 
+				alt={testimonials[3].name}
+				loading="eager"
+    			decoding="async"
+				class="absolute inset-0 w-full h-full object-cover" />
 			)}
 			<!-- Capa oscura para contraste -->
 			<div class="absolute inset-0 bg-black bg-opacity-70"></div>
@@ -252,7 +291,12 @@ const testimonials = [
 				<div class="quote overflow-y-auto text-white text-sm" set:html={testimonials[3].quote}></div>
 				<div class="author flex items-center">
 					{testimonials[3].avatar && (
-					<img src={testimonials[3].avatar} alt={testimonials[3].name} class="w-10 h-10 rounded-full mr-3 object-cover" />
+					<img 
+						src={testimonials[3].avatar} 
+						alt={testimonials[3].name} 
+						loading="eager"
+    					decoding="async"
+						class="w-10 h-10 rounded-full mr-3 object-cover" />
 					)}
 					<div>
 					<label class="font-semibold text-white text-base">{testimonials[3].name}</label>
@@ -266,7 +310,12 @@ const testimonials = [
 		<!-- Bloque 8: Recursos -->
 		<div class="col-span-1 sm:col-span-1 md:col-span-2 md:col-start-4 md:row-start-4 relative rounded-lg shadow-md overflow-hidden -mt-1 min-h-[180px]">
 			{testimonials[4].image && (
-			<img src={testimonials[4].image} alt={testimonials[4].name} class="absolute inset-0 w-full h-full object-cover" />
+			<img 
+				src={testimonials[4].image} 
+				alt={testimonials[4].name} 
+				loading="eager"
+				decoding="async"
+				class="absolute inset-0 w-full h-full object-cover" />
 			)}
 			<!-- Capa oscura para contraste -->
 			<div class="absolute inset-0 bg-black bg-opacity-70"></div>
@@ -275,7 +324,12 @@ const testimonials = [
 				<div class="quote overflow-y-auto text-white text-sm" set:html={testimonials[4].quote}></div>
 				<div class="author flex items-center">
 					{testimonials[4].avatar && (
-					<img src={testimonials[4].avatar} alt={testimonials[4].name} class="w-10 h-10 rounded-full mr-3 object-cover" />
+					<img 
+						src={testimonials[4].avatar}
+						alt={testimonials[4].name} 
+						loading="eager"
+						decoding="async"
+						class="w-10 h-10 rounded-full mr-3 object-cover" />
 					)}
 					<div>
 					<label class="font-semibold text-white text-base">{testimonials[4].name}</label>
