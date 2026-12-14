@@ -165,7 +165,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
               <div class="overflow-x-auto">
                 <p class="text-wrap">Existen varias versiones de la Taxonomía de Bloom, cada versión añade nuevos verbos clave, estos solo son algunos de los muchos que existen.</p>
                 <div class="overflow-x-auto">
-                  <table class="min-w-full bg-white border border-gray-200 shadow-sm rounded-lg overflow-hidden table-fixed">
+                  <table class="min-w-full bg-white border border-gray-200 shadow-xs rounded-lg overflow-hidden table-fixed">
                     <thead>
                       <tr>
                         <th class="px-6 py-3 text-left text-xs font-medium bg-purple-700 text-white uppercase tracking-wider">
@@ -315,8 +315,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
                 Este plan muestra la estructura básica que puede tener pero, no quiere decir que no le puedas añadir otras
                 secciones que consideres necesarias para tu trabajo.
               </p>
-              <p>
-                <div class="contenido text-lg">
+              <div class="contenido text-lg">
                   <div>DEDICATORIA</div>
                   <div>AGRADECIMIENTO</div>
                   <div>ÍNDICE GENERAL</div>
@@ -342,7 +341,6 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
                   <div>CONCLUSIONES</div>
                   <div>RECOMENDACIONES</div>
                 </div>
-              </p>
             </div>
           )}
           {item.href === "#cronograma-actividades" && (
@@ -399,7 +397,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
           )}
         </Section>
       ))}
-      <div class="mb-8">
+      <div>
         <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-8">
           <Card href="/pasos" title="Pasos a Seguir" description="" icon="M5 13l4 4L19 7" />
           <Card href="/asesores" title="Asesores" description="" icon="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1z M14 13l1 -2 M8 18v-1a4 4 0 0 0 -4 -4h-1 M10 12l1.5 -3" />

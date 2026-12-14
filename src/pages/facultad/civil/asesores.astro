@@ -20,9 +20,9 @@ const totalPages = Math.ceil(filteredProfesores.length / itemsPerPage);
         </section>
 
         <div class="space-y-8">
-            <div class="flex items-center justify-center mb-4 space-x-3">
+            <div class="flex items-center justify-center mb-8 space-x-3">
                 <label class="font-medium">Filtra por departamento: </label>
-                <select id="departamentoFilter" class="p-2 border rounded">
+                <select id="departamentoFilter" class="p-2 border rounded-sm">
                     <option value="">TODOS LOS DEPARTAMENTOS</option>
                     {departamentos.map(departamento => (
                         <option value={departamento}>{departamento}</option>

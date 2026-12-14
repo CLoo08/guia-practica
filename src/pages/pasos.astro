@@ -5,7 +5,6 @@ import DownloadButton from '@/components/DownloadButton.astro';
 import Section from '@/components/Section.astro';
 import IndexNav from '@/components/IndexNav.astro';
 import Nota from '@/components/Nota.astro';
-import { SEO } from "astro-seo";
 import TituloPagina from '@/components/TituloPagina.astro';
 
 const navItems = [
@@ -34,39 +33,10 @@ const navItems = [
 const generateTitle = (index: number, text: string): string => `${index + 1}. ${text}`;
 ---
 
-<SEO
-	title="GuíaPráctica - Pasos de la Facultad de Sistemas"
-	description="GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional."
-	openGraph={{
-		basic: {
-			title: "GuíaPráctica - Universidad Tecnológica de Panamá",
-			type: "website",
-			image: "/imagenes/logo_utp.webp",
-			url: Astro.url.href
-		},
-		optional: {
-			description: "GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
-			locale: "es_ES"
-		}
-	}}
-	twitter={{
-		card: "summary_large_image",
-		site: "@GuíaPráctica",
-		title: "GuíaPráctica",
-		description: "GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
-		image: "/imagenes/logo_utp.webp"
-	}}
-	extend={{
-		link: [{ rel: "icon", href: "/imagenes/favicon.ico" }],
-		meta: [
-			{ name: "author", content: "Christian Loo - Desarrollador de Software" },
-			{ name: "robots", content: "index, follow" },
-			{ name: "theme-color", content: "#7a1c79" }
-		]
-	}}
-/>
-
-<Layout title="GuíaPráctica">
+<Layout
+  title="GuíaPráctica - Pasos de la Facultad de Sistemas"
+  description="GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional."
+>
   <div class="max-w-4xl mx-auto py-7">
     <TituloPagina title="Pasos para Optar por la Práctica Profesional como Opción al Trabajo de Graduación" />
   </div>
@@ -398,29 +368,3 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
     </div>
   </div>
 </Layout>
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-
-<style>
-  .swiper {
-    width: 100%;
-    height: 600px;
-    margin-bottom: 2rem;
-  }
-  .swiper-slide {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .swiper-button-next,
-  .swiper-button-prev {
-    color: #fff;
-    text-shadow: 0 0 3px rgba(0,0,0,0.5);
-  }
-  .swiper-pagination-bullet {
-    background: #fff;
-  }
-  .swiper-pagination-bullet-active {
-    background: #fff;
-  }
-</style>
