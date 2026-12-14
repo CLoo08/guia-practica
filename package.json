@@ -20,6 +20,6 @@
     "tailwindcss": "^4.3.5"
   },
   "engines": {
-    "node": "24.x"
+    "node": "26.x"
   }
 }
