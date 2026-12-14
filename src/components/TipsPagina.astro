@@ -34,7 +34,7 @@ const columnas = {
 ---
 
 <div class="tips mx-auto max-w-6xl pb-6">
-  <div class="max-w-3xl pt-2 pb-8 sm:pt-4">
+  <div class="max-w-3xl pt-2 sm:pt-4">
     <h1 class="m-0 text-[2.25rem] leading-tight font-bold text-[#3b0d3a] sm:text-5xl">
       Tips para tu práctica profesional
     </h1>
@@ -42,21 +42,23 @@ const columnas = {
       Consejos concretos para redactar, organizarte y presentar tu informe. Léelos antes de empezar
       y vuelve a ellos cuando te atasques.
     </p>
-    <nav aria-label="Temas" class="mt-6">
-      <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
-        {temas.map((tema) => (
-          <li>
-            <a
-              href={`#${tema.id}`}
-              class="inline-flex items-center rounded-full border border-[#e6dce6] bg-white px-4 py-2 text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:border-[#7a1c79]/50 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
-            >
-              {tema.titulo}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </nav>
   </div>
+
+  <!-- Índice de temas en una sola fila; si no cabe, se desplaza horizontalmente. -->
+  <nav aria-label="Temas" class="-mx-4 mt-5 mb-7 overflow-x-auto px-4 [scrollbar-width:none] lg:mx-0 lg:px-0 [&::-webkit-scrollbar]:hidden">
+    <ul class="m-0 flex w-max list-none gap-2 px-0 py-1">
+      {temas.map((tema) => (
+        <li class="shrink-0">
+          <a
+            href={`#${tema.id}`}
+            class="inline-flex items-center whitespace-nowrap rounded-full border border-[#e6dce6] bg-white px-4 py-2 text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:border-[#7a1c79]/50 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+          >
+            {tema.titulo}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </nav>
 
   <div class="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-6 lg:gap-5">
     {temas.map((tema) => {
