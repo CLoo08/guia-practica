@@ -1,29 +1,56 @@
-import nodemailer from 'nodemailer';
+import { Resend } from 'resend';
 
-export async function post({ request }) {
-    const formData = await request.formData();
-    const title = formData.get('title');
-    const description = formData.get('description');
+// Este endpoint se ejecuta en el servidor (función de Vercel), no se prerenderiza.
+export const prerender = false;
 
-    const transporter = nodemailer.createTransport({
-        service: 'gmail',
-        auth: {
-            user: 'christianloo0812@gmail.com',
-            pass: 'qliu pdwu uctb eyds'
-        }
+const json = (data, status) =>
+    new Response(JSON.stringify(data), {
+        status,
+        headers: { 'Content-Type': 'application/json' },
     });
 
-    const mailOptions = {
-        from: email,
-        to: 'chrisitianloo0812@gmail.com',
-        subject: `Nueva sugerencia: ${title}`,
-        text: `Descripción: ${description}\nEmail: ${email}`
-    };
+export async function POST({ request }) {
+    const apiKey = import.meta.env.RESEND_API_KEY;
+    const to = import.meta.env.SUGGESTIONS_TO_EMAIL;
+    const from = import.meta.env.SUGGESTIONS_FROM_EMAIL || 'GuíaPráctica <onboarding@resend.dev>';
 
-    try {
-        await transporter.sendMail(mailOptions);
-        return new Response(JSON.stringify({ success: true }), { status: 200 });
-    } catch (error) {
-        return new Response(JSON.stringify({ success: false, error: error.message }), { status: 500 });
+    const formData = await request.formData();
+    const field = (name) => String(formData.get(name) ?? '').trim();
+
+    // Campo trampa: si viene lleno es un bot. Se responde OK sin enviar nada.
+    if (field('website')) {
+        return json({ success: true }, 200);
     }
+
+    const title = field('title');
+    const description = field('description');
+    const email = field('email');
+    const facultad = field('facultad').slice(0, 100) || 'Sin especificar';
+    const tipo = ['Error', 'Falta información', 'Idea'].includes(field('tipo')) ? field('tipo') : 'Sin tipo';
+
+    if (!title || !description || !email) {
+        return json({ success: false, error: 'Todos los campos son obligatorios.' }, 400);
+    }
+    if (title.length > 120 || description.length > 2000 || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        return json({ success: false, error: 'Datos no válidos.' }, 400);
+    }
+
+    if (!apiKey || !to) {
+        return json({ success: false, error: 'El servidor de correo no está configurado.' }, 500);
+    }
+
+    const resend = new Resend(apiKey);
+    const { error } = await resend.emails.send({
+        from,
+        to,
+        replyTo: email,
+        subject: `[${tipo}] ${title} — ${facultad}`,
+        text: `Tipo: ${tipo}\nFacultad: ${facultad}\nEmail: ${email}\n\nDescripción:\n${description}`,
+    });
+
+    if (error) {
+        return json({ success: false, error: 'No se pudo enviar la sugerencia.' }, 500);
+    }
+
+    return json({ success: true }, 200);
 }
