@@ -1,0 +1,246 @@
+---
+// Estructura de la página de Pasos: encabezado, índice con avance y la línea
+// de recorrido. Cada página pasa sus pasos (para el índice) y los <Paso> en el slot.
+interface Props {
+  pasos: { href: string; text: string }[];
+}
+
+const { pasos } = Astro.props;
+
+const ruta = Astro.url.pathname;
+const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
+const facultades: Record<string, string> = {
+  '': 'Facultad de Ingeniería de Sistemas Computacionales',
+  '/facultad/cienciasytecnologia': 'Facultad de Ciencias y Tecnología',
+  '/facultad/civil': 'Facultad de Ingeniería Civil',
+  '/facultad/electrica': 'Facultad de Ingeniería Eléctrica',
+  '/facultad/industrial': 'Facultad de Ingeniería Industrial',
+  '/facultad/mecanica': 'Facultad de Ingeniería Mecánica',
+};
+const facultad = facultades[basePath] ?? facultades[''];
+const total = pasos.length;
+---
+
+<div class="pasos-pagina mx-auto max-w-6xl pb-6" data-pasos-clave={`guiapractica:pasos:${basePath || '/'}`}>
+  <div class="max-w-3xl pt-2 pb-8 sm:pt-4">
+    <h1 class="m-0 text-[2.25rem] leading-tight font-bold text-[#3b0d3a] sm:text-5xl">
+      Pasos de la práctica profesional
+    </h1>
+    <p class="mt-4 mb-0 text-lg text-[#4b4453]">
+      El proceso de la {facultad}, en el orden en que debes hacerlo. Marca cada paso cuando lo
+      termines: tu avance se guarda en este navegador.
+    </p>
+  </div>
+
+  <div class="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:items-start lg:gap-10">
+    <!-- Índice: desplegable en móvil, columna fija en escritorio -->
+    <aside class="mb-8 lg:sticky lg:top-6 lg:mb-0">
+      <details class="indice group rounded-[1.5rem] bg-white ring-1 ring-[#7a1c79]/10 lg:shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)]" open>
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-3 rounded-[1.5rem] p-5 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 lg:cursor-default lg:pb-3 [&::-webkit-details-marker]:hidden">
+          <span>
+            <span class="block font-semibold text-[#2b1f2b]">Índice de pasos</span>
+            <span class="mt-0.5 block text-sm text-[#6b5f6b]" data-progreso-texto>0 de {total} completados</span>
+          </span>
+          <svg class="h-5 w-5 shrink-0 text-[#7a1c79] transition-transform group-open:rotate-180 lg:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9l6 6l6 -6" />
+          </svg>
+        </summary>
+
+        <div class="px-5 pb-5">
+          <div class="h-1.5 overflow-hidden rounded-full bg-[#f6f0f6]" aria-hidden="true">
+            <div class="h-full w-0 rounded-full bg-[#7a1c79] transition-[width] duration-300" data-progreso-barra></div>
+          </div>
+
+          <ol class="m-0 mt-4 list-none space-y-0.5 p-0 lg:max-h-[calc(100vh-13rem)] lg:overflow-y-auto lg:pr-1">
+            {pasos.map((paso, i) => (
+              <li>
+                <a
+                  href={paso.href}
+                  data-indice={paso.href.slice(1)}
+                  class="indice-enlace flex items-start gap-3 rounded-xl px-2.5 py-2 text-[0.9375rem] leading-snug text-[#4b4453] transition-colors hover:bg-[#faf7fa] hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=step]:bg-[#f6f0f6] aria-[current=step]:font-semibold aria-[current=step]:text-[#7a1c79]"
+                >
+                  <span class="indice-marca mt-px flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-[#7a1c79]/30 text-[0.6875rem] font-semibold text-[#7a1c79]">
+                    <span class="numero">{i + 1}</span>
+                    <svg class="check hidden h-3 w-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M5 12l5 5l10 -10" />
+                    </svg>
+                  </span>
+                  <span>{paso.text}</span>
+                </a>
+              </li>
+            ))}
+          </ol>
+
+          <button
+            type="button"
+            class="reiniciar mt-3 hidden rounded-lg px-2.5 py-1.5 text-sm font-medium text-[#6b5f6b] underline decoration-[#6b5f6b]/30 underline-offset-4 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+          >
+            Desmarcar todos los pasos
+          </button>
+        </div>
+      </details>
+    </aside>
+
+    <div>
+      <ol class="m-0 list-none p-0">
+        <slot />
+      </ol>
+
+      <aside class="mt-8 flex flex-col items-start gap-4 rounded-[1.5rem] bg-[#f6f0f6] p-6 ring-1 ring-[#7a1c79]/10 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+        <div>
+          <p class="m-0 text-xl font-semibold text-[#2b1f2b]">¿Vas a redactar el anteproyecto?</p>
+          <p class="mt-1 mb-0 text-[#4b4453]">Revisa los ejemplos y los tips antes de empezar.</p>
+        </div>
+        <div class="flex shrink-0 flex-wrap gap-3">
+          <a
+            href={`${basePath}/ejemplos`}
+            class="inline-flex items-center justify-center rounded-xl bg-[#7a1c79] px-5 py-2.5 font-semibold text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30"
+          >
+            Ver ejemplos
+          </a>
+          <a
+            href={`${basePath}/tips`}
+            class="inline-flex items-center justify-center rounded-xl bg-white px-5 py-2.5 font-semibold text-[#7a1c79] ring-1 ring-[#7a1c79]/20 transition-colors hover:ring-[#7a1c79]/50 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+          >
+            Ver tips
+          </a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>
+
+<style is:global>
+  .indice-enlace[data-hecho] .indice-marca {
+    background-color: #7a1c79;
+    border-color: #7a1c79;
+    color: #fff;
+  }
+  .indice-enlace[data-hecho] .indice-marca .numero { display: none; }
+  .indice-enlace[data-hecho] .indice-marca .check { display: block; }
+</style>
+
+<script>
+  const pagina = document.querySelector<HTMLElement>('.pasos-pagina');
+  if (pagina) {
+    const clave = pagina.dataset.pasosClave!;
+    const pasos = [...pagina.querySelectorAll<HTMLElement>('[data-paso]')];
+    const total = pasos.length;
+    const indice = pagina.querySelector<HTMLDetailsElement>('details.indice')!;
+    const reiniciar = pagina.querySelector<HTMLButtonElement>('.reiniciar')!;
+
+    const leer = (): Set<string> => {
+      try {
+        return new Set(JSON.parse(localStorage.getItem(clave) ?? '[]'));
+      } catch {
+        return new Set();
+      }
+    };
+    let hechos = leer();
+
+    const guardar = () => {
+      try {
+        localStorage.setItem(clave, JSON.stringify([...hechos]));
+      } catch {
+        /* Sin almacenamiento (modo privado): el avance dura hasta recargar. */
+      }
+    };
+
+    const pintar = () => {
+      for (const paso of pasos) {
+        const id = paso.dataset.paso!;
+        const hecho = hechos.has(id);
+        paso.toggleAttribute('data-hecho', hecho);
+        const boton = paso.querySelector<HTMLButtonElement>('[data-paso-boton]')!;
+        boton.setAttribute('aria-pressed', String(hecho));
+        boton.querySelector('.texto')!.textContent = hecho ? 'Hecho' : 'Marcar como hecho';
+        pagina.querySelector(`[data-indice="${CSS.escape(id)}"]`)?.toggleAttribute('data-hecho', hecho);
+      }
+      const n = pasos.filter((p) => hechos.has(p.dataset.paso!)).length;
+      pagina.querySelectorAll('[data-progreso-texto]').forEach((el) => {
+        el.textContent = `${n} de ${total} completados`;
+      });
+      pagina.querySelectorAll<HTMLElement>('[data-progreso-barra]').forEach((el) => {
+        el.style.width = `${total ? (n / total) * 100 : 0}%`;
+      });
+      reiniciar.classList.toggle('hidden', n === 0);
+    };
+
+    pagina.addEventListener('click', (e) => {
+      const boton = (e.target as Element).closest<HTMLButtonElement>('[data-paso-boton]');
+      if (!boton) return;
+      const id = boton.dataset.pasoBoton!;
+      if (hechos.has(id)) hechos.delete(id);
+      else hechos.add(id);
+      guardar();
+      pintar();
+    });
+
+    reiniciar.addEventListener('click', () => {
+      hechos = new Set();
+      guardar();
+      pintar();
+    });
+
+    // En escritorio el índice siempre está abierto; en móvil empieza cerrado.
+    const escritorio = window.matchMedia('(min-width: 1024px)');
+    const ajustarIndice = () => {
+      indice.open = escritorio.matches;
+    };
+    ajustarIndice();
+    escritorio.addEventListener('change', ajustarIndice);
+    indice.querySelector('summary')!.addEventListener('click', (e) => {
+      if (escritorio.matches) e.preventDefault();
+    });
+    // En móvil, al elegir un paso se cierra el índice.
+    indice.querySelectorAll('a').forEach((a) =>
+      a.addEventListener('click', () => {
+        if (!escritorio.matches) indice.open = false;
+      }),
+    );
+
+    // Resalta en el índice el paso que se está leyendo: el último cuyo inicio
+    // ya pasó el primer tercio de la pantalla.
+    const enlaces = new Map(
+      [...pagina.querySelectorAll<HTMLElement>('[data-indice]')].map((a) => [a.dataset.indice!, a]),
+    );
+    let actual: HTMLElement | undefined;
+    const resaltar = () => {
+      const limite = window.innerHeight / 3;
+      let leyendo = pasos[0];
+      for (const paso of pasos) {
+        if (paso.getBoundingClientRect().top <= limite) leyendo = paso;
+        else break;
+      }
+      const enlace = leyendo && enlaces.get(leyendo.dataset.paso!);
+      if (!enlace || enlace === actual) return;
+      actual?.removeAttribute('aria-current');
+      enlace.setAttribute('aria-current', 'step');
+      actual = enlace;
+      // Mantiene visible el paso actual dentro de la lista, sin mover la página.
+      const lista = enlace.closest('ol');
+      if (lista && lista.scrollHeight > lista.clientHeight) {
+        const arriba = enlace.offsetTop - lista.offsetTop;
+        if (arriba < lista.scrollTop || arriba + enlace.offsetHeight > lista.scrollTop + lista.clientHeight) {
+          lista.scrollTop = arriba - lista.clientHeight / 2;
+        }
+      }
+    };
+    let pendiente = false;
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (pendiente) return;
+        pendiente = true;
+        requestAnimationFrame(() => {
+          pendiente = false;
+          resaltar();
+        });
+      },
+      { passive: true },
+    );
+    resaltar();
+
+    pintar();
+  }
+</script>
