@@ -12,9 +12,13 @@ const { id, title, imageUrl, imageAlt } = Astro.props;
   .section {
     /* ...existing styles... */
   }
+  /*
+    En móvil solo la primera sección se separa 3rem; entre secciones manda el
+    space-y-8 del contenedor (así funcionaba con Tailwind 3).
+  */
   @media only screen and (max-width: 425px) {
-    .section {
-      margin-top: 3rem; /* Adjust this value as needed */
+    .section:first-child {
+      margin-top: 3rem;
     }
   }
 </style>

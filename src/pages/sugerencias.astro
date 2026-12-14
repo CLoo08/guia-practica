@@ -1,76 +1,11 @@
 ---
-import Layout from '../layouts/Layout.astro';
-import { SEO } from "astro-seo"
+import Layout from '@/layouts/Layout.astro';
+import FormSugerencias from '@/components/FormSugerencias.astro';
 ---
 
-<SEO
-	title="GuíaPráctica - Sugerencias para la Facultad de Ingeniería en Sistemas Computacionales"
-	description="GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional."
-	openGraph={{
-		basic: {
-			title: "GuíaPráctica - Universidad Tecnológica de Panamá",
-			type: "website",
-			image: "/imagenes/logo_utp.webp",
-			url: Astro.url.href
-		},
-		optional: {
-			description: "GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
-			locale: "es_ES"
-		}
-	}}
-	twitter={{
-		card: "summary_large_image",
-		site: "@GuíaPráctica",
-		title: "GuíaPráctica",
-		description: "GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.",
-		image: "/imagenes/logo_utp.webp"
-	}}
-	extend={{
-		link: [{ rel: "icon", href: "/imagenes/favicon.ico" }],
-		meta: [
-			{ name: "author", content: "Christian Loo - Desarrollador de Software" },
-			{ name: "robots", content: "index, follow" },
-			{ name: "theme-color", content: "#7a1c79" }
-		]
-	}}
-/>
-
-<Layout title="GuíaPráctica">
-    <div class="max-w-4xl mx-auto">
-        <h1 class="text-center mb-8">Sugerencias</h1>
-        <form action="/api/send-suggestion" method="POST" class="bg-white p-6 rounded-lg shadow-md" client:load onsubmit="handleSubmit(event)">
-            <div class="mb-4">
-                <label for="title" class="block text-sm font-medium text-gray-700">Título</label>
-                <input type="text" id="title" name="title" required class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-2" />
-            </div>
-            <div class="mb-4">
-                <label for="description" class="block text-sm font-medium text-gray-700">Descripción</label>
-                <textarea id="description" name="description" required class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-2"></textarea>
-            </div>
-            <div class="mb-4">
-                <label for="email" class="block text-sm font-medium text-gray-700">Email</label>
-                <input type="email" id="email" name="email" required class="mt-1 block w-full border border-gray-300 rounded-md shadow-sm p-2" />
-            </div>
-            <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded-md">Enviar</button>
-        </form>
-        <div id="success-message" class="hidden mt-4 text-green-500">¡Sugerencia enviada con éxito!</div>
-    </div>
-    <script>
-        async function handleSubmit(event: SubmitEvent) {
-            event.preventDefault();
-            const form = event.target as HTMLFormElement;
-            const formData = new FormData(form);
-            const response = await fetch(form.action, {
-                method: form.method,
-                body: formData
-            });
-            if (response.ok) {
-                const successMessage = document.getElementById('success-message');
-                if (successMessage) {
-                    successMessage.classList.remove('hidden');
-                }
-                form.reset();
-            }
-        }
-    </script>
+<Layout title="Sugerencias | GuíaPráctica">
+    <FormSugerencias
+        facultad="Facultad de Ingeniería de Sistemas Computacionales"
+        logo="/imagenes/logos_facultades/logo_fisc.webp"
+    />
 </Layout>

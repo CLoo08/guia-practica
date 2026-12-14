@@ -7,12 +7,12 @@ interface Props {
 const { title } = Astro.props;
 ---
 
-<p class="pt-2">
-  <div class="flex flex-col rounded-md bg-blue-50 p-3 mt-1 font-medium text-blue-700 ring-1 ring-blue-700/10 ring-inset">
+<div class="pt-6">
+  <div class="flex flex-col rounded-md bg-blue-50 p-3 font-medium text-blue-700 ring-1 ring-blue-700/10 ring-inset">
     <label class="font-bold text-2xl">{title}</label>
     <slot />
   </div>
-</p>
+</div>
 
 <style>
   .nota {

@@ -1,15 +1,17 @@
 import { defineConfig } from 'astro/config';
-import tailwind from '@astrojs/tailwind';
+import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
-import mdx from '@astrojs/mdx';
+import vercel from '@astrojs/vercel';
 
 export default defineConfig({
-  site: 'https://tesisguia.vercel.app', 
-  integrations: [tailwind(), sitemap(), mdx()],
-  service: {
-    entrypoint: 'astro/assets/services/sharp'
-  },
+  site: 'https://tesisguia.vercel.app',
+  adapter: vercel(),
+  // Astro 7 comprime el HTML quitando espacios entre texto y etiquetas en líneas
+  // distintas (p. ej. "es <span>" quedaba "es<span>"). Vercel ya sirve gzip/brotli.
+  compressHTML: false,
+  integrations: [sitemap()],
   vite: {
+    plugins: [tailwindcss()],
     resolve: {
       alias: {
         '@': '/src'

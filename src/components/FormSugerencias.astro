@@ -1,0 +1,250 @@
+---
+interface Props {
+    /** Nombre completo de la facultad, se envía junto con la sugerencia. */
+    facultad: string;
+    /** Ruta del logo de la facultad dentro de /public. */
+    logo: string;
+}
+
+const { facultad, logo } = Astro.props;
+
+const tipos = [
+    { value: 'Error', label: 'Algo está mal' },
+    { value: 'Falta información', label: 'Falta información' },
+    { value: 'Idea', label: 'Tengo una idea' },
+];
+
+const inputClass =
+    'mt-1.5 block w-full rounded-lg border border-[#e6dce6] bg-[#faf7fa] px-3.5 py-2.5 text-[#2b1f2b] placeholder:text-[#7d717d] transition-colors focus:border-[#7a1c79] focus:bg-white focus:outline-hidden focus:ring-4 focus:ring-[#7a1c79]/10';
+---
+
+<section class="sugerencias mx-auto max-w-5xl px-1 sm:px-4">
+    <div class="grid overflow-hidden rounded-[1.75rem] bg-white shadow-[0_24px_60px_-28px_rgba(59,13,58,0.45)] ring-1 ring-[#7a1c79]/10 md:grid-cols-[5fr_7fr]">
+
+        <!-- Panel morado -->
+        <aside class="panel relative flex flex-col gap-5 bg-[#7a1c79] p-6 text-white sm:gap-6 sm:p-10">
+            <div class="relative flex items-center gap-3">
+                <img
+                    src={logo}
+                    alt={`Logo de la ${facultad}`}
+                    width="56"
+                    height="56"
+                    class="h-14 w-14 rounded-2xl bg-white object-contain p-1"
+                    loading="eager"
+                    decoding="async"
+                />
+                <p class="m-0 text-sm leading-snug text-white/80">{facultad}</p>
+            </div>
+
+            <div class="relative">
+                <h1 class="m-0 text-[1.875rem] font-bold leading-[1.1] tracking-tight text-white sm:text-[2.75rem]">
+                    Ayúdanos a mejorar la guía
+                </h1>
+                <p class="mb-0 mt-4 max-w-sm text-[1.0625rem] leading-relaxed text-white/85">
+                    Si encontraste un error, te faltó información o se te ocurre algo mejor,
+                    escríbenos. Leemos cada sugerencia y respondemos al correo que nos dejes.
+                </p>
+            </div>
+
+            <ul class="relative m-0 mt-auto hidden list-none md:block space-y-2.5 p-0 text-[0.9375rem] text-white/85">
+                <li class="flex gap-2.5">
+                    <svg class="mt-0.5 h-5 w-5 flex-none text-white/70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+                    Indica en qué página o paso lo viste.
+                </li>
+                <li class="flex gap-2.5">
+                    <svg class="mt-0.5 h-5 w-5 flex-none text-white/70" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+                    Tu correo solo se usa para responderte.
+                </li>
+            </ul>
+        </aside>
+
+        <!-- Formulario -->
+        <div class="relative p-7 sm:p-10">
+            <form id="suggestion-form" action="/api/send-suggestion" method="POST" class="space-y-6" novalidate>
+                <input type="hidden" name="facultad" value={facultad} />
+
+                <!-- Campo trampa para bots: las personas no lo ven ni lo llenan -->
+                <div class="hidden" aria-hidden="true">
+                    <label for="website">No llenar este campo</label>
+                    <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+                </div>
+
+                <fieldset class="border-0 p-0">
+                    <legend class="mb-2.5 p-0 font-semibold text-[#3b0d3a]">¿Qué nos quieres contar?</legend>
+                    <div class="flex flex-wrap gap-2">
+                        {tipos.map((tipo, i) => (
+                            <label class="cursor-pointer">
+                                <input type="radio" name="tipo" value={tipo.value} class="peer sr-only" checked={i === 0} />
+                                <span class="inline-flex items-center rounded-full border border-[#e6dce6] bg-white px-4 py-2.5 text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:border-[#7a1c79]/50 peer-checked:border-[#7a1c79] peer-checked:bg-[#7a1c79] peer-checked:text-white peer-focus-visible:ring-4 peer-focus-visible:ring-[#7a1c79]/25">
+                                    {tipo.label}
+                                </span>
+                            </label>
+                        ))}
+                    </div>
+                </fieldset>
+
+                <div>
+                    <label for="title" class="font-semibold text-[#3b0d3a]">Título</label>
+                    <input
+                        type="text"
+                        id="title"
+                        name="title"
+                        required
+                        maxlength="120"
+                        placeholder="Ej.: El enlace del formulario de seguro no abre"
+                        class={inputClass}
+                    />
+                </div>
+
+                <div>
+                    <div class="flex items-baseline justify-between gap-4">
+                        <label for="description" class="font-semibold text-[#3b0d3a]">Descripción</label>
+                        <span id="description-count" class="text-xs tabular-nums text-[#6b5f6b]" aria-live="polite">0 / 2000</span>
+                    </div>
+                    <textarea
+                        id="description"
+                        name="description"
+                        required
+                        rows="5"
+                        maxlength="2000"
+                        placeholder="Cuéntanos qué pasó o qué cambiarías, y en qué parte de la guía."
+                        class={`${inputClass} resize-y`}
+                    ></textarea>
+                </div>
+
+                <div>
+                    <label for="email" class="font-semibold text-[#3b0d3a]">Correo electrónico</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        required
+                        maxlength="254"
+                        autocomplete="email"
+                        placeholder="nombre.apellido@utp.ac.pa"
+                        class={inputClass}
+                    />
+                </div>
+
+                <p id="error-message" role="alert" class="hidden rounded-lg border-l-4 border-red-600 bg-red-50 px-4 py-3 text-[0.9375rem] text-red-800"></p>
+
+                <button
+                    type="submit"
+                    id="suggestion-submit"
+                    class="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#7a1c79] px-7 py-3 text-base font-semibold text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30 disabled:cursor-wait disabled:opacity-70 sm:w-auto"
+                >
+                    <svg id="suggestion-spinner" class="hidden h-4 w-4 animate-spin" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-opacity=".3" stroke-width="3"/><path d="M21 12a9 9 0 0 0-9-9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+                    <span id="suggestion-submit-label">Enviar sugerencia</span>
+                </button>
+            </form>
+
+            <!-- Confirmación: reemplaza al formulario tras un envío exitoso -->
+            <div id="success-message" role="status" class="success hidden h-full flex-col items-start justify-center gap-4 py-6">
+                <span class="flex h-14 w-14 items-center justify-center rounded-full bg-[#f6f0f6] text-[#7a1c79]">
+                    <svg class="h-7 w-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+                </span>
+                <h2 class="m-0 text-2xl font-bold text-[#3b0d3a]">Sugerencia enviada</h2>
+                <p class="m-0 max-w-md text-[#4b4453]">
+                    Gracias por ayudarnos a mejorar la guía. Si hace falta, te escribiremos al correo que indicaste.
+                </p>
+                <button type="button" id="suggestion-again" class="rounded-lg font-semibold text-[#7a1c79] underline decoration-[#7a1c79]/30 underline-offset-4 hover:decoration-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25">
+                    Enviar otra sugerencia
+                </button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    /* Trama de puntos del fondo del sitio, en lila sobre el panel morado */
+    .panel::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background-image: radial-gradient(rgba(255, 255, 255, 0.14) 1px, transparent 1px);
+        background-size: 16px 16px;
+        -webkit-mask-image: linear-gradient(to bottom, transparent 35%, black);
+        mask-image: linear-gradient(to bottom, transparent 35%, black);
+        pointer-events: none;
+    }
+
+    .success:not(.hidden) {
+        display: flex;
+        animation: aparecer 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+
+    @keyframes aparecer {
+        from { opacity: 0; transform: translateY(8px); }
+        to { opacity: 1; transform: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        .success:not(.hidden) { animation: none; }
+    }
+</style>
+
+<script>
+    const form = document.getElementById('suggestion-form') as HTMLFormElement | null;
+    const submitButton = document.getElementById('suggestion-submit') as HTMLButtonElement | null;
+    const submitLabel = document.getElementById('suggestion-submit-label');
+    const spinner = document.getElementById('suggestion-spinner');
+    const description = document.getElementById('description') as HTMLTextAreaElement | null;
+    const descriptionCount = document.getElementById('description-count');
+    const successMessage = document.getElementById('success-message');
+    const errorMessage = document.getElementById('error-message');
+    const againButton = document.getElementById('suggestion-again');
+
+    const updateCount = () => {
+        if (description && descriptionCount) {
+            descriptionCount.textContent = `${description.value.length} / ${description.maxLength}`;
+        }
+    };
+    description?.addEventListener('input', updateCount);
+
+    const setSending = (sending: boolean) => {
+        if (submitButton) submitButton.disabled = sending;
+        spinner?.classList.toggle('hidden', !sending);
+        if (submitLabel) submitLabel.textContent = sending ? 'Enviando…' : 'Enviar sugerencia';
+    };
+
+    const showError = (text: string) => {
+        if (!errorMessage) return;
+        errorMessage.textContent = text;
+        errorMessage.classList.remove('hidden');
+    };
+
+    form?.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        errorMessage?.classList.add('hidden');
+
+        if (!form.checkValidity()) {
+            const invalid = form.querySelector<HTMLInputElement | HTMLTextAreaElement>(':invalid');
+            const nombre = invalid?.id === 'email' ? 'Escribe un correo válido, por ejemplo nombre.apellido@utp.ac.pa.' : 'Completa el título, la descripción y tu correo.';
+            showError(nombre);
+            invalid?.focus();
+            return;
+        }
+
+        setSending(true);
+        try {
+            const response = await fetch(form.action, { method: 'POST', body: new FormData(form) });
+            if (!response.ok) throw new Error();
+            form.reset();
+            updateCount();
+            form.classList.add('hidden');
+            successMessage?.classList.remove('hidden');
+            successMessage?.querySelector('h2')?.setAttribute('tabindex', '-1');
+            (successMessage?.querySelector('h2') as HTMLElement | null)?.focus();
+        } catch {
+            showError('La sugerencia no se envió. Revisa tu conexión e inténtalo de nuevo.');
+        } finally {
+            setSending(false);
+        }
+    });
+
+    againButton?.addEventListener('click', () => {
+        successMessage?.classList.add('hidden');
+        form?.classList.remove('hidden');
+        document.getElementById('title')?.focus();
+    });
+</script>
