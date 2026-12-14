@@ -10,6 +10,17 @@ const { title} = Astro.props;
 // Determinar la URL actual y establecer una ruta base si está bajo /facultad/
 const currentPath = Astro.url.pathname;
 const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').slice(0, 3).join('/') : '';
+
+// Facultades del selector. La actual se deduce de la URL (Sistemas vive en la raíz).
+const facultades = [
+	{ href: '/', nombre: 'Facultad de Sistemas Computacionales' },
+	{ href: '/facultad/cienciasytecnologia', nombre: 'Facultad de Ciencias y Tecnología' },
+	{ href: '/facultad/civil', nombre: 'Facultad de Ingeniería Civil' },
+	{ href: '/facultad/electrica', nombre: 'Facultad de Ingeniería Eléctrica' },
+	{ href: '/facultad/industrial', nombre: 'Facultad de Ingeniería Industrial' },
+	{ href: '/facultad/mecanica', nombre: 'Facultad de Ingeniería Mecánica' },
+];
+const facultadActual = facultades.find((f) => f.href === (basePath || '/')) ?? facultades[0];
 ---
 
 <!doctype html>
@@ -105,7 +116,7 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 								<!-- Botón para seleccionar facultad -->
 								<button id="dropdown-button" type="button" class="bg-white text-gray-700 p-2 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[330px]">
 								<!-- Mostrar la facultad seleccionada -->
-								<span id="selected-faculty" class="">Facultad de Sistemas Computacionales</span>
+								<span id="selected-faculty" class="">{facultadActual.nombre}</span>
 								<!-- Ícono de flecha que se rota al abrir/cerrar el menú -->
 								<svg id="dropdown-icon" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
 									<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
@@ -113,36 +124,13 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 								</button>
 								<!-- Enlaces en el menú desplegable para seleccionar la facultad -->
 								<ul id="dropdown-menu" class="hidden absolute bg-white text-gray-700 mt-2 rounded-md shadow-lg w-80 justify-start">
-								<li>
-									<a href="/" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Sistemas Computacionales">
-									Facultad de Sistemas Computacionales
-									</a>
-								</li>
-								<li>
-									<a href="/facultad/cienciasytecnologia" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ciencias y Tecnología">
-									Facultad de Ciencias y Tecnología
-									</a>
-								</li>
-								<li>
-									<a href="/facultad/civil" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Civil">
-									Facultad de Ingeniería Civil
-									</a>
-								</li>
-								<li>
-									<a href="/facultad/electrica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Eléctrica">
-									Facultad de Ingeniería Eléctrica
-									</a>
-								</li>
-								<li>
-									<a href="/facultad/industrial" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Industrial">
-									Facultad de Ingeniería Industrial
-									</a>
-								</li>
-								<li>
-									<a href="/facultad/mecanica" class="block px-4 py-2 hover:bg-gray-100" data-faculty="Facultad de Ingeniería Mecánica">
-									Facultad de Ingeniería Mecánica
-									</a>
-								</li>
+								{facultades.map((f) => (
+									<li>
+										<a href={f.href} class={`block px-4 py-2 hover:bg-gray-100 ${f === facultadActual ? 'font-semibold text-[#7a1c79]' : ''}`} aria-current={f === facultadActual ? 'page' : undefined}>
+											{f.nombre}
+										</a>
+									</li>
+								))}
 								</ul>
 							</div>
 						</div>
@@ -153,18 +141,15 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
 					<!-- Menú desplegable móvil para seleccionar la facultad primero -->
 					<div class="mb-6 pt-4">
 						<button id="dropdown-button-mobile" class="bg-white text-gray-700 p-3 rounded hover:text-gray-900 focus:outline-none flex items-center justify-between w-[90%] max-w-[400px] mx-auto">
-							<span id="selected-faculty-mobile" class="text-base">Facultad de Sistemas Computacionales</span>
+							<span id="selected-faculty-mobile" class="text-base">{facultadActual.nombre}</span>
 							<svg id="dropdown-icon-mobile" class="ml-3 h-5 w-5 transition-transform transform flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
 								<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
 							</svg>
 						</button>
 						<ul id="dropdown-menu-mobile" class="hidden bg-white text-gray-700 mt-2 rounded-md shadow-lg p-0 w-[90%] max-w-[400px] mx-auto relative">
-							<li><a href="/" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Sistemas Computacionales">Facultad de Sistemas Computacionales</a></li>
-							<li><a href="/facultad/cienciasytecnologia" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ciencias y Tecnología">Facultad de Ciencias y Tecnología</a></li>
-							<li><a href="/facultad/civil" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ingeniería Civil">Facultad de Ingeniería Civil</a></li>
-							<li><a href="/facultad/electrica" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ingeniería Eléctrica">Facultad de Ingeniería Eléctrica</a></li>
-							<li><a href="/facultad/industrial" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ingeniería Industrial">Facultad de Ingeniería Industrial</a></li>
-							<li><a href="/facultad/mecanica" class="block px-4 py-3 hover:bg-gray-100 text-base" data-faculty="Facultad de Ingeniería Mecánica">Facultad de Ingeniería Mecánica</a></li>
+							{facultades.map((f) => (
+								<li><a href={f.href} class={`block px-4 py-3 hover:bg-gray-100 text-base ${f === facultadActual ? 'font-semibold text-[#7a1c79]' : ''}`} aria-current={f === facultadActual ? 'page' : undefined}>{f.nombre}</a></li>
+							))}
 						</ul>
 					</div>
 					<!-- Enlaces de navegación después del dropdown -->
@@ -481,8 +466,6 @@ const basePath = currentPath.startsWith('/facultad/') ? currentPath.split('/').s
   Sección de JavaScript:
   - Manejo del botón de menú móvil,
   - Alternancia de menús desplegables para escritorio y móvil,
-  - Guarda y recupera la facultad seleccionada en localStorage,
-  - Redirige según la facultad seleccionada,
   - Funcionalidad del modal para imágenes con clase "zoom-img".
 -->
 <script>
@@ -507,12 +490,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const dropdownIcon = document.getElementById('dropdown-icon');
   const selectedFaculty = document.getElementById('selected-faculty');
 
-  // Establecer la facultad por defecto (si no está almacenada)
-  const defaultFaculty = localStorage.getItem('selectedFaculty') || 'Facultad de Sistemas Computacionales';
-  if (selectedFaculty) {
-    selectedFaculty.textContent = defaultFaculty;
-  }
-
   if (dropdownButton && dropdownMenu && dropdownIcon && selectedFaculty) {
     dropdownButton.addEventListener('click', (event) => {
       event.stopPropagation();
@@ -526,18 +503,8 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
     
-    // Utilizar closest('a') para obtener correctamente la facultad del enlace clickeado
     dropdownMenu.addEventListener('click', (event) => {
       event.stopPropagation();
-      const targetLink = (event.target as HTMLElement).closest('a');
-      if (targetLink) {
-        const faculty = targetLink.getAttribute('data-faculty');
-        if (faculty && selectedFaculty) {
-          selectedFaculty.textContent = faculty;
-          localStorage.setItem('selectedFaculty', faculty);
-          window.location.href = targetLink.href; // Redirigir a la nueva página
-        }
-      }
       dropdownMenu.classList.add('hidden');
       dropdownIcon.classList.remove('rotate-180');
     });
@@ -548,12 +515,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const dropdownMenuMobile = document.getElementById('dropdown-menu-mobile');
   const dropdownIconMobile = document.getElementById('dropdown-icon-mobile');
   const selectedFacultyMobile = document.getElementById('selected-faculty-mobile');
-
-  // Establecer la facultad por defecto (si no está almacenada)
-  const defaultFacultyMobile = localStorage.getItem('selectedFaculty') || 'Facultad de Sistemas Computacionales';
-  if (selectedFacultyMobile) {
-    selectedFacultyMobile.textContent = defaultFacultyMobile;
-  }
 
   if (dropdownButtonMobile && dropdownMenuMobile && dropdownIconMobile && selectedFacultyMobile) {
     dropdownButtonMobile.addEventListener('click', (event) => {
@@ -570,13 +531,6 @@ document.addEventListener('DOMContentLoaded', () => {
     
     dropdownMenuMobile.addEventListener('click', (event) => {
       event.stopPropagation();
-      const target = event.target as HTMLElement;
-      const faculty = target?.getAttribute('data-faculty');
-      if (faculty && selectedFacultyMobile) {
-        selectedFacultyMobile.textContent = faculty;
-        localStorage.setItem('selectedFaculty', faculty);
-        window.location.href = target.closest('a').href; // Redirigir a la nueva página
-      }
       dropdownMenuMobile.classList.add('hidden');
       dropdownIconMobile.classList.remove('rotate-180');
     });
