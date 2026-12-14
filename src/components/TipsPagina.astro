@@ -44,11 +44,11 @@ const columnas = {
     </p>
   </div>
 
-  <!-- Índice de temas en una sola fila; si no cabe, se desplaza horizontalmente. -->
-  <nav aria-label="Temas" class="-mx-4 mt-5 mb-7 overflow-x-auto px-4 [scrollbar-width:none] lg:mx-0 lg:px-0 [&::-webkit-scrollbar]:hidden">
-    <ul class="m-0 flex w-max list-none gap-2 px-0 py-1">
+  <!-- Índice de temas: en una fila si cabe; si no, los que sobran pasan a la siguiente. -->
+  <nav aria-label="Temas" class="mt-5 mb-7">
+    <ul class="m-0 flex list-none flex-wrap gap-2 p-0">
       {temas.map((tema) => (
-        <li class="shrink-0">
+        <li>
           <a
             href={`#${tema.id}`}
             class="inline-flex items-center whitespace-nowrap rounded-full border border-[#e6dce6] bg-white px-4 py-2 text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:border-[#7a1c79]/50 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
