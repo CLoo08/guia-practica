@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import vercel from '@astrojs/vercel';
 
 export default defineConfig({
-  site: 'https://tesisguia.vercel.app',
+  site: 'https://guiapractica.vercel.app',
   adapter: vercel(),
   // Astro 7 comprime el HTML quitando espacios entre texto y etiquetas en líneas
   // distintas (p. ej. "es <span>" quedaba "es<span>"). Vercel ya sirve gzip/brotli.
