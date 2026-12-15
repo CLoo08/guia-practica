@@ -1,0 +1,65 @@
+---
+// Pie de página con el mismo lenguaje que la barra: una tarjeta blanca y
+// redondeada, separada de los bordes.
+const ruta = Astro.url.pathname;
+const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
+
+const enlaces = [
+  { href: `${basePath}/pasos`, texto: 'Pasos' },
+  { href: `${basePath}/asesores`, texto: 'Asesores' },
+  { href: `${basePath}/ejemplos`, texto: 'Ejemplos' },
+  { href: `${basePath}/tips`, texto: 'Tips' },
+  { href: `${basePath}/sugerencias`, texto: 'Sugerencias' },
+];
+
+// Año de la compilación; un script lo actualiza en el navegador para que no
+// quede desfasado si el sitio no se vuelve a desplegar.
+const anioCompilacion = new Date().getFullYear();
+---
+
+<footer class="px-3 pt-8 pb-3 sm:pb-4">
+  <div class="mx-auto max-w-5xl rounded-[2rem] bg-white px-6 py-5 shadow-[0_24px_60px_-34px_rgba(59,13,58,0.35)] ring-1 ring-[#7a1c79]/10 sm:px-9 sm:py-6">
+    <div class="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
+      <div class="max-w-md">
+        <a href={`${basePath}/`} class="inline-flex items-center gap-2.5 rounded-full focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25">
+          <img src="/imagenes/logo_utp.webp" alt="" width="36" height="36" loading="lazy" class="h-9 w-9 rounded-full bg-white ring-1 ring-[#7a1c79]/15" />
+          <span class="text-[1.0625rem] font-bold tracking-tight text-[#7a1c79]">GuíaPráctica</span>
+        </a>
+        <p class="mt-2 mb-0 text-[0.9375rem] leading-normal text-[#6b5f6b]">
+          Una guía para los estudiantes de la Universidad Tecnológica de Panamá que hacen la práctica profesional como
+          trabajo de graduación.
+        </p>
+      </div>
+
+      <nav aria-label="Secciones de la guía">
+        <ul class="m-0 flex list-none flex-wrap gap-x-1 gap-y-1 p-0 md:justify-end">
+          {
+            enlaces.map((e) => (
+              <li class="m-0">
+                <a
+                  href={e.href}
+                  class="block rounded-full px-3 py-1.5 text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+                >
+                  {e.texto}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+    </div>
+
+    <div class="mt-4 flex flex-col gap-2 border-t border-[#7a1c79]/10 pt-3 text-sm text-[#6b5f6b] sm:flex-row sm:items-center sm:justify-between">
+      <p class="m-0">&copy; <span id="anio-actual">{anioCompilacion}</span> GuíaPráctica</p>
+      <a
+        href="https://utp.ac.pa/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex items-center gap-2 self-start rounded-full font-medium text-[#7a1c79] underline decoration-[#7a1c79]/30 underline-offset-[3px] hover:decoration-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 sm:self-auto"
+      >
+        Universidad Tecnológica de Panamá
+      </a>
+    </div>
+  </div>
+  <script is:inline>document.getElementById('anio-actual').textContent = new Date().getFullYear();</script>
+</footer>
