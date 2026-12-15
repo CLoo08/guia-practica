@@ -1,4 +1,5 @@
 import { Resend } from 'resend';
+import { crearCorreoSugerencia } from '../../utils/correoSugerencia.js';
 
 // Este endpoint se ejecuta en el servidor (función de Vercel), no se prerenderiza.
 export const prerender = false;
@@ -44,8 +45,7 @@ export async function POST({ request }) {
         from,
         to,
         replyTo: email,
-        subject: `[${tipo}] ${title} — ${facultad}`,
-        text: `Tipo: ${tipo}\nFacultad: ${facultad}\nEmail: ${email}\n\nDescripción:\n${description}`,
+        ...crearCorreoSugerencia({ tipo, title, description, email, facultad }),
     });
 
     if (error) {
