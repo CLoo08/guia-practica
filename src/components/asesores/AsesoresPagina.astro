@@ -47,9 +47,10 @@ const iniciales = (crudo: string) => {
   return `${nombres.charAt(0)}${apellidos.charAt(0)}`.toUpperCase();
 };
 // «PROFESOR REGULAR TITULAR 30 AÑOS (65%)» -> «Profesor regular titular».
+// El sitio a veces escribe «AOS» en lugar de «AÑOS».
 // La antigüedad y el porcentaje no le sirven al estudiante.
 const cargoLegible = (crudo: string) => {
-  const limpio = crudo.replace(/\s+\d+\s+AÑOS.*$/i, '').replace(/\s*\(\d+%\)\s*$/, '').trim();
+  const limpio = crudo.replace(/\s+\d+\s*A\S{0,2}OS\b.*$/i, '').replace(/\s*\(\d+%\)\s*$/, '').trim();
   // Las categorías como «A-3» se mantienen en mayúscula.
   const texto = limpio.toLowerCase().replace(/\b([a-z])-(\d)\b/g, (_, l, n) => `${l.toUpperCase()}-${n}`);
   return texto.charAt(0).toUpperCase() + texto.slice(1);
