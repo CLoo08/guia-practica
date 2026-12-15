@@ -1,1352 +1,1352 @@
 [
-    {
-      "name": "ACEVEDO HERNANDEZ, HECTOR JAVIER",
-      "image": "_mg_3498.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " hector.acevedo@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
-    },
-    {
-      "name": "AMBULO MELENDEZ, LEONCIO",
-      "image": "_mg_2401.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " leoncio.ambulo@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
-    },
-    {
-      "name": "ARGUELLES CUESTA, ESTHER MARIA",
-      "image": "img_6269.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " esther.arguelles@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE CIENCIAS MARÍTIMAS Y PORTUARIAS"
-    },
-    {
-      "name": "BARAHONA GONZALEZ, LUIS ANTONIO",
-      "image": "img_7349web.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " luis.barahona@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "BARRIOS LUCK, RAMON ANTONIO",
-      "image": "img_6362.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " ramon.barrios@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
-    },
-    {
-      "name": "BATISTA MORENO, ALEXIS OMAR",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " alexis.batista1@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
-    },
-    {
-      "name": "BONILLA PIMENTEL DE ORTIZ, ELDA EDITH",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
-    },
-    {
-      "name": "BREA HERNANDEZ, JUAN BAUTISTA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " juan.brea@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
-    },
-    {
-      "name": "CABALLERO MORRISON, KAREN ELENA",
-      "image": "img_1388_1.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " karen.caballero@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
-    },
-    {
-      "name": "CAMAÑO CEREZO, LICENIO GILBERTO",
-      "image": "img_6342.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " licenio.camano@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
-    },
-    {
-      "name": "CANDANEDO GUEVARA, MARTIN EDMUNDO",
-      "image": "_mg_3531.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " martin.candanedo@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "CANTO RODRIGUEZ, ALIDES MOISES",
-      "image": "_mg_3522.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " alides.canto@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "CARDENAS DE GRACIA, CENOBIO ERNESTO",
-      "image": "_mg_3520.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " cenobio.cardenas@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "CARRERA DELGADO, MATIAS",
-      "image": "_mg_2403.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " matias.carrera@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "CASTILLERO CASTILLERO, MANUEL ARMANDO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " manuel.castillero@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
-    },
-    {
-      "name": "CEDEÑO BARRIA, DAVID",
-      "image": "_mg_2395.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " david.cedeno@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "CEDEÑO GUERRERO, NELSON DANIEL",
-      "image": "img_6285.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " nelson.cedeno@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
-    },
-    {
-      "name": "CRUZ BONILLA, FLORELIA DEL CARMEN",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " florelia.cruz@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE CIENCIAS MARÍTIMAS Y PORTUARIAS"
-    },
-    {
-      "name": "DIAZ BRAVO, CESAR ALIPIO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " cesar.diaz1@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE CIENCIAS MARÍTIMAS Y PORTUARIAS"
-    },
-    {
-      "name": "DOMINGUEZ LECKY, VICCELDA MARIA",
-      "image": "_mg_3532.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 15 AÑOS (25%)",
-      "correo": " viccelda.dominguez@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "DOMINGUEZ QUINTERO, LUIS ALBERTO",
-      "image": "img_6366.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " luis.dominguez4@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
-    },
-    {
-      "name": "ELIZONDO CANDANEDO, RAUL FRANCISCO",
-      "image": "img_6295.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " raul.elizondo@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "ESCUDERO BUSTAMANTE, VALENTIN",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " valentin.escudero@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
-    },
-    {
-      "name": "ESPINOSA SANCHEZ, RIOMAR",
-      "image": "_mg_3505.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " riomar.espinosa@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "ESQUIVEL LORENZO, ELIAS",
-      "image": "img_6297.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
-      "correo": " elias.esquivel@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
-    },
-    {
-      "name": "FLOREZ TABOADA, HERNANDO JOSE",
-      "image": "img_6293.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " hernando.florez@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
-    },
-    {
-      "name": "GALLARDO MONTEMAYOR, HARMODIO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
-      "correo": null,
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
-    },
-    {
-      "name": "GALVAN NIÑO, LORENZO ESDRAS",
-      "image": "img_6301.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " lorenzo.galvan@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE CIENCIAS MARÍTIMAS Y PORTUARIAS"
-    },
-    {
-      "name": "GARCIA MARAÑA, KARINA DEL ROSARIO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " AYUDANTE DE INVESTIGADOR",
-      "correo": " karina.garcia@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "GIONO MARIN, FRANCO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " franco.giono@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
-    },
-    {
-      "name": "GIRON CANTO, RAUL ALFREDO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " raul.giron@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
-    },
-    {
-      "name": "GONZALEZ SAÑUDO, FRANCISCO JOSE",
-      "image": "_mg_3487.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " francisco.gonzalez6@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE CIENCIAS MARÍTIMAS Y PORTUARIAS"
-    },
-    {
-      "name": "GRAJALES SAAVEDRA, FRANCISCO JAVIER",
-      "image": "img_7347web.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " francisco.grajales@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "GRANT SAMANIEGO, JOSE CONCEPCION",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " jose.grant@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
-    },
-    {
-      "name": "GREY GARIBALDI, ARIEL ANTONIO",
-      "image": "_mg_3504.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 15 AÑOS (25%)",
-      "correo": " ariel.grey@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE CIENCIAS MARÍTIMAS Y PORTUARIAS"
-    },
-    {
-      "name": "GUERRA SAVAL, GISSELLE ESTHER",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " gisselle.guerra@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "GUEVARA MEJIA, TOMAS",
-      "image": "_mg_3542.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " tomas.guevara1@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "HARRIS VALIENTE, ANGELINO EMILIO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " angelino.harris@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "HASSELL TORRES, AMADOR",
-      "image": "_mg_3510.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " amador.hassell@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "HERNANDEZ GOMEZ DE KOWALCZYK, ZULEIKA JUDITH",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-1",
-      "correo": " zuleika.hernandez@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "HERRERA HERRERA, ALFREDO ISAAC",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " alfredo.herrera@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
-    },
-    {
-      "name": "HIGUERA GOMEZ, LYDIA JESSICCA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " lydia.higuera@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
-    },
-    {
-      "name": "HUANG LIN, CHUN QUAN",
-      "image": "_mg_2420.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR AGREGADO ASOCIADO",
-      "correo": " chun.huang@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "ICAZA MASCARIN, ANALISSA",
-      "image": "img_6328.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " analissa.icaza@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOTÉCNICA"
-    },
-    {
-      "name": "IGLESIAS GUERRA, ESIQUIO IVAN",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
-      "correo": null,
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "JIMENEZ SALGADO, JOSE ULISES",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " ulises.jimenez@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE HIDRÁULICA, SANITARIA Y CIENCIAS AMBIENTALES"
-    },
-    {
-      "name": "JOHNSON LEE, GINA MICHELLE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "JUSTAVINO DE HARRIS, SIDIA ROSARIO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " sidia.justavino@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE REPRESENTACIONES GRÁFICAS"
-    },
-    {
-      "name": "LAGUNA CAICEDO, ANGELA BRASILIA",
-      "image": "_mg_2406.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " angela.laguna@utp.ac.pa",
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
-    },
-    {
-      "name": "LAM GONZALEZ, EUFEMIA DEL CARMEN",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null,
-      "activo": true,
-      "departamento": "DEPARTAMENTO DE GEOCIENCIAS APLICADAS Y TRANSPORTE"
-    },
-    {
-      "name": "LEWIS QUINTERO, EDWIN ENRIQUE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "LEZCANO AVENDAÑO, HALLAIN BENJAMIN",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " hallain.lezcano@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "LI LIM, SADDY",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "LIMA DELGADO, MOISES ABDIEL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "LOO CASTRO, ROBERTO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
-      "correo": " roberto.loo@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "LOPEZ MILLAN, MARILYN YAHIRA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " marilyn.lopez@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "LORENZO ALVEO, ROMAN BERNARDO",
-      "image": "_mg_2399.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " roman.lorenzo@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MANZANE SEGURA, MEHIDYS TERESA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " mehidys.manzane@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MARENGO POLO, GILBERTO EMANUEL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MARTINEZ, ERNESTO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " AYUDANTE DE INVESTIGADOR",
-      "correo": " ernesto.martinez@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MARTIZ MORAN, GRACIELA MARIA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " graciela.martiz@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MEJIA BARBA, GEORGE ENRIQUE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MEZA DIAZ, EVERARDO CRISTOBAL",
-      "image": "_mg_3495.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " everardo.meza@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MEZA MACIAS, EVERARDO CRISTOBAL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MIGUEZ PEREZ, FRANCISCO JOSE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MILLAN RODRIGUEZ DE RODRIGUEZ, MARIA JOSEFA",
-      "image": "_mg_4228.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " maria.millan@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MIRANDA OTERO, JULIO CESAR",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " julio.miranda@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MOJICA ABREGO, ALEXIS OGEDY",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " alexis.mojica@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MOJICA MOJICA, VIANETH YISSELL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MOLINA SANTOS, MÁXIMO ENRIQUE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " maximo.molina@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MORALES SANTAMARIA, MASSIEL MIROSLAVA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MORENO ROJAS, FELIPE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " felipe.moreno@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MORGAN HAY, LUIS ALBERTO",
-      "image": "img_6310.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
-      "correo": " luis.morgan@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MUÑOZ SAMUDIO, LUIS GABRIEL",
-      "image": "_mg_3527.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " luis.munoz@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "MUÑOZ URRIOLA, MELISABEL DEL CARMEN",
-      "image": "img_7343web.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " melisabel.munoz@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "NAVARRO, ALGIS ULISES",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " algis.navarro@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "NAVARRO VANUCHI, JAVIER",
-      "image": "img_6289.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " javier.navarro@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "NG PUGA, KA LAI NIEVE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " kalai.ng@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "NIETO GONZALEZ, CARLOS ANIBAL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " AYUDANTE DE INVESTIGADOR",
-      "correo": " carlos.nieto2@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "NUÑEZ, MARIA DEL ROSARIO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " maria.nunez@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "OSORIO UGARTE, HAYDEE ISABEL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " haydee.osorio@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "PALACIOS GONZALEZ, JOSE ROLANDO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD",
-      "correo": " jose.palacios@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "PALACIOS RODRIGUEZ, YIRA ELIZABETH",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "PALACIOS SANCHEZ, CESAR ANIBAL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " cesar.palacios@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "PASTOR PIMENTEL, SEABELL ANNETTE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "PERALTA FRIAS, MARIA LOURDES",
-      "image": "_mg_4220.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
-      "correo": " maria.peralta@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "PEREGRINA BONILLA, AARON ABDIEL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "PONCE CASTILLO, JOSE MARIA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "PUERTAS TORRES, CATHERINE MICHELLE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "QUIJADA ALARCON, JORGE LUIS",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " jorge.quijada@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "QUINLAND GUDIÑO, JAQUELINE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-1 CON ESTABILIDAD",
-      "correo": " jaqueline.quinland@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "QUIROS ROVIRA, MOHAMAR",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "RAMIREZ RIOS, OSCAR MANUEL",
-      "image": "ramirez.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " oscar.ramirez@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "RAMOS ARIPES, YUBAN PASTOR",
-      "image": "_mg_3500.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " yuban.ramos@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "REYES BATISTA, ESTEPHANY DEL CARMEN",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-1",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "RODRIGUEZ GUERINI, SALVADOR ARSENIO",
-      "image": "_mg_3540.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " salvador.rodriguez@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "RODRIGUEZ GUTIERREZ, RITA DIONELA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " AYUDANTE DE INVESTIGADOR",
-      "correo": " rita.rodriguez1@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "RODRIGUEZ HARRISON, FELIX ANTONIO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " felix.rodriguez@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "RODRIGUEZ TORIBIO, MANUEL ANTONIO",
-      "image": "img_6265.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " manuel.rodriguez7@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "RUIZ AMBULO, BETZY ANAIS",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
-      "correo": " betzy.ruiz@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SAAVEDRA ACOSTA, NICSA GLADYS",
-      "image": "img_6311.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SAAVEDRA HERNANDEZ DE MADRID, CASILDA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " casilda.saavedra@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SABET-RASEKH CASTILLO, DORSA IRAN",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SAEZ BARRIOS, DEEYVID OSCAR",
-      "image": "_mg_2388.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
-      "correo": " deeyvid.saez@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SALADO CASTILLO, JUAN GUSTAVO",
-      "image": "img_6346.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " juan.salado1@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SALAZAR HIN, ALBERTO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD",
-      "correo": " alberto.salazar1@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SALDAÑA ORTEGA, ELIO MANUEL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " elio.saldana@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SAMANIEGO DE LEON, HECTOR SAMUEL",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SAMANIEGO DUARTE, JOSE ANTONIO",
-      "image": "img_6361.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " jose.samaniego1@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SANCHEZ SARMIENTO DE JARAMILLO, LILIA DEL CARMEN",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
-      "correo": " lilia.sanchez@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SANDOVAL FERNANDEZ, HILLARY SOLEY",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SARMIENTO ANGULO, JAVIER ALBERTO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SAVAL AGUILAR DE GUERRA, MARINA MILAGROS",
-      "image": "_mg_3516.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " marina.saval@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SEDELMEIER ESCOBAR, HERBERT HANS",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SERRACIN DE LEON DE ALVAREZ, BRENDA CECILIA",
-      "image": "_mg_4403.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR AGREGADO 35 AÑOS (75%)",
-      "correo": " brenda.serracin@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SERRANO GONZALEZ, LETICIA RAQUEL",
-      "image": "img_6356.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "SOTO SANTO, ELBIS DAMIAN",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "TELLO RODRIGUEZ, MATILDE ELENA",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "TENORIO MONTERO, ENRIQUE",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " enrique.tenorio@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "TORRES HERNANDEZ DE CUMBRERA, MARGARITA EDITH",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
-      "correo": " margarita.torres@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "TREJOS GOBEA, BERNARDITA",
-      "image": "_mg_3507.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " bernardita.trejos@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "ULLOA ISAZA, DANIEL RAMON",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " daniel.ulloa@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VALDES ATENCIO, JOSE DE LA CRUZ",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VALENZUELA RODRIGUEZ, VIVIAN REBECA",
-      "image": "img_6324.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " vivian.valenzuela@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VALLESTER ESPINO, ERICK NAPOLEON",
-      "image": "_mg_3508.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
-      "correo": " erick.vallester@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VARGAS VERGARA, RAMIRO ELIAS",
-      "image": "img_7350web.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
-      "correo": " ramiro.vargas@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VASQUEZ ARMIEN, MARJA YARIBETT",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-1",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VEGA MERCADO, RUBEN DARIO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3",
-      "correo": " ruben.vega@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VELARDE DIAZ, FABIO",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-1",
-      "correo": null,
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VERGARA CEDEÑO, MIGUEL ANGEL",
-      "image": "_mg_3502.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " miguel.vergara@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VERGARA CHEN, CARLOS ADRIAN",
-      "image": "img_7355web.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
-      "correo": " carlos.vergara3@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VERGARA VERGARA, NICOMEDES ALEXIS",
-      "image": "img_6365.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-      "correo": " nicomedes.vergara@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "VILLARREAL VERGARA DE GUIZADO, OBDULIA ODALINA",
-      "image": "img_6288.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " obdulia.villarreal@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "WONG CHONG, OSCAR",
-      "image": "../../imagenes/default_portrait.webp",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR ESPECIAL EVENTUAL",
-      "correo": " oscar.wong@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    },
-    {
-      "name": "WONG DIAZ, DAVID",
-      "image": "_mg_3545.jpg",
-      "facultad": " FACULTAD DE INGENIERÍA CIVIL",
-      "edificio": " EDIFICIO # 1 (CVLS)",
-      "posicion": " PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-      "correo": " david.wong@utp.ac.pa",
-      "activo": true,
-      "departamento": "SIN DEPARTAMENTO"
-    }
+  {
+    "name": "ACEVEDO HERNANDEZ, HECTOR JAVIER",
+    "image": "_mg_3498.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "hector.acevedo@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "AMBULO MELENDEZ, LEONCIO",
+    "image": "_mg_2401.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "leoncio.ambulo@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "ARGUELLES CUESTA, ESTHER MARIA",
+    "image": "img_6269.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "esther.arguelles@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "BARAHONA GONZALEZ, LUIS ANTONIO",
+    "image": "img_7349web.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "luis.barahona@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "BARRIOS LUCK, RAMON ANTONIO",
+    "image": "img_6362.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "ramon.barrios@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "BATISTA MORENO, ALEXIS OMAR",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "alexis.batista1@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "BONILLA PIMENTEL DE ORTIZ, ELDA EDITH",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "BREA HERNANDEZ, JUAN BAUTISTA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "juan.brea@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "CABALLERO MORRISON, KAREN ELENA",
+    "image": "img_1388_1.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
+    "correo": "karen.caballero@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "CAMAÑO CEREZO, LICENIO GILBERTO",
+    "image": "img_6342.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
+    "correo": "licenio.camano@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "CANDANEDO GUEVARA, MARTIN EDMUNDO",
+    "image": "_mg_3531.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "martin.candanedo@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "CANTO RODRIGUEZ, ALIDES MOISES",
+    "image": "_mg_3522.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "alides.canto@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "CARDENAS DE GRACIA, CENOBIO ERNESTO",
+    "image": "_mg_3520.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "cenobio.cardenas@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "CARRERA DELGADO, MATIAS",
+    "image": "_mg_2403.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "matias.carrera@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "CASTILLERO CASTILLERO, MANUEL ARMANDO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "manuel.castillero@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "CEDEÑO BARRIA, DAVID",
+    "image": "_mg_2395.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "david.cedeno@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "CEDEÑO GUERRERO, NELSON DANIEL",
+    "image": "img_6285.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "nelson.cedeno@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "CRUZ BONILLA, FLORELIA DEL CARMEN",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD",
+    "correo": "florelia.cruz@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "DIAZ BRAVO, CESAR ALIPIO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "cesar.diaz1@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "DOMINGUEZ LECKY, VICCELDA MARIA",
+    "image": "_mg_3532.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 15 AÑOS (25%)",
+    "correo": "viccelda.dominguez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "DOMINGUEZ QUINTERO, LUIS ALBERTO",
+    "image": "img_6366.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD",
+    "correo": "luis.dominguez4@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "ELIZONDO CANDANEDO, RAUL FRANCISCO",
+    "image": "img_6295.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "raul.elizondo@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "ESCUDERO BUSTAMANTE, VALENTIN",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "valentin.escudero@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "ESPINOSA SANCHEZ, RIOMAR",
+    "image": "_mg_3505.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "riomar.espinosa@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "ESQUIVEL LORENZO, ELIAS",
+    "image": "img_6297.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD",
+    "correo": "elias.esquivel@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "FLOREZ TABOADA, HERNANDO JOSE",
+    "image": "img_6293.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "hernando.florez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "GALLARDO MONTEMAYOR, HARMODIO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "GALVAN NIÑO, LORENZO ESDRAS",
+    "image": "img_6301.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "lorenzo.galvan@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "GARCIA MARAÑA, KARINA DEL ROSARIO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "AYUDANTE DE INVESTIGADOR",
+    "correo": "karina.garcia@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "GIONO MARIN, FRANCO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "franco.giono@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "GIRON CANTO, RAUL ALFREDO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "raul.giron@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "GONZALEZ SAÑUDO, FRANCISCO JOSE",
+    "image": "_mg_3487.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "francisco.gonzalez6@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "GRAJALES SAAVEDRA, FRANCISCO JAVIER",
+    "image": "img_7347web.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
+    "correo": "francisco.grajales@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "GRANT SAMANIEGO, JOSE CONCEPCION",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "jose.grant@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "GREY GARIBALDI, ARIEL ANTONIO",
+    "image": "_mg_3504.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 15 AÑOS (25%)",
+    "correo": "ariel.grey@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "GUERRA SAVAL, GISSELLE ESTHER",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "gisselle.guerra@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "GUEVARA MEJIA, TOMAS",
+    "image": "_mg_3542.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "tomas.guevara1@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "HARRIS VALIENTE, ANGELINO EMILIO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "angelino.harris@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "HASSELL TORRES, AMADOR",
+    "image": "_mg_3510.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "amador.hassell@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "HERNANDEZ GOMEZ DE KOWALCZYK, ZULEIKA JUDITH",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-1",
+    "correo": "zuleika.hernandez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "HERRERA HERRERA, ALFREDO ISAAC",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "alfredo.herrera@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "HIGUERA GOMEZ, LYDIA JESSICCA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "lydia.higuera@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "HUANG LIN, CHUN QUAN",
+    "image": "_mg_2420.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR AGREGADO ASOCIADO",
+    "correo": "chun.huang@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "ICAZA MASCARIN, ANALISSA",
+    "image": "img_6328.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD",
+    "correo": "analissa.icaza@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Geotécnia"
+  },
+  {
+    "name": "IGLESIAS GUERRA, ESIQUIO IVAN",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD",
+    "correo": null,
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "JIMENEZ SALGADO, JOSE ULISES",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "ulises.jimenez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "JOHNSON LEE, GINA MICHELLE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "JUSTAVINO DE HARRIS, SIDIA ROSARIO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
+    "correo": "sidia.justavino@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "LAGUNA CAICEDO, ANGELA BRASILIA",
+    "image": "_mg_2406.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "angela.laguna@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "LAM GONZALEZ, EUFEMIA DEL CARMEN",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "LEWIS QUINTERO, EDWIN ENRIQUE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "LEZCANO AVENDAÑO, HALLAIN BENJAMIN",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "hallain.lezcano@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "LI LIM, SADDY",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "LIMA DELGADO, MOISES ABDIEL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "LOO CASTRO, ROBERTO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 35 AÑOS (75%)",
+    "correo": "roberto.loo@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "LOPEZ MILLAN, MARILYN YAHIRA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "marilyn.lopez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "LORENZO ALVEO, ROMAN BERNARDO",
+    "image": "_mg_2399.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "roman.lorenzo@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "MANZANE SEGURA, MEHIDYS TERESA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD",
+    "correo": "mehidys.manzane@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "MARENGO POLO, GILBERTO EMANUEL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "MARTINEZ, ERNESTO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "AYUDANTE DE INVESTIGADOR",
+    "correo": "ernesto.martinez@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "MARTIZ MORAN, GRACIELA MARIA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "graciela.martiz@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "MEJIA BARBA, GEORGE ENRIQUE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "MEZA DIAZ, EVERARDO CRISTOBAL",
+    "image": "_mg_3495.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "everardo.meza@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "MEZA MACIAS, EVERARDO CRISTOBAL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "MIGUEZ PEREZ, FRANCISCO JOSE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "Sin departamento"
+  },
+  {
+    "name": "MILLAN RODRIGUEZ DE RODRIGUEZ, MARIA JOSEFA",
+    "image": "_mg_4228.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "maria.millan@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "MIRANDA OTERO, JULIO CESAR",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "julio.miranda@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "MOJICA ABREGO, ALEXIS OGEDY",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
+    "correo": "alexis.mojica@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "MOJICA MOJICA, VIANETH YISSELL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "MOLINA SANTOS, MÁXIMO ENRIQUE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "maximo.molina@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "MORALES SANTAMARIA, MASSIEL MIROSLAVA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "MORENO ROJAS, FELIPE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "felipe.moreno@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "MORGAN HAY, LUIS ALBERTO",
+    "image": "img_6310.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
+    "correo": "luis.morgan@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "MUÑOZ SAMUDIO, LUIS GABRIEL",
+    "image": "_mg_3527.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "luis.munoz@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "MUÑOZ URRIOLA, MELISABEL DEL CARMEN",
+    "image": "img_7343web.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
+    "correo": "melisabel.munoz@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "NAVARRO VANUCHI, JAVIER",
+    "image": "img_6289.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "javier.navarro@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "NAVARRO, ALGIS ULISES",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
+    "correo": "algis.navarro@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "NG PUGA, KA LAI NIEVE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
+    "correo": "kalai.ng@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "NIETO GONZALEZ, CARLOS ANIBAL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "AYUDANTE DE INVESTIGADOR",
+    "correo": "carlos.nieto2@utp.ac.pa",
+    "activo": true,
+    "departamento": "Sin departamento"
+  },
+  {
+    "name": "NUÑEZ, MARIA DEL ROSARIO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "maria.nunez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "OSORIO UGARTE, HAYDEE ISABEL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
+    "correo": "haydee.osorio@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "PALACIOS GONZALEZ, JOSE ROLANDO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD",
+    "correo": "jose.palacios@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "PALACIOS RODRIGUEZ, YIRA ELIZABETH",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "PALACIOS SANCHEZ, CESAR ANIBAL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
+    "correo": "cesar.palacios@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "PASTOR PIMENTEL, SEABELL ANNETTE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "PERALTA FRIAS, MARIA LOURDES",
+    "image": "_mg_4220.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 25 AÑOS (50%)",
+    "correo": "maria.peralta@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "PEREGRINA BONILLA, AARON ABDIEL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "PONCE CASTILLO, JOSE MARIA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "PUERTAS TORRES, CATHERINE MICHELLE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "QUIJADA ALARCON, JORGE LUIS",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
+    "correo": "jorge.quijada@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "QUINLAND GUDIÑO, JAQUELINE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-1 CON ESTABILIDAD",
+    "correo": "jaqueline.quinland@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "QUIROS ROVIRA, MOHAMAR",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "RAMIREZ RIOS, OSCAR MANUEL",
+    "image": "ramirez.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "oscar.ramirez@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "RAMOS ARIPES, YUBAN PASTOR",
+    "image": "_mg_3500.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "yuban.ramos@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "REYES BATISTA, ESTEPHANY DEL CARMEN",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-1",
+    "correo": null,
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "RODRIGUEZ GUERINI, SALVADOR ARSENIO",
+    "image": "_mg_3540.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "salvador.rodriguez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "RODRIGUEZ GUTIERREZ, RITA DIONELA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "AYUDANTE DE INVESTIGADOR",
+    "correo": "rita.rodriguez1@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "RODRIGUEZ HARRISON, FELIX ANTONIO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "felix.rodriguez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "RODRIGUEZ TORIBIO, MANUEL ANTONIO",
+    "image": "img_6265.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
+    "correo": "manuel.rodriguez7@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "RUIZ AMBULO, BETZY ANAIS",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
+    "correo": "betzy.ruiz@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "SAAVEDRA ACOSTA, NICSA GLADYS",
+    "image": "img_6311.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "SAAVEDRA HERNANDEZ DE MADRID, CASILDA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "casilda.saavedra@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "SABET-RASEKH CASTILLO, DORSA IRAN",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "SAEZ BARRIOS, DEEYVID OSCAR",
+    "image": "_mg_2388.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 10 AÑOS (15%)",
+    "correo": "deeyvid.saez@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "SALADO CASTILLO, JUAN GUSTAVO",
+    "image": "img_6346.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "juan.salado1@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "SALAZAR HIN, ALBERTO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD",
+    "correo": "alberto.salazar1@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "SALDAÑA ORTEGA, ELIO MANUEL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "elio.saldana@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "SAMANIEGO DE LEON, HECTOR SAMUEL",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "Sin departamento"
+  },
+  {
+    "name": "SAMANIEGO DUARTE, JOSE ANTONIO",
+    "image": "img_6361.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "jose.samaniego1@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "SANCHEZ SARMIENTO DE JARAMILLO, LILIA DEL CARMEN",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 30 AÑOS (65%)",
+    "correo": "lilia.sanchez@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "SANDOVAL FERNANDEZ, HILLARY SOLEY",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "SARMIENTO ANGULO, JAVIER ALBERTO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Ciencias Marítima y Portuarias"
+  },
+  {
+    "name": "SAVAL AGUILAR DE GUERRA, MARINA MILAGROS",
+    "image": "_mg_3516.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "marina.saval@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "SEDELMEIER ESCOBAR, HERBERT HANS",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "SERRACIN DE LEON DE ALVAREZ, BRENDA CECILIA",
+    "image": "_mg_4403.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR AGREGADO 35 AÑOS (75%)",
+    "correo": "brenda.serracin@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "SERRANO GONZALEZ, LETICIA RAQUEL",
+    "image": "img_6356.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "SOTO SANTO, ELBIS DAMIAN",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "TELLO RODRIGUEZ, MATILDE ELENA",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "TENORIO MONTERO, ENRIQUE",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL CON DOCTORADO",
+    "correo": "enrique.tenorio@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "TORRES HERNANDEZ DE CUMBRERA, MARGARITA EDITH",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
+    "correo": "margarita.torres@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "TREJOS GOBEA, BERNARDITA",
+    "image": "_mg_3507.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "bernardita.trejos@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "ULLOA ISAZA, DANIEL RAMON",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "daniel.ulloa@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "VALDES ATENCIO, JOSE DE LA CRUZ",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": null,
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "VALENZUELA RODRIGUEZ, VIVIAN REBECA",
+    "image": "img_6324.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "vivian.valenzuela@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "VALLESTER ESPINO, ERICK NAPOLEON",
+    "image": "_mg_3508.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 30 AÑOS (65%)",
+    "correo": "erick.vallester@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "VARGAS VERGARA, RAMIRO ELIAS",
+    "image": "img_7350web.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 20 AÑOS (40%)",
+    "correo": "ramiro.vargas@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "VASQUEZ ARMIEN, MARJA YARIBETT",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-1",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "VEGA MERCADO, RUBEN DARIO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3",
+    "correo": "ruben.vega@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "VELARDE DIAZ, FABIO",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-1",
+    "correo": null,
+    "activo": true,
+    "departamento": "Departamento de Metal Mecánica"
+  },
+  {
+    "name": "VERGARA CEDEÑO, MIGUEL ANGEL",
+    "image": "_mg_3502.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "miguel.vergara@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Representaciones Gráficas"
+  },
+  {
+    "name": "VERGARA CHEN, CARLOS ADRIAN",
+    "image": "img_7355web.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INVESTIGADOR ESPECIAL EVENTUAL CON DOCTORADO",
+    "correo": "carlos.vergara3@utp.ac.pa",
+    "activo": true,
+    "departamento": "Departamento de Hidráulica, Sanitaria y Ciencias Ambientales"
+  },
+  {
+    "name": "VERGARA VERGARA, NICOMEDES ALEXIS",
+    "image": "img_6365.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "nicomedes.vergara@utp.ac.pa",
+    "activo": true,
+    "departamento": "GEOCIENCIAS APLICADAS Y TRANSPORTE"
+  },
+  {
+    "name": "VILLARREAL VERGARA DE GUIZADO, OBDULIA ODALINA",
+    "image": "img_6288.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "obdulia.villarreal@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  },
+  {
+    "name": "WONG CHONG, OSCAR",
+    "image": "../../imagenes/default_portrait.webp",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR ESPECIAL EVENTUAL",
+    "correo": "oscar.wong@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE GESTIÓN DE LA CONSTRUCCIÓN"
+  },
+  {
+    "name": "WONG DIAZ, DAVID",
+    "image": "_mg_3545.jpg",
+    "facultad": "FACULTAD DE INGENIERÍA CIVIL",
+    "edificio": "EDIFICIO # 1 (CVLS)",
+    "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
+    "correo": "david.wong@utp.ac.pa",
+    "activo": true,
+    "departamento": "DEPARTAMENTO DE MECÁNICA ESTRUCTURAL"
+  }
 ]

@@ -1,11 +1,9 @@
 ---
 import Layout from '@/layouts/Layout.astro';
-import Card from '@/components/Card.astro';
+import PasosPagina from '@/components/pasos/PasosPagina.astro';
+import Paso from '@/components/pasos/Paso.astro';
 import DownloadButton from '@/components/DownloadButton.astro';
-import Section from '@/components/Section.astro';
-import IndexNav from '@/components/IndexNav.astro';
 import Nota from '@/components/Nota.astro';
-import TituloPagina from '@/components/TituloPagina.astro';
 
 const navItems = [
   { href: "#busqueda-empresa", text: "Búsqueda de la empresa" },
@@ -27,38 +25,30 @@ const navItems = [
   { href: "#sustentacion", text: "Sustentación del Informe Final" },
   { href: "#evaluacion-sustentacion", text: "Evaluación de la sustentación" },
   { href: "#correcciones", text: "Correcciones del informe final" },
-  { href: "#entrega-impreso", text: "Entrega del informe final impreso al decanato" }
+  { href: "#entrega-digital", text: "Entrega digital del informe final y la presentación" }
 ];
 
-const generateTitle = (index: number, text: string): string => `${index + 1}. ${text}`;
 ---
 
 <Layout
   title="GuíaPráctica - Pasos de la Facultad de Ciencias y Tecnología"
   description="GuíaPráctica provee a los estudiantes de la Facultad de Ciencias y Tecnología de la Universidad Tecnológica de Panamá una ayuda para optar por la Práctica Profesional como trabajo de graduación, con pasos claros desde la búsqueda de empresa hasta la sustentación del informe final."
 >
-  <div class="max-w-4xl mx-auto py-7">
-    <TituloPagina title="Pasos para Optar por la Práctica Profesional como Opción al Trabajo de Graduación" />
-  </div>
 
-  <div class="max-w-8xl mx-auto flex flex-col md:flex-row">
-    <aside class="w-full md:w-1/3 pr-4">
-      <IndexNav items={navItems} generateTitle={generateTitle} />
-    </aside>
-    <div class="w-full md:w-3/4 space-y-8">
+  <PasosPagina pasos={navItems}>
       {navItems.map((item, index) => (
-        <Section id={item.href.substring(1)} title={generateTitle(index, item.text)}>
+        <Paso id={item.href.substring(1)} numero={index + 1} titulo={item.text}>
           {item.href === "#busqueda-empresa" && (
             <>
-              <p class="text-justify">
-                Lo primero que debes hacer es <span class="text-blue-500 font-bold">encontrar una empresa o institución</span> donde puedas realizar tu práctica profesional, relacionada con tu carrera (ej. Ingeniería Química, Biotecnología, Física Aplicada, etc.).
+              <p>
+                Lo primero que debes hacer es <span class="destacado font-bold">encontrar una empresa o institución</span> donde puedas realizar tu práctica profesional, relacionada con tu carrera (ej. Ingeniería Química, Biotecnología, Física Aplicada, etc.).
               </p>
-              <ol class="list-decimal ml-6 space-y-2 text-justify">
+              <ol class="list-decimal ml-6 space-y-2">
                 <li>
                   Busca empresas del sector público o privado que requieran perfiles técnicos o científicos
                   (laboratorios, industrias, instituciones deinvestigación, hospitales, etc.).
                 </li>
-                <li>Consulta la <a href="https://bolsaempleo.utp.ac.pa" class="text-blue-500 font-semibold" target="_blank">
+                <li>Consulta la <a href="https://bolsaempleo.utp.ac.pa" class="destacado font-semibold" target="_blank">
                   bolsa de empleo de la UTP</a> para ver si hay vacantes de práctica profesional.
                 </li>
                 <li>
@@ -71,21 +61,21 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </>
           )}
           {item.href === "#acercamiento-empresa" && (
-            <p class="text-justify">
+            <p>
                Una vez identificada la empresa, debes contactarla mediante correo o llamada formal. Adjunta tu <strong>currículum vitae</strong>, 
                <strong>carta de presentación</strong> y <strong>créditos oficiales</strong> para demostrar tu nivel académico. Asegúrate de mencionar 
                que buscas realizar una práctica profesional como requisito de graduación en la FACyT.
             </p>
           )}
           {item.href === "#entrevista" && (
-            <p class="text-justify">
+            <p>
               Una vez enviados los documentos que te solicitaba la empresa, si consideran que cumples con el perfil que buscan
               te llamarán o te mandarán un correo electrónico con los datos de la entrevista (lugar, fecha, hora, etc).
               De pasar la entrevista debes seguir los siguientes pasos.            
             </p>
           )}
           {item.href === "#seleccion-proyecto" && (
-            <p class="text-justify">
+            <p>
               Recibirás un correo electrónico o una llamada o el método que use la empresa para notificarte que has sido seleccionado para realizar
               tu práctica profesional en la empresa. Se te informará sobre el proyecto que desarrollarás y se te asignará un supervisor, quien estará
               a cargo de guiarte durante la práctica. Podrás consultar con él/ella cualquier duda relacionada con el proyecto para elaborar de manera 
@@ -95,7 +85,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
           )}
           {item.href === "#asesor" && (
             <>
-              <p class="text-justify">
+              <p>
                 Debes contar con un asesor que te oriente en la elaboración de tu anteproyecto y te ayude con las correcciones necesarias. Esta guía tiene como 
                 objetivo brindarte apoyo en su desarrollo, pero no reemplaza la figura del asesor, quien te brindará orientación específica según tu caso particular. 
                 Dado que esta guía ofrece un apoyo general, es posible que no se aplique completamente en todos los casos.
@@ -118,9 +108,9 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
 
           {item.href === "#carta-autorizacion" && (
             <>
-              <p class="text-justify">
+              <p>
                 Una vez tengas el proyecto asignado, debes entregar una carta  dirigida a la vicedecana o decano de la FISC indicando que tienes 
-                interés de realizar tu práctica profesional en la empresa “Nombre de la empresa” <span class="font-semibol text-blue-500 font-semibold">(Ver documento para descargar)</span>.
+                interés de realizar tu práctica profesional en la empresa “Nombre de la empresa” <span class="destacado">(Ver documento para descargar)</span>.
                 Ellos verificarán tus materias pendientes y dedicarán si puedes continuar con la práctica. La carta debes entregarsela a la Secretaría Sindy Delosríos que
                 es la encargada de la gestión de las prácticas profesionales de la facultad.
               </p> 
@@ -129,63 +119,31 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
           )}
           {item.href === "#aprobacion-carta" && (
             <>
-              <h2 class="flex flex-col items-start gap-2">
-                <span class="inline-flex items-center rounded-md bg-red-700 px-2 py-1 text-lg font-medium text-red-100 ring-1 ring-red-600/10 ring-inset">
-                  <strong>¡IMPORTANTE!</strong>
-                </span>
-              </h2>              
-              
-              <blockquote class="text-lg italic font-medium text-gray-900">
-                <svg class="w-8 h-8 text-gray-400 inline-block" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 18 14">
-                  <path d="M6 0H2a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3H2a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Zm10 0h-4a2 2 0 0 0-2 2v4a2 2 0 0 0 2 2h4v1a3 3 0 0 1-3 3h-1a1 1 0 0 0 0 2h1a5.006 5.006 0 0 0 5-5V2a2 2 0 0 0-2-2Z"/>
-                </svg>
-                <p class="text-justify">"El tiempo de espera para la aprobación de la práctica varía considerablemente y suele ser la etapa en la que más estudiantes se retiran, ya que puede tardar hasta 1 mes según el "REGLAMENTO PARA LA INSCRIPCIÓN, ASESORÍA Y SUSTENTACIÓN DE LOS TRABAJOS DE GRADUACIÓN" de la facultad. Todo dependerá del período en que envíes la carta. Durante el verano, al haber menos estudiantes y no haber iniciado el período de clases regulares, las facultades pueden dedicar más tiempo a la aprobación de los anteproyectos. En cambio, durante el resto del año, el proceso puede ser más lento debido a los compromisos de las autoridades de las facultades"</p>
-              </blockquote>
+              <Nota title="Importante" tipo="aviso">
+                <p>El tiempo de espera para la aprobación de la práctica varía considerablemente y suele ser la etapa en la que más estudiantes se retiran, ya que puede tardar hasta 1 mes según el «REGLAMENTO PARA LA INSCRIPCIÓN, ASESORÍA Y SUSTENTACIÓN DE LOS TRABAJOS DE GRADUACIÓN» de la facultad. Todo dependerá del período en que envíes la carta. Durante el verano, al haber menos estudiantes y no haber iniciado el período de clases regulares, las facultades pueden dedicar más tiempo a la aprobación de los anteproyectos. En cambio, durante el resto del año, el proceso puede ser más lento debido a los compromisos de las autoridades de las facultades.</p>
+              </Nota>
             </>
           )}
           {item.href === "#anteproyecto" && (
             <>
-              <p class="text-justify">
+              <p>
                 Para confeccionar el anteproyecto se deben seguir ciertos lineamientos estipulados en el reglamento o guía de cada facultad.
               </p>
-              <p class="text-justify">
+              <p>
                 Dentro de <label class="font-semibold text-purple-700">GuíaPráctica</label> puedes encontrar un
-                <a href="/ejemplos" class="text-blue-500 font-bold">
-                  ejemplo 
-                  <svg  
-                    xmlns="http://www.w3.org/2000/svg"  
-                    width="24"
-                    height="24" 
-                    viewBox="0 0 24 24"  
-                    fill="none"  
-                    stroke="currentColor"  
-                    stroke-width="2"  
-                    stroke-linecap="round"  
-                    stroke-linejoin="round" 
-                    class="inline-block align-middle icon icon-tabler icons-tabler-outline icon-tabler-hand-click"
-                  >
-                    <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
-                    <path d="M8 13v-8.5a1.5 1.5 0 0 1 3 0v7.5"/>
-                    <path d="M11 11.5v-2a1.5 1.5 0 0 1 3 0v2.5"/>
-                    <path d="M14 10.5a1.5 1.5 0 0 1 3 0v1.5" />
-                    <path d="M17 11.5a1.5 1.5 0 0 1 3 0v4.5a6 6 0 0 1 -6 6h-2h.208a6 6 0 0 1 -5.012 -2.7l-.196 -.3c-.312 -.479 -1.407 -2.388 -3.286 -5.728a1.5 1.5 0 0 1 .536 -2.022a1.867 1.867 0 0 1 2.28 .28l1.47 1.47" />
-                    <path d="M5 3l-1 -1" />
-                    <path d="M4 7h-1" />
-                    <path d="M14 3l1 -1" />
-                    <path d="M15 6h1" />
-                  </svg>
-                </a> 
-                general que contiene la estructura base para cualquier anteproyecto junto a su explicación.
+                <a href="/facultad/cienciasytecnologia/ejemplos">ejemplo general</a> que contiene la estructura base para cualquier anteproyecto junto a su explicación.
               </p>
             </>
           )}
           {item.href === "#entrega-anteproyecto" && (
             <>
-              <p class="text-justify">Una vez tengas el anteproyecto listo, debes entregarlo en el decanato de tu facultad para que sea revisado y aprobado. Cada facultad tiene ciertos requisitos sobre como se debe entregar el anteproyecto.</p>
-              <p class="text-justify">Los requisitos para entregar el anteproyecto a la facultad son los siguientes:</p>
+              <p>Una vez tengas el anteproyecto listo, debes entregarlo en el decanato de tu facultad para que sea revisado y aprobado. Cada facultad tiene ciertos requisitos sobre como se debe entregar el anteproyecto.</p>
+              <p>Los requisitos para entregar el anteproyecto a la facultad son los siguientes:</p>
               <ul class="list-disc ml-6 space-y-2">
-                <li>Folder transparente con varilla</li>
-                <img src="/imagenes/folders.webp" alt="Folder transparente con varilla" data-url="/imagenes/folders.webp" data-alt="Folder transparente con varilla"  class="w-1/5" />
+                <li>
+                  Folder transparente con varilla
+                  <img src="/imagenes/folders.webp" alt="Folder transparente con varilla" data-url="/imagenes/folders.webp" data-alt="Folder transparente con varilla"  class="mt-2 block w-40 rounded-xl ring-1 ring-[#7a1c79]/10" />
+                </li>
                 <li>Anteproyecto impreso</li>
                 <li>Créditos oficiales</li>
                 <li>Carta de aprobación de la empresa</li>
@@ -195,7 +153,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
           )}
           {item.href === "#carta-aprobacion-rechazo" && (
             <>
-              <p class="text-justify">Al correo de la universidad (<a href="https://correo.utp.ac.pa/" class="text-blue-500 font-bold" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" class="inline-block w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M22 4l-10 7L2 4"/></svg>correo.utp.ac.pa</a>) debe llegarte una 
+              <p>Al correo de la universidad (<a href="https://correo.utp.ac.pa/" class="destacado font-bold" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" class="inline-block w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M22 4l-10 7L2 4"/></svg>correo.utp.ac.pa</a>) debe llegarte una 
                 carta de aprobación o el motivo por el que han rechazado tu anteproyecto de parte de la Lic. Sindy Delosrios. De ser aprobado el anteproyecto, te proporcionarán además de la carta, 2 documentos
                 que son: el formulario de evaluación mensual y el formulario para el trámite del seguro de vida.</p>
               <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
@@ -218,10 +176,10 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
               <ol class="list-decimal ml-6 space-y-2">
                 <li>Paga en las cajas de la universidad o en banca en línea el seguro contra accidentes. El mismo tiene un valor de B/.3.00</li>
                 <li>Debes llenar el formulario para el pago del seguro de vida del punto anterior e ir a tu facultad para que le coloquen 
-                  <label class="text-blue-600 font-bold">la fecha, sello y firma del decano(a) o vicedecano(a)</label>, sin esto no te aprobarán la póliza.</li>
+                  <label class="destacado font-bold">la fecha, sello y firma del decano(a) o vicedecano(a)</label>, sin esto no te aprobarán la póliza.</li>
                 <li>Debes enviar un correo a 
                   <a href="mailto:bienestar.estudiantil@utp.ac.pa?subject=Gestión&del&seguro&contra&accidentes&body=Este%20%20es%20el%20contenido%20del%20correo." 
-                    class="text-blue-600 font-semibold hover:underline">
+                    class="destacado font-semibold hover:underline">
                     bienestar.estudiantil@utp.ac.pa
                   </a>
                   con los siguientes documentos:
@@ -238,70 +196,70 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
               <Nota title='Nota:'> 
                 <p>
                   Si deseas retirar la Certificación del Seguro físicamente, debe apersonarte a las oficinas de Bienestar Estudiantil 
-                  en el Edifico de Facilidades Estudiantiles y presentar fotocopia de los documentos establecidos en los puntos anteriores.'
+                  en el Edificio de Facilidades Estudiantiles y presentar fotocopia de los documentos establecidos en los puntos anteriores.
                 </p>
               </Nota>
             </>
           )}
           {item.href === "#firma-contratos" && (
-            <p class="text-justify">
+            <p>
               Debes enviarle a la Secretaría Académica, la Licda. Sindy Delosrios el número del recibo de pago
               (de la matricula que menciono en el punto anterior) y el N° de RUC - DV de la empresa para que puedan confeccionar el
               convenio de responsabilidades de la facultad con la empresa que te llegará al correo por parte de la licenciada.
             </p>
-            <p class="text-justify">
+            <p>
               Por parte de la empresa, debes firmar un contrato de confidencialidad y un contrato de práctica profesional, los mismos
               son confeccionados por la empresa en base a tus datos específicos.
             </p>
           )}
           {item.href === "#evaluaciones-mensuales" && (
             <>
-              <p class="text-justify">
-                Tu supervisor debe llenar el <span class="text-blue-500 font-bold">formulario de evaluación mensual</span> 
-                <a href="#carta-aprobacion-rechazo" class="text-blue-500 font-semibold">(ver punto 10)</a> que te proporcionaron en 
+              <p>
+                Tu supervisor debe llenar el <span class="destacado font-bold">formulario de evaluación mensual</span> 
+                <a href="#carta-aprobacion-rechazo" class="destacado font-semibold">(ver punto 10)</a> que te proporcionaron en 
                 el correo de aprobación del anteproyecto y debes enviarle una foto de la evaluación mensual a tu asesor. Dependiendo,
                 de tu asesor puede que tengas que, entregarle una copia presencialmente de la evaluación.      
               </p>
-              <p class="text-justify">
-                Al final de la práctica profesional debes tener <span class="text-blue-500 font-bold">6 evaluaciones mensuales</span>, las cuales debes guardar, ya que, cuanto entregues
-                tu anteproyecto final con los resultados de la práctiica debes también anexar las 6 evaluaciones.
+              <p>
+                Al final de la práctica profesional debes tener <span class="destacado font-bold">6 evaluaciones mensuales</span>, las cuales debes guardar, ya que, cuanto entregues
+                tu anteproyecto final con los resultados de la práctica debes también anexar las 6 evaluaciones.
               </p>
             </>
           )}
           {item.href === "#evidencia-trabajo" && (
-            <p class="text-justify">
+            <p>
               A medida que avanzas con el desarrollo del proyecto al que te asignaron debes de tomar fotos a diferentes elementos que
               sirvan para validar tu práctica en la empresa.
             </p>
-            <p class="text-justify">Ejemplos de fotos:</p>
+            <p>Ejemplos de fotos:</p>
             <ul class="list-disc ml-6 space-y-2">
-              <li>Edificio de la empeesa</li>
+              <li>Edificio de la empresa</li>
               <li>Puesto de trabajo</li>
               <li>Equipo de trabajo</li>
               <li>Proyecto en el que trabajas</li>                                
             </ul>
           )}
           {item.href === "#anteproyecto-final" && (
-            <p class="text-justify">
+            <p>
               Para confeccionar el anteproyecto final se deben seguir ciertos lineamientos estipulados en el reglamento o guía de cada facultad.
               Es por ello que para tu comodidad hay una guía de cómo redactar un anteproyecto final en <label class="font-semibold text-purple-700">GuíaPráctica</label>.
             </p>
           )}
           {item.href === "#revisión-español" && (
-            <p class="text-justify">
+            <p>
               Una vez tengas el anteproyecto final listo, debes contactar a un profesor(a) de español para que lo revise y te indique si hay errores
               gramaticales o de redacción. Es importante que el anteproyecto final esté bien redactado y no tenga errores gramaticales para evitar
               que sea rechazado por la facultad y te resten puntos por las faltas de ortografía.
             </p>
             <p>
               Una vez corregido el anteproyecto final, el profesional que lo haya revisado debe entregarte una 
-              <span class="text-blue-500 font-semibold">nota de aprobación</span>
+              <span class="destacado font-semibold">nota de aprobación</span>
               en donde hace constar que el trabajo fue revisado y da su aprobación en términos de ortografía y redacción. 
               Dicha nota debe ser entregada cuando entregues el anteproyecto final en el decanato.
             </p>
           )}
           {item.href === "#sustentacion" && (
-            <p class="text-justify">
+            <p>
               La sustentación del anteproyecto es una presentación que se realiza ante un jurado de la facultad en la que se explica
               el proyecto que se desarrolló durante la práctica profesional.
             </p>
@@ -314,7 +272,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </p>
           )}
           {item.href === "#evaluacion-sustentacion" && (
-            <p class="text-justify">
+            <p>
               La evaluación de la sustentación del anteproyecto es un proceso en el que el jurado de la facultad evalúa la presentación
               del proyecto y la defensa del mismo. La evaluación se realiza en base a los criterios que estable la facultad que se muestran en la imagen.
             </p>
@@ -326,23 +284,18 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </div>
           )}
           {item.href === "#correcciones" && (
-            <p class="text-justify">
+            <p>
               Después de la sustentación, si el jurado de la facultad considera que el anteproyecto tiene errores o que no
               cumple con los criterios establecidos por la facultad, se te notificará para que realices las correcciones necesarias y,
               sea nuevamente revisado para darle el aprobado final. 
             </p>
           )}
-          {item.href === "#entrega-impreso" && (
-            <p class="text-justify">                            
-              Una vez tengas el anteproyecto final corregido debes imprimirlo y entregarlo en el decanato de la facultad para que sea revisado y aprobado.
+          {item.href === "#entrega-digital" && (
+            <p>                            
+              Una vez tengas el anteproyecto final corregido, entrégalo al decanato de la facultad en <span class="destacado font-bold">formato digital</span> junto con la presentación que usaste en la sustentación, para que sea revisado y aprobado. Ya no es necesario imprimirlo.
             </p>
           )}
-        </Section>
+        </Paso>
       ))}
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <Card href="/tips" title="Tips" description="" icon="M5 13l4 4L19 7" />
-        <Card href="/ejemplos" title="Ejemplos" description="" icon="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M21 21l-6 -6" />
-      </div>
-    </div>
-  </div>
+  </PasosPagina>
 </Layout>

@@ -1,10 +1,8 @@
 ---
 import Layout from '@/layouts/Layout.astro';
-import Card from '@/components/Card.astro';
+import PasosPagina from '@/components/pasos/PasosPagina.astro';
+import Paso from '@/components/pasos/Paso.astro';
 import DownloadButton from '@/components/DownloadButton.astro';
-import Section from '@/components/Section.astro';
-import IndexNav from '@/components/IndexNav.astro';
-import TituloPagina from '@/components/TituloPagina.astro';
 const navItems = [
   { href: "#requisitos", text: "Requisitos académicos previos" },
   { href: "#solicitud", text: "Solicitud al Vicedecano Académico" },
@@ -16,28 +14,20 @@ const navItems = [
   { href: "#informe-final", text: "Entrega del Informe Final" },
   { href: "#sustentacion", text: "Conformación del Tribunal y sustentación" }
 ];
-const generateTitle = (index: number, text: string): string => `${index + 1}. ${text}`;
 ---
 
 <Layout title="GuíaPráctica FIC - Pasos Detallados">
-  <div class="max-w-4xl mx-auto py-7">
-    <TituloPagina title="Pasos Detallados para Optar por la Práctica Profesional como Trabajo de Graduación (FIC)" />
-  </div>
 
-  <div class="max-w-8xl mx-auto flex flex-col md:flex-row">
-    <aside class="w-full md:w-1/3 pr-4">
-      <IndexNav items={navItems} generateTitle={generateTitle} />
-    </aside>
-    <div class="w-full md:w-3/4 space-y-8">
+  <PasosPagina pasos={navItems}>
       {navItems.map((item, index) => (
-        <Section id={item.href.substring(1)} title={generateTitle(index, item.text)}>
+        <Paso id={item.href.substring(1)} numero={index + 1} titulo={item.text}>
           {item.href === "#requisitos" && (
-            <p class="text-justify">
+            <p>
               Debes haber aprobado todas las asignaturas del plan de estudios y poseer un índice académico acumulativo de al menos 1.00 para ser elegible.
             </p>
           )}
           {item.href === "#solicitud" && (
-            <p class="text-justify">
+            <p>
               Dirige una solicitud formal al Vicedecano Académico explicando tu propuesta de práctica, incluyendo:  
             </p>
             <ul class="list-disc pl-6">
@@ -47,7 +37,7 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </ul>
           )}
           {item.href === "#aceptacion-empresa" && (
-            <p class="text-justify">
+            <p>
               Adjunta una carta de aceptación de la empresa, donde se comprometa con:
             </p>
             <ul class="list-disc pl-6">
@@ -57,27 +47,27 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
             </ul>
           )}
           {item.href === "#evaluacion-comite" && (
-            <p class="text-justify">
+            <p>
               La solicitud será evaluada por una Comisión de tu facultad, presidida por el Vicedecano Académico e integrada al menos por dos jefes de departamento.
             </p>
           )}
           {item.href === "#convenio-asesor" && (
-            <p class="text-justify">
+            <p>
               Si es aprobada, se confeccionará un convenio tripartito (Rectorado, empresa, estudiante y decano) y se te asignará un asesor académico. 
             </p>
           )}
           {item.href === "#inicio-practica" && (
-            <p class="text-justify">
+            <p>
               Una vez firmado el convenio, inicia tu práctica profesional a tiempo completo por un periodo mínimo de 6 meses calendarios o 130 días hábiles.               
             </p>
           )}
           {item.href === "#evaluaciones-mensuales" && (
-            <p class="text-justify">
+            <p>
               Cada mes, el supervisor de empresa debe completar un formulario de evaluación, el cual el asesor revisará, firmará y enviará vía correo institucional. Guarda los originales.
             </p>
           )}
           {item.href === "#informe-final" && (
-            <p class="text-justify">
+            <p>
               A más tardar 60 días después de concluir, presenta el Informe Final (original + 3 copias), debidamente aprobado por el supervisor. Debe incluir:
             </p>
             <ul class="list-disc pl-6">
@@ -85,24 +75,19 @@ const generateTitle = (index: number, text: string): string => `${index + 1}. ${
               <li>Descripción detallada de las tareas (cálculos, diseños, etc.)</li>
               <li>Conclusiones, recomendaciones y bibliografía.</li>
             </ul>
-            <p class="text-justify">
+            <p>
               Se distribuye: original a Biblioteca Central; una copia a Biblioteca de Facultad; copia a la empresa y copia para ti. 
             </p>
           )}
           {item.href === "#sustentacion" && (
-            <p class="text-justify">
+            <p>
               El Vicedecano designará un Tribunal Examinador: asesor académico (presidente), dos profesores afines, y el supervisor como invitado con voz.
             </p>
-            <p class="text-justify">
+            <p>
               El informe será revisado en 15 días hábiles; luego, presentarás públicamente tu trabajo (o privado si se autoriza). La nota final considera: promedio de evaluaciones, informe escrito y presentación oral. 
             </p>
           )}
-        </Section>
+        </Paso>
       ))}
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <Card href="/tips" title="Tips" description="Sugerencias prácticas para manejar todo con éxito" icon="M5 13l4 4L19 7" />
-        <Card href="/ejemplos" title="Ejemplos" description="Modelos de solicitudes, evaluaciones, informe final" icon="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M21 21l-6 -6" />
-      </div>
-    </div>
-  </div>
+  </PasosPagina>
 </Layout>
