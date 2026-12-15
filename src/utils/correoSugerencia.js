@@ -39,8 +39,6 @@ const fechaPanama = (fecha) =>
 export function crearCorreoSugerencia({ tipo, title, description, email, facultad, fecha = new Date() }) {
     const etiqueta = ETIQUETAS[tipo] ?? ETIQUETA_POR_DEFECTO;
     const fechaTexto = fechaPanama(fecha);
-    const asuntoRespuesta = `Re: ${title}`;
-    const mailto = `mailto:${encodeURIComponent(email)}?subject=${encodeURIComponent(asuntoRespuesta)}`;
 
     const descripcionHtml = escapar(description).replace(/\r?\n/g, '<br>');
 
@@ -84,16 +82,11 @@ export function crearCorreoSugerencia({ tipo, title, description, email, faculta
                                 </td>
                             </tr>
                             <tr>
-                                <td style="padding:16px 28px 0;">
+                                <td style="padding:16px 28px 24px;">
                                     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                                         ${fila('Facultad', escapar(facultad))}
                                         ${fila('Estudiante', `<a href="mailto:${escapar(email)}" style="color:${MORADO};text-decoration:underline;">${escapar(email)}</a>`)}
                                     </table>
-                                </td>
-                            </tr>
-                            <tr>
-                                <td style="padding:20px 28px 28px;">
-                                    <a href="${escapar(mailto)}" style="display:inline-block;padding:11px 20px;border-radius:10px;background:${MORADO};color:#ffffff;font-size:14px;font-weight:600;text-decoration:none;">Responder al estudiante</a>
                                 </td>
                             </tr>
                         </table>
