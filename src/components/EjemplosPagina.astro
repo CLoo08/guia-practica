@@ -43,7 +43,7 @@ const enlaceSeccion = (id: string) => `#${id}`;
   </div>
 
   <div class="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:items-start lg:gap-10">
-    <aside class="mb-8 lg:sticky lg:top-6 lg:mb-0">
+    <aside class="mb-8 lg:sticky lg:top-28 lg:mb-0">
       <details class="indice group rounded-[1.5rem] bg-white ring-1 ring-[#7a1c79]/10 lg:shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)]">
         <summary class="flex cursor-pointer list-none items-center justify-between gap-3 rounded-[1.5rem] p-5 font-semibold text-[#2b1f2b] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 lg:cursor-default lg:pb-2 [&::-webkit-details-marker]:hidden">
           Contenido
@@ -51,7 +51,7 @@ const enlaceSeccion = (id: string) => `#${id}`;
             <path d="M6 9l6 6l6 -6" />
           </svg>
         </summary>
-        <ul class="m-0 list-none space-y-0.5 px-3 pt-0 pb-4 lg:max-h-[calc(100vh-8rem)] lg:overflow-y-auto">
+        <ul class="m-0 list-none space-y-0.5 px-3 pt-0 pb-4 lg:max-h-[calc(100vh-11rem)] lg:overflow-y-auto">
           {secciones.map((s) => (
             <li>
               <a
