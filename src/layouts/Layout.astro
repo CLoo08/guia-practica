@@ -7,13 +7,18 @@ interface Props {
 	title: string;
 	/** Descripción para buscadores y redes sociales. */
 	description?: string;
+	/** Evita que los buscadores indexen la página (p. ej. la 404). */
+	noindex?: boolean;
 }
 
 const DESCRIPCION_POR_DEFECTO =
 	'GuíaPráctica provee a los estudiantes de todas las facultades de la Universidad Tecnológica de Panamá una ayuda para redactar sus trabajos de graduación a través de pasos claros que relatan el proceso de búsqueda del asesor, investigación, escritura, y presentación de la práctica profesional.';
 
-const { title, description = DESCRIPCION_POR_DEFECTO } = Astro.props;
+const { title, description = DESCRIPCION_POR_DEFECTO, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+// Facultad de la página ('' es Sistemas, que vive en la raíz).
+const ruta = Astro.url.pathname;
+const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
 const imagenSocial = new URL('/imagenes/logo_utp.webp', Astro.site);
 ---
 
@@ -25,11 +30,11 @@ const imagenSocial = new URL('/imagenes/logo_utp.webp', Astro.site);
 		<meta name="publisher" content="Christian Loo - Desarrollador de Software" />
 		<title>{title}</title>
 		<meta name="description" content={description} />
-		<link rel="canonical" href={canonical} />
+		{!noindex && <link rel="canonical" href={canonical} />}
 		<link rel="icon" href="/imagenes/favicon.ico" />
 		<link rel="sitemap" href="/sitemap-index.xml" />
 		<meta name="author" content="Christian Loo - Desarrollador de Software" />
-		<meta name="robots" content="index, follow" />
+		<meta name="robots" content={noindex ? "noindex, follow" : "index, follow"} />
 		<meta name="theme-color" content="#7a1c79" />
 		<meta name="keywords" content="tesis, guía, pasos, asesores, sugerencias, sugerencias de mejora, mejorar, mejora, ejemplos, universidad, tecnológica, panamá, utp, Universidad Tecnológica de Panamá, Facultad de Ingeniería en Sistemas Computacionales, Facultad de Ingeniería Civil, Facultad de Ingeniería Mecánica, Facultad de Ingeniería en Ciencias y Tecnología, Facultad de Ingeniería Eléctrica, Facultad de Ingeniería Industrial" />
 
@@ -47,6 +52,12 @@ const imagenSocial = new URL('/imagenes/logo_utp.webp', Astro.site);
 		<meta name="twitter:title" content={title} />
 		<meta name="twitter:description" content={description} />
 		<meta name="twitter:image" content={imagenSocial} />
+		{/* Recuerda la facultad que visita el usuario para que la página 404 lo lleve de vuelta a ella. */}
+		{!noindex && (
+			<script is:inline define:vars={{ basePath }}>
+				try { localStorage.setItem('facultad', basePath); } catch {}
+			</script>
+		)}
 	</head>
 	<body>
 		<!-- Patrón de fondo posicionado detrás del contenido -->

@@ -79,7 +79,7 @@ const enlaceSeccion = (id: string) => `#${id}`;
                 <span
                   class:list={[
                     'block w-full',
-                    linea.campo && 'rounded-sm bg-[#f6f0f6] px-1 py-0.5 font-medium text-[#7a1c79] italic',
+                    linea.campo && 'rounded-sm bg-[#f6f0f6] px-1 py-0.5 font-medium text-[#7a1c79]',
                   ]}
                 >
                   {linea.texto}
@@ -87,7 +87,7 @@ const enlaceSeccion = (id: string) => `#${id}`;
               ))}
             </div>
             <figcaption class="mt-3 text-center text-sm text-[#6b5f6b]">
-              Portada. En <span class="rounded-sm bg-[#f6f0f6] px-0.5 text-[#7a1c79] italic">morado</span>, los datos que debes reemplazar.
+              Portada. En <span class="rounded-sm bg-[#f6f0f6] px-0.5 text-[#7a1c79]">morado</span>, los datos que debes reemplazar.
             </figcaption>
           </figure>
 
@@ -253,7 +253,9 @@ const enlaceSeccion = (id: string) => `#${id}`;
           <img
             src="/imagenes/cronograma-practica.webp"
             alt="Ejemplo de cronograma de actividades en un diagrama de Gantt"
-            class="zoom-img w-full rounded-xl ring-1 ring-[#7a1c79]/10"
+            width="2250"
+            height="1708"
+            class="zoom-img h-auto w-full rounded-xl ring-1 ring-[#7a1c79]/10"
             data-url="/imagenes/cronograma-practica.webp"
             data-alt="Ejemplo de cronograma de actividades"
             loading="lazy"
