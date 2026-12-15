@@ -35,7 +35,7 @@ const total = pasos.length;
   <div class="lg:grid lg:grid-cols-[17rem_minmax(0,1fr)] lg:items-start lg:gap-10">
     <!-- Índice: desplegable en móvil, columna fija en escritorio -->
     <aside class="mb-8 lg:sticky lg:top-6 lg:mb-0">
-      <details class="indice group rounded-[1.5rem] bg-white ring-1 ring-[#7a1c79]/10 lg:shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)]" open>
+      <details class="indice group rounded-[1.5rem] bg-white ring-1 ring-[#7a1c79]/10 lg:shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)]">
         <summary class="flex cursor-pointer list-none items-center justify-between gap-3 rounded-[1.5rem] p-5 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 lg:cursor-default lg:pb-3 [&::-webkit-details-marker]:hidden">
           <span>
             <span class="block font-semibold text-[#2b1f2b]">Índice de pasos</span>
@@ -79,6 +79,11 @@ const total = pasos.length;
           </button>
         </div>
       </details>
+      {/* Abre el índice en escritorio antes del primer dibujado. En móvil empieza
+          cerrado desde el HTML: cerrarlo después desplazaba toda la página (CLS). */}
+      <script is:inline>
+        document.currentScript.previousElementSibling.open = matchMedia('(min-width: 1024px)').matches;
+      </script>
     </aside>
 
     <div>
@@ -239,7 +244,8 @@ const total = pasos.length;
       },
       { passive: true },
     );
-    resaltar();
+    // En el siguiente cuadro, para no forzar un recálculo del diseño al cargar.
+    requestAnimationFrame(resaltar);
 
     pintar();
   }

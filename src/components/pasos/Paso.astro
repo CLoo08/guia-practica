@@ -31,7 +31,8 @@ const { id, numero, titulo } = Astro.props;
       <span class="sr-only">Paso {numero}: </span>{titulo}
     </h2>
 
-    <div class="paso-contenido mt-4">
+    {/* Los correos y enlaces largos se cortan para no salirse en pantallas angostas. */}
+    <div class="paso-contenido mt-4 [&_a]:[overflow-wrap:anywhere]">
       <slot />
     </div>
 
