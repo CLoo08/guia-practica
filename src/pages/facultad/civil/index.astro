@@ -1,65 +1,13 @@
 ---
-import Card from '../../../components/Card.astro';
-import Layout from '../../../layouts/Layout.astro';
+import Layout from '@/layouts/Layout.astro';
+import InicioPagina from '@/components/InicioPagina.astro';
+import docentes from '@/data/data-civil.json';
 ---
 
-<Layout title="GuíaPráctica">
-	<div class="max-w-4xl mx-auto">
-		<h1 class="text-center mb-4">Guía para Redactar tu Trabajo de Graduación</h1>
-		
-		<div class="bg-white p-5 rounded-lg shadow-md mb-4">
-			<h2 class="text-2xl mb-2">¿Cuál es la finalidad de esta guía?</h2>
-			<p>
-				Acompañar a los estudiantes de la Universidad Tecnológica de Panamá que eligieron
-				la <span class="text-purple-900 font-medium">práctica profesional</span> como trabajo de graduación, guiándolos en la redacción de
-				su anteproyecto. Esta guía les proporciona información clave, consejos prácticos y 
-				el apoyo necesario para hacer que su investigación y escritura sean más claras
-				y accesibles.
-			</p>			
-		</div>
-
-		<!-- Wrap the Card components in an unordered list to eliminate the warning -->
-		<ul class="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-4">
-            <Card 
-               href="/facultad/civil/tips" 
-               title="Tips y Consejos" 
-               description="Descubre consejos prácticos para mejorar tu trabajo de graduación." 
-               icon="M12.088 4.82a10 10 0 0 1 9.412 .314a1 1 0 0 1 .493 .748l.007 .118v13a1 1 0 0 1 -1.5 .866a8 8 0 0 0 -8 0a1 1 0 0 1 -1 0a8 8 0 0 0 -7.733 -.148l-.327 .18l-.103 .044l-.049 .016l-.11 .026l-.061 .01l-.117 .006h-.042l-.11 -.012l-.077 -.014l-.108 -.032l-.126 -.056l-.095 -.056l-.089 -.067l-.06 -.056l-.073 -.082l-.064 -.089l-.022 -.036l-.032 -.06l-.044 -.103l-.016 -.049l-.026 -.11l-.01 -.061l-.004 -.049l-.002 -.068v-13a1 1 0 0 1 .5 -.866a10 10 0 0 1 9.412 -.314l.088 .044l.088 -.044z"
-               showLinkIcon={true} 
-            />
-            <Card 
-				href="/facultad/civil/pasos" 
-				title="Pasos a Seguir" 
-				description="Guía paso a paso para completar tu trabajo de graduación." 
-				icon="M4 6h5.426a1 1 0 0 1 .863 .496l1.064 1.823a3 3 0 0 0 1.896 1.407l4.677 1.114a4 4 0 0 1 3.074 3.89v2.27a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1z M14 13l1 -2 M8 18v-1a4 4 0 0 0 -4 -4h-1 M10 12l1.5 -3" 
-				showLinkIcon={true}
-			/>
-            <Card
-				href="/facultad/civil/ejemplos" 
-				title="Ejemplos" 
-				description="Revisa ejemplos de anteproyectos y estructuras exitosas." 
-				icon="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M21 21l-6 -6"
-				 showLinkIcon={true}
-			/>
-			<Card 
-				href="/facultad/civil/asesores" 
-				title="Asesores" 
-				description="Consulta los profesores que pueden ser tu asesor." 
-				icon="M12 2a5 5 0 1 1 -5 5l.005 -.217a5 5 0 0 1 4.995 -4.783z M14 14a5 5 0 0 1 5 5v1a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-1a5 5 0 0 1 5 -5h4z" 
-				showLinkIcon={true}
-			/>
-			<Card 
-				href="/facultad/civil/sugerencias" 
-				title="Sugerencias" 
-				description="Envíanos tus sugerencias para mejorar la guía." 
-				icon="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M21 21l-6 -6"
-				showLinkIcon={true}
-			/>    
-            <Card 
-				title="¿Necesitas ayuda?"
-				description="Consulta con tu asesor académico para obtener orientación específica." 
-				icon="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0 M12 17l0 .01 M12 13.5a1.5 1.5 0 0 1 1 -1.5a2.6 2.6 0 1 0 -3 -4"
-			/>
-        </ul>
-	</div>
+<Layout title="GuíaPráctica | Práctica profesional en la UTP">
+	<InicioPagina
+		facultad="Facultad de Ingeniería Civil"
+		logo="/imagenes/logos_facultades/logo_fic.webp"
+		docentes={docentes}
+	/>
 </Layout>
