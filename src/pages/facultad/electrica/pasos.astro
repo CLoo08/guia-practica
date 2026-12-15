@@ -1,10 +1,8 @@
 ---
 import Layout from '@/layouts/Layout.astro';
-import Card from '@/components/Card.astro';
+import PasosPagina from '@/components/pasos/PasosPagina.astro';
+import Paso from '@/components/pasos/Paso.astro';
 import DownloadButton from '@/components/DownloadButton.astro';
-import Section from '@/components/Section.astro';
-import IndexNav from '@/components/IndexNav.astro';
-import TituloPagina from '@/components/TituloPagina.astro';
 
 const navItems = [
   { href: "#requisitos-academicos", text: "Requisitos académicos previos" },
@@ -16,68 +14,55 @@ const navItems = [
   { href: "#informe-final", text: "Entrega del Informe Final y Antiplagio" },
   { href: "#sustentacion", text: "Sustentación y tribunal evaluador" }
 ];
-const generateTitle = (index: number, text: string): string => `${index + 1}. ${text}`;
 ---
 
 <Layout title="GuíaPráctica FIE - Pasos Detallados">
-  <div class="max-w-4xl mx-auto py-7">
-    <TituloPagina title="Pasos Detallados para la Práctica Profesional como Trabajo de Graduación (FIE)" />
-  </div>
 
-  <div class="max-w-8xl mx-auto flex flex-col md:flex-row">
-    <aside class="w-full md:w-1/3 pr-4">
-      <IndexNav items={navItems} generateTitle={generateTitle} />
-    </aside>
-    <div class="w-full md:w-3/4 space-y-8">
+  <PasosPagina pasos={navItems}>
       {navItems.map((item, index) => (
-        <Section id={item.href.substring(1)} title={generateTitle(index, item.text)}>
+        <Paso id={item.href.substring(1)} numero={index + 1} titulo={item.text}>
           {item.href === "#requisitos-academicos" && (
-            <p class="text-justify">
+            <p>
               Debes tener un índice académico de al menos 1 y estar cursando o haber completado el último semestre de tu carrera. Además, necesitas contar con un asesor académico y uno empresarial, y una empresa dispuesta a aceptarte como practicante. 
             </p>
           )}
           {item.href === "#inicio-proceso" && (
-            <p class="text-justify">
+            <p>
               Inicia el proceso llenando el formulario F1 – Autorización de Práctica Profesional y adjunta la nota del coordinador que certifica tu elegibilidad. 
             </p>
           )}
           {item.href === "#empresa-supervisor" && (
-            <p class="text-justify">
+            <p>
               Selecciona una empresa formalmente constituida. Deberás incluir una carta membretada con compromiso de aceptación, duración, condiciones y un supervisor idóneo. 
             </p>
           )}
           {item.href === "#evaluacion-comite" && (
-            <p class="text-justify">
+            <p>
               La comisión facultativa evaluará tu solicitud: la presidida por el Vicedecano Académico, y al menos dos jefes de departamento.
             </p>
           )}
           {item.href === "#convenio-practica" && (
-            <p class="text-justify">
+            <p>
               Al aprobarse, se procede a confeccionar un convenio tripartito (Rectorado, decano, empresa, estudiante). Se firma y se da inicio oficial al periodo de práctica. 
             </p>
           )}
           {item.href === "#evaluaciones-mensuales" && (
-            <p class="text-justify">
+            <p>
               Cada mes, durante los seis meses de práctica, tu supervisor debe llenar el formulario de Evaluación Mensual; tu asesor lo firma y lo reporta electrónicamente mediante el F4. Guarda los originales. 
             </p>
           )}
           {item.href === "#informe-final" && (
-            <p class="text-justify">
+            <p>
               Hasta 60 días después de finalizar, presenta tu informe final en original y tres copias. Debe incluir: introducción, descripción técnica detallada de actividades, conclusiones, recomendaciones y bibliografía. El texto será verificado con un antiplagio (≤ 21 %). 
             </p>
           )}
           {item.href === "#sustentacion" && (
-            <p class="text-justify">
+            <p>
               El jurado está integrado por tu asesor (presidente) y otros dos profesores; el supervisor de empresa participa como invitado con voz. La calificación final combina: evaluaciones mensuales, informe escrito y presentación oral. 
             </p>
           )}
-        </Section>
+        </Paso>
       ))}
 
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        <Card href="/tips" title="Tips" description="Consejos útiles para estudiantes de la FIE" icon="M5 13l4 4L19 7"/>
-        <Card href="/ejemplos" title="Ejemplos" description="Modelos de cartas, evaluaciones y formatos oficiales" icon="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0 M21 21l-6 -6"/>
-      </div>
-    </div>
-  </div>
+  </PasosPagina>
 </Layout>
