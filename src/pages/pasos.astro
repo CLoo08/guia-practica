@@ -25,7 +25,7 @@ const navItems = [
   { href: "#sustentacion", text: "Sustentación del anteproyecto" },
   { href: "#evaluacion-sustentacion", text: "Evaluación de la sustentación del anteproyecto" },
   { href: "#correcciones", text: "Correcciones del anteproyecto" },
-  { href: "#entrega-impreso", text: "Entrega del anteproyecto impreso al decanato" }
+  { href: "#entrega-digital", text: "Entrega digital del anteproyecto final y la presentación" }
 ];
 
 ---
@@ -286,9 +286,9 @@ const navItems = [
               sea nuevamente revisado para darle el aprobado final. 
             </p>
           )}
-          {item.href === "#entrega-impreso" && (
+          {item.href === "#entrega-digital" && (
             <p>                            
-              Una vez tengas el anteproyecto final corregido debes imprimirlo y entregarlo en el decanato de la facultad para que sea revisado y aprobado.
+              Una vez tengas el anteproyecto final corregido, entrégalo al decanato de la facultad en <span class="destacado font-bold">formato digital</span> junto con la presentación que usaste en la sustentación, para que sea revisado y aprobado. Ya no es necesario imprimirlo.
             </p>
           )}
         </Paso>
