@@ -129,6 +129,15 @@ const navItems = [
                 Dentro de <label class="font-semibold text-purple-700">GuíaPráctica</label> puedes encontrar un
                 <a href="/ejemplos">ejemplo general</a> que contiene la estructura base para cualquier anteproyecto junto a su explicación.
               </p>
+              <p>
+                Después de la portada va el <span class="destacado font-bold">formulario de registro oficial del tema</span>. En él indicas el título, el objetivo general,
+                la empresa, el asesor que propones y la afinidad del tema con cada departamento de la facultad (del 5 al 1). Debe ir firmado por ti y por tu asesor.
+              </p>
+              <DownloadButton
+                fileUrl="/documentos/registro-tema.docx"
+                fileName="FORMULARIO DE REGISTRO DEL TEMA DE TRABAJO DE GRADUACIÓN.docx"
+                text="Descarga el formulario de registro del tema"
+              />
             </>
           )}
           {item.href === "#entrega-anteproyecto" && (
@@ -140,11 +149,31 @@ const navItems = [
                   Folder transparente con varilla
                   <img src="/imagenes/folders.webp" alt="Folder transparente con varilla" data-url="/imagenes/folders.webp" data-alt="Folder transparente con varilla"  class="mt-2 block w-40 rounded-xl ring-1 ring-[#7a1c79]/10" />
                 </li>
-                <li>Anteproyecto impreso</li>
-                <li>Créditos oficiales</li>
+                <li>Anteproyecto impreso, con el formulario de registro oficial del tema firmado</li>
+                <li>Créditos oficiales y formulario de verificación de requisitos para trabajo de graduación (los emite Secretaría Académica)</li>
+                <li>Copia de la constancia de matrícula del trabajo de graduación y del pago del seguro estudiantil de cada integrante</li>
                 <li>Carta de aprobación de la empresa</li>
-                <li>Carta de autorización de la facultad</li>                                
+                <li>Carta de autorización de la facultad</li>
               </ul>
+              <p>
+                La facultad revisa tu entrega con el <span class="destacado font-bold">formulario de verificación de entrega de documentos</span>. Úsalo como lista para
+                comprobar que no te falta nada antes de entregar.
+              </p>
+              <p>
+                Con el anteproyecto también se usa el formulario de registro de anteproyectos. Casi todo lo llena la facultad; a ti te corresponde la sección del estudiante.
+              </p>
+              <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+                <DownloadButton
+                  fileUrl="/documentos/verificacion-documentos.docx"
+                  fileName="FORMULARIO DE VERIFICACIÓN DE ENTREGA DE DOCUMENTOS.docx"
+                  text="Descarga el formulario de verificación de documentos"
+                />
+                <DownloadButton
+                  fileUrl="/documentos/registro-anteproyecto.docx"
+                  fileName="FORMULARIO DE REGISTRO DE ANTEPROYECTO DE TRABAJO DE GRADUACIÓN.docx"
+                  text="Descarga el formulario de registro de anteproyecto"
+                />
+              </div>
             </>
           )}
           {item.href === "#carta-aprobacion-rechazo" && (
