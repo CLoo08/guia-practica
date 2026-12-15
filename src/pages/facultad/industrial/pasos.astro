@@ -2,16 +2,26 @@
 import Layout from '@/layouts/Layout.astro';
 import PasosPagina from '@/components/pasos/PasosPagina.astro';
 import Paso from '@/components/pasos/Paso.astro';
+import DownloadButton from '@/components/DownloadButton.astro';
+import Nota from '@/components/Nota.astro';
+
+// Basado en la «Guía para realizar el trabajo de graduación» de la FII (2023)
+// y en los formularios de fii.utp.ac.pa/tramites-que-realiza-la-secretaria-academica.
+const paginaFormularios = 'https://fii.utp.ac.pa/tramites-que-realiza-la-secretaria-academica';
 
 const navItems = [
   { href: "#requisitos-academicos", text: "Requisitos académicos previos" },
-  { href: "#formulario-solicitud", text: "Llenado de formulario y solicitud" },
-  { href: "#carta-aceptacion", text: "Carta de aceptación de la empresa" },
-  { href: "#evaluacion-facultad", text: "Evaluación por la Comisión de Facultad" },
-  { href: "#convenio-oficial", text: "Elaboración y firma del convenio oficial" },
-  { href: "#evaluaciones-mensuales", text: "Evaluaciones mensuales durante la práctica" },
-  { href: "#informe-final", text: "Elaboración del informe final (¡antiplagio!)" },
-  { href: "#sustentacion-trabajo", text: "Sustentación y evaluación final" }
+  { href: "#empresa-asesor", text: "Búsqueda de la empresa y del asesor" },
+  { href: "#carta-empresa", text: "Carta de la empresa" },
+  { href: "#anteproyecto", text: "Confección del anteproyecto" },
+  { href: "#envio-anteproyecto", text: "Envío del anteproyecto" },
+  { href: "#evaluacion-comite", text: "Evaluación por el Comité de Trabajo de Graduación" },
+  { href: "#convenio-inicio", text: "Convenio e inicio de la práctica" },
+  { href: "#evaluaciones-mensuales", text: "Evaluaciones mensuales" },
+  { href: "#informe-final", text: "Redacción del informe final" },
+  { href: "#solicitud-sustentacion", text: "Solicitud de sustentación" },
+  { href: "#sustentacion", text: "Sustentación" },
+  { href: "#entrega-final", text: "Entrega del informe empastado" }
 ];
 ---
 
@@ -21,96 +31,148 @@ const navItems = [
       {navItems.map((item, index) => (
         <Paso id={item.href.substring(1)} numero={index + 1} titulo={item.text}>
           {item.href === "#requisitos-academicos" && (
+            <ul class="list-disc ml-6 space-y-2">
+              <li>Puedes empezar a partir del <span class="destacado font-bold">primer semestre del último año</span> de tu carrera.</li>
+              <li>Haber terminado todas las asignaturas del año anterior.</li>
+              <li>Índice académico de al menos <span class="destacado font-bold">1.0</span>.</li>
+            </ul>
+          )}
+          {item.href === "#empresa-asesor" && (
+            <>
+              <p>
+                La práctica dura <span class="destacado font-bold">seis meses</span> en una empresa privada o institución pública, dentro o fuera del país.
+              </p>
+              <p>
+                Tu asesor puede ser cualquier profesor de la UTP con especialidad o experiencia en el tema. Si es de tiempo parcial, debe estar asignado en el semestre en que se aprueba tu trabajo:
+                consulta la lista actualizada con la Coordinación de Carreras (o la del Centro Regional).
+              </p>
+            </>
+          )}
+          {item.href === "#carta-empresa" && (
+            <>
+              <p>Pide a la empresa una nota dirigida a tu <span class="destacado font-bold">coordinador de carrera</span> que certifique el tema y te autorice a desarrollarlo. Debe incluir:</p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>El tema a desarrollar y tu nombre.</li>
+                <li>Nombre y cargo de la persona que será tu supervisor en la empresa.</li>
+                <li>Nombre y cédula del representante legal de la empresa.</li>
+                <li>El RUC de la empresa.</li>
+              </ul>
+              <p class="mt-4">Con estos datos la facultad elabora el convenio de la práctica.</p>
+            </>
+          )}
+          {item.href === "#anteproyecto" && (
+            <>
+              <p>El anteproyecto de práctica profesional lleva una página de presentación y estas secciones:</p>
+              <ol class="list-decimal ml-6 space-y-2">
+                <li>Antecedentes de la empresa: historia, misión, visión, objetivos y estructura (sin nombres ni fotos de personas).</li>
+                <li>Generalidades del proyecto: planteamiento del problema (enunciado y formulación) y objetivos (general y específicos).</li>
+                <li>Metodología: fuentes de información primarias y secundarias.</li>
+                <li>Cronograma de actividades por mes (Mes 1, Mes 2…), ligado a los objetivos específicos y con el entregable final al último.</li>
+                <li>Presupuesto: los gastos que tendrás (transporte, alimentación, material, etc.).</li>
+              </ol>
+              <p class="mt-4">
+                Se organiza en secciones, no en capítulos, y se redacta en tercera persona. Las referencias van en formato APA o IEEE.
+              </p>
+            </>
+          )}
+          {item.href === "#envio-anteproyecto" && (
+            <>
+              <p>Envía al correo <span class="destacado font-bold">pregrado.fii@utp.ac.pa</span>:</p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>El formulario de solicitud de aprobación del trabajo de graduación, dirigido a la decana o el decano y firmado por ti y tu asesor.</li>
+                <li>El anteproyecto.</li>
+                <li>La constancia de matrícula del trabajo de graduación y del pago del seguro estudiantil (la descargas de tu sitio de matrícula).</li>
+                <li>La carta de la empresa.</li>
+              </ul>
+              <p class="mt-4">Si estudias en un Centro Regional, haz el trámite por medio de la coordinación de la FII en tu centro.</p>
+              <DownloadButton
+                fileUrl="/documentos/industrial/solicitud-anteproyecto.docx"
+                fileName="FORMULARIO DE SOLICITUD DE ANTEPROYECTO DE TRABAJO DE GRADUACIÓN FII.docx"
+                text="Descarga el formulario de solicitud"
+              />
+            </>
+          )}
+          {item.href === "#evaluacion-comite" && (
+            <>
+              <p>
+                El Comité de Trabajo de Graduación evalúa tu anteproyecto y te responde a ti y a tu asesor por pregrado.fii@utp.ac.pa a más tardar en
+                <span class="destacado font-bold">15 días hábiles</span>.
+              </p>
+              <p>
+                Si lo rechazan, te dirán las razones y deberás corregirlo y enviarlo de nuevo. Si lo aprueban, recibirás el informe de aprobación con observaciones que debes tomar en cuenta, y el tema será tuyo por hasta dos años.
+              </p>
+            </>
+          )}
+          {item.href === "#convenio-inicio" && (
             <p>
-              El estudiante debe haber aprobado la totalidad de las asignaturas o estar en el último semestre, y contar con un índice académico acumulativo igual o superior a 1.00 para ser elegible. :contentReference[oaicite:0]{index=0}
+              Después de la aprobación, la facultad elabora el convenio, que firman todas las partes. La fecha de inicio de la práctica es la
+              <span class="destacado font-bold">fecha de aprobación</span> de la propuesta.
             </p>
-          )}
-          {item.href === "#formulario-solicitud" && (
-            <>
-              <p>
-                Ingresa a la plataforma de tu facultad y descarga el formulario oficial de solicitud de anteproyecto (Trabajo de Graduación). Llena la solicitud describiendo:
-              </p>
-              <ul class="list-disc pl-6">
-                <li>Nombre y ubicación de la empresa, con descripción de sus operaciones.</li>
-                <li>Descripción del puesto a ocupar, con nombres y títulos de tus supervisores.</li>
-                <li>Cronograma detallado de actividades.</li>
-              </ul>
-              <p>
-                Entrega este formulario junto con una nota dirigida al Decano solicitando la Práctica Profesional. :contentReference[oaicite:1]{index=1}
-              </p>
-            </>
-          )}
-          {item.href === "#carta-aceptacion" && (
-            <>
-              <p>
-                Adjunta una carta membretada de la empresa confirmando:
-              </p>
-              <ul class="list-disc pl-6">
-                <li>Que recibirán al estudiante como practicante.</li>
-                <li>Supervisión profesional idónea (registrado en la Junta Técnica si aplica).</li>
-                <li>Seguro contra accidentes.</li>
-                <li>Responsabilidades claras según el reglamento. :contentReference[oaicite:2]{index=2}</li>
-              </ul>
-            </>
-          )}
-          {item.href === "#evaluacion-facultad" && (
-            <p>
-              La solicitud será evaluada por una comisión de la facultad (Vicedecano Académico + al menos dos jefes de departamento). :contentReference[oaicite:3]{index=3}
-            </p>
-          )}
-          {item.href === "#convenio-oficial" && (
-            <>
-              <p>
-                Una vez aprobado el anteproyecto, la facultad elabora el convenio oficial (F-1/F-2/F-3). Este debe ser firmado por:
-              </p>
-              <ul class="list-disc pl-6">
-                <li>Rector</li>
-                <li>Decano de FII</li>
-                <li>Representante de la empresa</li>
-                <li>Estudiante</li>
-              </ul>
-              <p>
-                Envía el convenio firmado en PDF a la facultad por correo electrónico y conserva una copia impresa. :contentReference[oaicite:4]{index=4}
-              </p>
-            </>
           )}
           {item.href === "#evaluaciones-mensuales" && (
-            <p>
-              Durante los seis meses de práctica (o equivalente), el supervisor debe llenar un formulario de evaluación mensual, que el asesor académico revisará, firmará y enviará digitalmente vía Formulario F4. Guarda también los originales impresos. :contentReference[oaicite:5]{index=5}
-            </p>
+            <>
+              <p>
+                Cada mes tu supervisor llena la evaluación mensual, la guarda en PDF y se la envía por correo a tu asesor. Reúnete con tu asesor con regularidad y asegúrate de que tenga todas las evaluaciones antes de la sustentación.
+              </p>
+              <p>Para aprobar se necesita un promedio mínimo de <span class="font-semibold">70</span> y no tener «Muy malo» ni «Malo» en ningún aspecto.</p>
+              <DownloadButton
+                fileUrl="/documentos/industrial/evaluacion-mensual.xlsx"
+                fileName="EVALUACIÓN MENSUAL DE LA PRÁCTICA PROFESIONAL FII.xlsx"
+                text="Descarga el formulario de evaluación mensual"
+              />
+            </>
           )}
           {item.href === "#informe-final" && (
             <>
-              <p>
-                Al concluir la práctica, dispones de <strong>hasta 60 días</strong> para presentar el Informe Final (original + 3 copias), que debe incluir:
-              </p>
-              <ul class="list-disc pl-6">
-                <li>Introducción</li>
-                <li>Descripción detallada de tareas y actividades (cálculos, proyectos, procesos, etc.)</li>
-                <li>Conclusiones, recomendaciones, bibliografía</li>
+              <p>El informe de práctica profesional lleva:</p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Portada, primera hoja y lomo; agradecimiento y dedicatoria; índices; abreviaturas y términos (si hacen falta).</li>
+                <li>Introducción de 2 a 3 páginas, en tiempo pasado.</li>
+                <li>Capítulo 1: antecedentes de la empresa. Capítulo 2: metodología. Capítulo 3: interpretación de resultados.</li>
+                <li>Conclusiones, recomendaciones, bibliografía (APA o IEEE) y anexos.</li>
               </ul>
-              <p>
-                El informe será revisado mediante un programa antiplagio y debe tener un porcentaje menor al 21 % de similitud. Copias del informe se distribuyen a Biblioteca Central, Biblioteca de Facultad, empresa, y estudiante. :contentReference[oaicite:6]{index=6}
+              <p class="mt-4">
+                Formato: tamaño carta, márgenes de 1½" a la izquierda y arriba y de 1" a la derecha y abajo, letra de 12 puntos a doble espacio y un solo tipo de letra en todo el documento.
               </p>
+              <Nota title="Certificaciones en los anexos">
+                <p>
+                  Incluye la certificación de revisión de ortografía y redacción de un profesor idóneo de español (la «Carta de español» está en la
+                  <a href={paginaFormularios} target="_blank" rel="noopener noreferrer">página de la Secretaría Académica</a>), con copia de su título y de su cédula.
+                  Tu asesor tramita la certificación de plagio por medio de tgraduacion.fii@utp.ac.pa.
+                </p>
+              </Nota>
             </>
           )}
-          {item.href === "#sustentacion-trabajo" && (
+          {item.href === "#solicitud-sustentacion" && (
+            <p>
+              Tu asesor envía el informe a <span class="destacado font-bold">tgraduacion.fii@utp.ac.pa</span> y pide fecha y hora de sustentación, con el nombre y la confirmación de los dos jurados propuestos.
+              El Vicedecano Académico fija la fecha entre 8 y 15 días hábiles después de la entrega.
+            </p>
+          )}
+          {item.href === "#sustentacion" && (
             <>
               <p>
-                Se conforma un tribunal evaluador con: asesor académico (presidente) y dos profesores; el supervisor de empresa participa como invitado con voz. La evaluación final pondera:
+                El tribunal lo forman tres profesores y lo preside tu asesor. La sustentación es pública, salvo que pidas o la facultad decida que sea privada.
               </p>
-              <ul class="list-disc pl-6">
-                <li>Evaluaciones mensuales: 35 %</li>
-                <li>Informe escrito: 35 %</li>
-                <li>Presentación oral: 30 %</li>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Primera parte: expones tu trabajo durante un máximo de una hora.</li>
+                <li>Segunda parte: cada miembro del tribunal puede hacerte preguntas, por un máximo de una hora.</li>
               </ul>
-              <p>
-                Después de la sustentación, se dictará la resolución final del trabajo de graduación. :contentReference[oaicite:7]{index=7}
-              </p>
+              <p class="mt-4">Apóyate en material como diapositivas o folletos. El tribunal llena el informe de sustentación en ese momento; una calificación «D» se considera deficiente.</p>
+            </>
+          )}
+          {item.href === "#entrega-final" && (
+            <>
+              <p>Después de la sustentación, corrige lo que te indique el tribunal y entrega en el Vicedecanato Académico:</p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>El original y una copia del trabajo corregido y <span class="destacado font-bold">empastado</span>: color amarillo con letras negras, y en el lomo el título, tu nombre y el año. Se recomienda papel de algodón.</li>
+                <li>Un CD con la versión digital.</li>
+              </ul>
+              <p class="mt-4">Con esto la facultad tramita el informe de sustentación ante la Secretaría General.</p>
             </>
           )}
         </Paso>
       ))}
-      
+
   </PasosPagina>
 </Layout>
