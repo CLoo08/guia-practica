@@ -5,29 +5,26 @@ import Paso from '@/components/pasos/Paso.astro';
 import DownloadButton from '@/components/DownloadButton.astro';
 import Nota from '@/components/Nota.astro';
 
+// Basado en el «Reglamento de Trabajo de Graduación» de la FCT (capítulo III,
+// Práctica Profesional) y en los formularios CyT publicados en
+// fct.utp.ac.pa/secretaria-academica.
+const paginaFormularios = 'https://fct.utp.ac.pa/secretaria-academica';
+
 const navItems = [
   { href: "#busqueda-empresa", text: "Búsqueda de la empresa" },
-  { href: "#acercamiento-empresa", text: "Acercamiento a la empresa" },
-  { href: "#entrevista", text: "Entrevista para aplicar a la práctica profesional" },
-  { href: "#seleccion-proyecto", text: "Selección en la empresa y asignación del proyecto a desarrollar" },
-  { href: "#asesor", text: "Búsqueda del asesor" },
-  { href: "#carta-autorizacion", text: "Confección de la Carta de autorización" },
-  { href: "#aprobacion-carta", text: "Aprobación de la Carta de Autorización" },
-  { href: "#anteproyecto", text: "Confección del Anteproyecto" },
-  { href: "#entrega-anteproyecto", text: "Entrega del anteproyecto al decanato" },
-  { href: "#carta-aprobacion-rechazo", text: "Correo de aprobación o rechazo del anteproyecto" },
-  { href: "#pago-seguro", text: "Pago del seguro de vida para la práctica profesional" },
-  { href: "#firma-contratos", text: "Firma de contratos, convenios y acuerdos" },
-  { href: "#evaluaciones-mensuales", text: "Evaluaciones mensuales" },
-  { href: "#evidencia-trabajo", text: "Evidencia del trabajo realizado" },
-  { href: "#informe-final", text: "Confección del Informe Final" },
-  { href: "#revision-espanol", text: "Revisión por un profesor(a) de español" },
-  { href: "#sustentacion", text: "Sustentación del Informe Final" },
-  { href: "#evaluacion-sustentacion", text: "Evaluación de la sustentación" },
-  { href: "#correcciones", text: "Correcciones del informe final" },
+  { href: "#requisitos", text: "Requisitos académicos previos" },
+  { href: "#verificacion-requisitos", text: "Verificación de requisitos (CyT 1 y CyT 2)" },
+  { href: "#nota-decano", text: "Nota al decano y aceptación de la empresa" },
+  { href: "#propuesta", text: "Confección de la propuesta" },
+  { href: "#solicitud-aprobacion", text: "Solicitud de aprobación (CyT 4)" },
+  { href: "#convenio", text: "Convenio e inicio de la práctica (CyT 4-1)" },
+  { href: "#seguro", text: "Póliza de seguro" },
+  { href: "#evaluaciones-mensuales", text: "Evaluaciones mensuales (CyT 4-3)" },
+  { href: "#informe-final", text: "Entrega del informe (CyT 4-4)" },
+  { href: "#sustentacion", text: "Tribunal y solicitud de sustentación (CyT 4-5)" },
+  { href: "#evaluacion-sustentacion", text: "Evaluación de la sustentación (CyT 4-6)" },
   { href: "#entrega-digital", text: "Entrega digital del informe final y la presentación" }
 ];
-
 ---
 
 <Layout
@@ -46,253 +43,169 @@ const navItems = [
               <ol class="list-decimal ml-6 space-y-2">
                 <li>
                   Busca empresas del sector público o privado que requieran perfiles técnicos o científicos
-                  (laboratorios, industrias, instituciones deinvestigación, hospitales, etc.).
+                  (laboratorios, industrias, instituciones de investigación, hospitales, etc.).
                 </li>
-                <li>Consulta la <a href="https://bolsaempleo.utp.ac.pa" class="destacado font-semibold" target="_blank">
-                  bolsa de empleo de la UTP</a> para ver si hay vacantes de práctica profesional.
-                </li>
-                <li>
-                  Sigue las redes sociales oficiales de tu facultad (Instagram, Facebook) donde suelen publicar oportunidades.
-                </li>
-                <li>
-                  Utiliza LinkedIn para contactar a profesionales y empresas del sector científico-tecnológico.
-                </li>                
+                <li>Consulta la <a href="https://bolsaempleo.utp.ac.pa" class="destacado font-semibold" target="_blank" rel="noopener noreferrer">bolsa de empleo de la UTP</a> para ver si hay vacantes de práctica profesional.</li>
+                <li>Sigue las redes sociales oficiales de tu facultad (Instagram, Facebook) donde suelen publicar oportunidades.</li>
+                <li>Utiliza LinkedIn para contactar a profesionales y empresas del sector científico-tecnológico.</li>
               </ol>
-            </>
-          )}
-          {item.href === "#acercamiento-empresa" && (
-            <p>
-               Una vez identificada la empresa, debes contactarla mediante correo o llamada formal. Adjunta tu <strong>currículum vitae</strong>, 
-               <strong>carta de presentación</strong> y <strong>créditos oficiales</strong> para demostrar tu nivel académico. Asegúrate de mencionar 
-               que buscas realizar una práctica profesional como requisito de graduación en la FACyT.
-            </p>
-          )}
-          {item.href === "#entrevista" && (
-            <p>
-              Una vez enviados los documentos que te solicitaba la empresa, si consideran que cumples con el perfil que buscan
-              te llamarán o te mandarán un correo electrónico con los datos de la entrevista (lugar, fecha, hora, etc).
-              De pasar la entrevista debes seguir los siguientes pasos.            
-            </p>
-          )}
-          {item.href === "#seleccion-proyecto" && (
-            <p>
-              Recibirás un correo electrónico o una llamada o el método que use la empresa para notificarte que has sido seleccionado para realizar
-              tu práctica profesional en la empresa. Se te informará sobre el proyecto que desarrollarás y se te asignará un supervisor, quien estará
-              a cargo de guiarte durante la práctica. Podrás consultar con él/ella cualquier duda relacionada con el proyecto para elaborar de manera 
-              más efectiva el anteproyecto. Es importante que este anteproyecto sea aprobado por la facultad a la que perteneces antes de iniciar tu
-              práctica profesional.
-            </p>
-          )}
-          {item.href === "#asesor" && (
-            <>
-              <p>
-                Debes contar con un asesor que te oriente en la elaboración de tu anteproyecto y te ayude con las correcciones necesarias. Esta guía tiene como 
-                objetivo brindarte apoyo en su desarrollo, pero no reemplaza la figura del asesor, quien te brindará orientación específica según tu caso particular. 
-                Dado que esta guía ofrece un apoyo general, es posible que no se aplique completamente en todos los casos.
-              </p>
-              <Nota title='¿Quién puede ser mi asesor?'>
-                <p>El asesor que escojas debe contar con las siguientes características:</p>
-                <ul class="list-disc pl-5">
-                  <li>Poseer un grado académico igual o superior al que aspira el estudiante.</li>
-                  <li>Tener estudios superiores (maestría o doctorado) en el área del trabajo.</li>
-                  <li>Contar con experiencia en la especialidad del proyecto.</li>
-                  <li>Si es profesor de tiempo parcial, debe estar asignado en el semestre en que se aprueba el trabajo.</li>
-                  <li>En caso de un trabajo interdisciplinario, se recomienda un co-asesor de un área adicional.</li>
-                </ul>
-              </Nota>
-
-            </>
-          )
-          
-          }
-
-          {item.href === "#carta-autorizacion" && (
-            <>
-              <p>
-                Una vez tengas el proyecto asignado, debes entregar una carta  dirigida a la vicedecana o decano de la FISC indicando que tienes 
-                interés de realizar tu práctica profesional en la empresa “Nombre de la empresa” <span class="destacado">(Ver documento para descargar)</span>.
-                Ellos verificarán tus materias pendientes y dedicarán si puedes continuar con la práctica. La carta debes entregarsela a la Secretaría Sindy Delosríos que
-                es la encargada de la gestión de las prácticas profesionales de la facultad.
-              </p> 
-              <DownloadButton fileUrl="/documentos/carta.docx" fileName="MODELO DE CARTA PP - SOLICITUD DEL ESTUDIANTE 2025.docx" text="Descarga el modelo de la carta" />
-            </>
-          )}
-          {item.href === "#aprobacion-carta" && (
-            <>
-              <Nota title="Importante" tipo="aviso">
-                <p>El tiempo de espera para la aprobación de la práctica varía considerablemente y suele ser la etapa en la que más estudiantes se retiran, ya que puede tardar hasta 1 mes según el «REGLAMENTO PARA LA INSCRIPCIÓN, ASESORÍA Y SUSTENTACIÓN DE LOS TRABAJOS DE GRADUACIÓN» de la facultad. Todo dependerá del período en que envíes la carta. Durante el verano, al haber menos estudiantes y no haber iniciado el período de clases regulares, las facultades pueden dedicar más tiempo a la aprobación de los anteproyectos. En cambio, durante el resto del año, el proceso puede ser más lento debido a los compromisos de las autoridades de las facultades.</p>
-              </Nota>
-            </>
-          )}
-          {item.href === "#anteproyecto" && (
-            <>
-              <p>
-                Para confeccionar el anteproyecto se deben seguir ciertos lineamientos estipulados en el reglamento o guía de cada facultad.
-              </p>
-              <p>
-                Dentro de <label class="font-semibold text-purple-700">GuíaPráctica</label> puedes encontrar un
-                <a href="/facultad/cienciasytecnologia/ejemplos">ejemplo general</a> que contiene la estructura base para cualquier anteproyecto junto a su explicación.
+              <p class="mt-4">
+                La práctica dura <span class="destacado font-bold">seis meses</span> a tiempo completo (no menos de 130 días hábiles de 8 horas) y es individual.
               </p>
             </>
           )}
-          {item.href === "#entrega-anteproyecto" && (
+          {item.href === "#requisitos" && (
             <>
-              <p>Una vez tengas el anteproyecto listo, debes entregarlo en el decanato de tu facultad para que sea revisado y aprobado. Cada facultad tiene ciertos requisitos sobre como se debe entregar el anteproyecto.</p>
-              <p>Los requisitos para entregar el anteproyecto a la facultad son los siguientes:</p>
               <ul class="list-disc ml-6 space-y-2">
-                <li>
-                  Folder transparente con varilla
-                  <img src="/imagenes/folders.webp" alt="Folder transparente con varilla" data-url="/imagenes/folders.webp" data-alt="Folder transparente con varilla"  class="mt-2 block w-40 rounded-xl ring-1 ring-[#7a1c79]/10" />
-                </li>
-                <li>Anteproyecto impreso</li>
-                <li>Créditos oficiales</li>
-                <li>Carta de aprobación de la empresa</li>
-                <li>Carta de autorización de la facultad</li>                                
+                <li>Preferiblemente, haber aprobado <span class="destacado font-bold">todas las asignaturas</span> de tu plan de estudios.</li>
+                <li>Índice académico acumulativo de al menos <span class="destacado font-bold">1.00</span>.</li>
               </ul>
+              <p class="mt-4">
+                Si ya aprobaste las materias fundamentales del área de tu práctica, en casos especiales se permite hacerla a partir del último semestre.
+              </p>
             </>
           )}
-          {item.href === "#carta-aprobacion-rechazo" && (
-            <>
-              <p>Al correo de la universidad (<a href="https://correo.utp.ac.pa/" class="destacado font-bold" target="_blank"><svg xmlns="http://www.w3.org/2000/svg" class="inline-block w-4 h-4 mr-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M22 4l-10 7L2 4"/></svg>correo.utp.ac.pa</a>) debe llegarte una 
-                carta de aprobación o el motivo por el que han rechazado tu anteproyecto de parte de la Lic. Sindy Delosrios. De ser aprobado el anteproyecto, te proporcionarán además de la carta, 2 documentos
-                que son: el formulario de evaluación mensual y el formulario para el trámite del seguro de vida.</p>
-              <div class="flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
-                <DownloadButton
-                  fileUrl="/documentos/formulario-evaluacion.docx" 
-                  fileName="FORMULARIO DE EVALUACIÓN MENSUAL.docx" 
-                  text="Descarga el formulario de evaluación mensual"
-                  id="#formulario-evaluacion"
-                />                            
-                <DownloadButton 
-                  fileUrl="/documentos/formulario-seguro.docx"
-                  fileName="FORMULARIO PARA EL TRÁMITE DEL SEGURO DE VIDA.docx" 
-                  text="Descarga el formulario para el trámite del seguro de vida"    
-                />
-              </div>
-            </>
-          )}
-          {item.href === "#pago-seguro" && (
+          {item.href === "#verificacion-requisitos" && (
             <>
               <ol class="list-decimal ml-6 space-y-2">
-                <li>Paga en las cajas de la universidad o en banca en línea el seguro contra accidentes. El mismo tiene un valor de B/.3.00</li>
-                <li>Debes llenar el formulario para el pago del seguro de vida del punto anterior e ir a tu facultad para que le coloquen 
-                  <label class="destacado font-bold">la fecha, sello y firma del decano(a) o vicedecano(a)</label>, sin esto no te aprobarán la póliza.</li>
-                <li>Debes enviar un correo a 
-                  <a href="mailto:bienestar.estudiantil@utp.ac.pa?subject=Gestión&del&seguro&contra&accidentes&body=Este%20%20es%20el%20contenido%20del%20correo." 
-                    class="destacado font-semibold hover:underline">
-                    bienestar.estudiantil@utp.ac.pa
-                  </a>
-                  con los siguientes documentos:
-                  <ul class="list-disc ml-6 mt-2">
-                    <li>Foto del recibo de caja o la captura de pantalla del pago por banca en línea.</li>
-                    <li>El formulario único de aprobación para trámite de seguro colectivo contra accidentes personales firmado y sellado.</li>
-                    <li>La nota de aprobación de la práctica profesional que te envió la secretaría de tu facultad al correo.</li>
-                    <li>El nombre de la empresa en donde vas o estás realizando la práctica.</li>
-                  </ul>
+                <li>Pide tus <span class="font-semibold">créditos oficiales</span> en la Secretaría General.</li>
+                <li>
+                  Entrega en la Secretaría Académica el formulario <span class="destacado font-bold">CyT 1</span> (Solicitud de verificación de requisitos) en triplicado, con los créditos oficiales originales y dos copias.
                 </li>
-                <li>Todos los documentos deben ser enviados en un solo correo sin responder a correos anteriores.</li>
-                <li>Se te entrega la certificación del 1er o 2do semestre luego de enviar la documentación correcta en 3 días hábiles.</li>
-              </ol>        
-              <Nota title='Nota:'> 
+                <li>Tu coordinador de carrera verifica los requisitos con el formulario <span class="font-semibold">CyT 2</span> y te devuelven una copia.</li>
+              </ol>
+              <DownloadButton
+                fileUrl="/documentos/cienciasytecnologia/formularios-trabajo-graduacion-cyt.pdf"
+                fileName="FORMULARIOS DE TRABAJO DE GRADUACIÓN FCT (CyT).pdf"
+                text="Descarga los formularios CyT"
+              />
+              <p class="text-[0.9375rem]">El PDF reúne todos los formularios de trabajo de graduación de la facultad; los de práctica profesional son los CyT 4.</p>
+            </>
+          )}
+          {item.href === "#nota-decano" && (
+            <>
+              <p>
+                Envía una nota al decano con la empresa o institución, el tema y el asesor que elegiste. Con su aprobación, el decano envía una nota a la empresa explicando en qué consiste la práctica.
+              </p>
+              <p>
+                Si la empresa te acepta, debe indicar por escrito las actividades, el plan de trabajo, el área y un <span class="destacado font-bold">supervisor idóneo</span>.
+                Aunque la facultad hace los contactos, también debes visitar la empresa y darle los documentos que necesite.
+              </p>
+            </>
+          )}
+          {item.href === "#propuesta" && (
+            <>
+              <p>Con la ayuda de tu asesor y tu supervisor, elabora la propuesta. Debe contener:</p>
+              <ol class="list-decimal ml-6 space-y-2">
+                <li>Página de presentación.</li>
+                <li>Justificación.</li>
+                <li>Objetivos generales y específicos.</li>
+                <li>Nombre, dirección y teléfonos de la empresa, con una explicación de su actividad.</li>
+                <li>Descripción del puesto, con tu posible supervisor y jefes inmediatos.</li>
+                <li>Datos del supervisor (nombre, cargo y teléfonos) y su carta de aceptación.</li>
+                <li>Descripción de las actividades (procesos, diseños, instalaciones, estudios, etc.).</li>
+                <li>Carta de intención de la empresa en hoja membretada.</li>
+                <li>Nombre de tu asesor y su aceptación.</li>
+                <li>Póliza de seguro a tu nombre (ver el paso «Póliza de seguro»).</li>
+              </ol>
+              <p class="mt-4">
+                Para redactar los objetivos y el cronograma puedes apoyarte en los <a href="/facultad/cienciasytecnologia/ejemplos">ejemplos</a> de GuíaPráctica.
+              </p>
+            </>
+          )}
+          {item.href === "#solicitud-aprobacion" && (
+            <>
+              <p>
+                Entrega en la Secretaría Académica el formulario <span class="destacado font-bold">CyT 4</span> (Solicitud de aprobación de práctica profesional) con
+                <span class="font-semibold">tres copias</span> de la propuesta.
+              </p>
+              <p>
+                El decano la envía a la Comisión de Evaluación de Trabajos de Graduación, presidida por el Vicedecano Académico, y te notifica la decisión por medio de la Secretaría Académica unos
+                <span class="font-semibold">10 días hábiles</span> después. Debes tener matriculado el trabajo de graduación al inscribirlo y al sustentarlo.
+              </p>
+            </>
+          )}
+          {item.href === "#convenio" && (
+            <>
+              <p>
+                Si aprueban tu solicitud, la Secretaría Académica prepara el convenio de práctica profesional (<span class="font-semibold">CyT 4-1</span>), que firman el rector, el representante de la empresa, el decano y tú.
+              </p>
+              <p>
+                Con el convenio firmado inicias la práctica. Entrega en la Secretaría Académica una nota de la empresa con la fecha de inicio y la fecha probable de finalización, junto con la constancia de matrícula del trabajo de graduación.
+              </p>
+              <Nota title="Casos especiales">
                 <p>
-                  Si deseas retirar la Certificación del Seguro físicamente, debe apersonarte a las oficinas de Bienestar Estudiantil 
-                  en el Edificio de Facilidades Estudiantiles y presentar fotocopia de los documentos establecidos en los puntos anteriores.
+                  Si haces la práctica en una embajada, consulado u organismo internacional, el convenio se redacta según las políticas de esa entidad.
                 </p>
               </Nota>
             </>
           )}
-          {item.href === "#firma-contratos" && (
-            <p>
-              Debes enviarle a la Secretaría Académica, la Licda. Sindy Delosrios el número del recibo de pago
-              (de la matricula que menciono en el punto anterior) y el N° de RUC - DV de la empresa para que puedan confeccionar el
-              convenio de responsabilidades de la facultad con la empresa que te llegará al correo por parte de la licenciada.
-            </p>
-            <p>
-              Por parte de la empresa, debes firmar un contrato de confidencialidad y un contrato de práctica profesional, los mismos
-              son confeccionados por la empresa en base a tus datos específicos.
-            </p>
+          {item.href === "#seguro" && (
+            <>
+              <p>
+                Debes mantener vigente durante toda la práctica una <span class="destacado font-bold">póliza de seguro contra accidentes</span> a tu nombre, con una cobertura equivalente a la colectiva de los estudiantes.
+                El «Formulario único de aprobación para trámite de póliza de seguro» está en la <a href={paginaFormularios} target="_blank" rel="noopener noreferrer">página de la Secretaría Académica</a>.
+              </p>
+              <p>
+                Si harás la práctica en la Autoridad del Canal de Panamá (ACP), también debes contratar una póliza de responsabilidad civil.
+              </p>
+            </>
           )}
           {item.href === "#evaluaciones-mensuales" && (
             <>
               <p>
-                Tu supervisor debe llenar el <span class="destacado font-bold">formulario de evaluación mensual</span> 
-                <a href="#carta-aprobacion-rechazo" class="destacado font-semibold">(ver punto 10)</a> que te proporcionaron en 
-                el correo de aprobación del anteproyecto y debes enviarle una foto de la evaluación mensual a tu asesor. Dependiendo,
-                de tu asesor puede que tengas que, entregarle una copia presencialmente de la evaluación.      
+                Cada mes tu supervisor llena la evaluación mensual (<span class="font-semibold">CyT 4-3</span>, en línea) y tu asesor la firma. El asesor debe visitarte una vez al mes en la empresa.
               </p>
               <p>
-                Al final de la práctica profesional debes tener <span class="destacado font-bold">6 evaluaciones mensuales</span>, las cuales debes guardar, ya que, cuanto entregues
-                tu anteproyecto final con los resultados de la práctica debes también anexar las 6 evaluaciones.
+                Se evalúan siete aspectos de 0 a 5 (asistencia, responsabilidad, iniciativa, comunicación, trabajo en grupo, conocimientos técnicos y organización), para un total de 35 puntos.
+                El promedio de estas evaluaciones vale el <span class="font-semibold">35 %</span> de tu nota final.
               </p>
             </>
           )}
-          {item.href === "#evidencia-trabajo" && (
-            <p>
-              A medida que avanzas con el desarrollo del proyecto al que te asignaron debes de tomar fotos a diferentes elementos que
-              sirvan para validar tu práctica en la empresa.
-            </p>
-            <p>Ejemplos de fotos:</p>
-            <ul class="list-disc ml-6 space-y-2">
-              <li>Edificio de la empresa</li>
-              <li>Puesto de trabajo</li>
-              <li>Equipo de trabajo</li>
-              <li>Proyecto en el que trabajas</li>                                
-            </ul>
-          )}
-          {item.href === "#anteproyecto-final" && (
-            <p>
-              Para confeccionar el anteproyecto final se deben seguir ciertos lineamientos estipulados en el reglamento o guía de cada facultad.
-              Es por ello que para tu comodidad hay una guía de cómo redactar un anteproyecto final en <label class="font-semibold text-purple-700">GuíaPráctica</label>.
-            </p>
-          )}
-          {item.href === "#revisión-español" && (
-            <p>
-              Una vez tengas el anteproyecto final listo, debes contactar a un profesor(a) de español para que lo revise y te indique si hay errores
-              gramaticales o de redacción. Es importante que el anteproyecto final esté bien redactado y no tenga errores gramaticales para evitar
-              que sea rechazado por la facultad y te resten puntos por las faltas de ortografía.
-            </p>
-            <p>
-              Una vez corregido el anteproyecto final, el profesional que lo haya revisado debe entregarte una 
-              <span class="destacado font-semibold">nota de aprobación</span>
-              en donde hace constar que el trabajo fue revisado y da su aprobación en términos de ortografía y redacción. 
-              Dicha nota debe ser entregada cuando entregues el anteproyecto final en el decanato.
-            </p>
+          {item.href === "#informe-final" && (
+            <>
+              <p>
+                Al terminar la práctica tienes un máximo de <span class="destacado font-bold">45 días calendario</span> para entregar el informe con el formulario <span class="font-semibold">CyT 4-4</span>,
+                en tres ejemplares sin empastar. El informe lleva:
+              </p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Páginas preliminares: universidad, facultad, departamento, carrera, nombre del informe, estudiante, asesor, lugar y fecha; y una página de agradecimientos.</li>
+                <li>Índice, introducción y objetivos generales y específicos.</li>
+                <li>Cuerpo del trabajo (se recomienda incluir antecedentes y teoría que sustenten las conclusiones).</li>
+                <li>Resultados y recomendaciones.</li>
+                <li>Anexos: la propuesta aprobada y un informe del asesor.</li>
+              </ul>
+            </>
           )}
           {item.href === "#sustentacion" && (
-            <p>
-              La sustentación del anteproyecto es una presentación que se realiza ante un jurado de la facultad en la que se explica
-              el proyecto que se desarrolló durante la práctica profesional.
-            </p>
-            <p>
-              En la sustentación participarán 2 evaluadores más tu asesor. Los 3 te realizarán preguntas al final de la presentación para 
-              aclara sus dudas y confirmar tu dominio del tema.
-            </p>            
-            <p>  
-               La sustentación debe ser preparada con anticipación y ensayada para evitar errores y responder a las preguntas que puedan surgir.
-            </p>
+            <>
+              <p>
+                El decano designa un tribunal de <span class="destacado font-bold">tres profesores</span>, presidido por tu asesor, que tiene 15 días hábiles para revisar el informe.
+              </p>
+              <p>Solicita la sustentación con el formulario <span class="font-semibold">CyT 4-5</span>, al menos <span class="font-semibold">8 días</span> antes de la fecha:</p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Entrega un original y dos copias del trabajo sin empastar, con un resumen en cada sobre.</li>
+                <li>Propón la fecha, la hora y los dos jurados, e indica si la sustentación será abierta o cerrada.</li>
+                <li>Reserva el salón en la Secretaría Académica y hazte responsable del equipo que uses.</li>
+              </ul>
+              <p class="mt-4">
+                Tu supervisor puede asistir como invitado, solo con derecho a voz. Si necesitas más tiempo, tú y tu asesor pueden pedir una prórroga al Vicedecano Académico (máximo 45 días calendario en total).
+              </p>
+            </>
           )}
           {item.href === "#evaluacion-sustentacion" && (
-            <p>
-              La evaluación de la sustentación del anteproyecto es un proceso en el que el jurado de la facultad evalúa la presentación
-              del proyecto y la defensa del mismo. La evaluación se realiza en base a los criterios que estable la facultad que se muestran en la imagen.
-            </p>
-            <p>
-              El resultado de tu sustentación te lo proporcionará el jurado minutos después de debatir sobre la calificación final a puerta cerrada.
-            </p>
-            <div class="justify-center place-items-center">
-              <img src="/imagenes/evaluacion-presentacion.webp" alt='Evaluación de la presentación de la práctica profesional' id="myImg" class="zoom-img" data-url="/imagenes/evaluacion-presentacion.webp" data-alt="Evaluación de la sustentación de la práctica profesional"/>
-            </div>
-          )}
-          {item.href === "#correcciones" && (
-            <p>
-              Después de la sustentación, si el jurado de la facultad considera que el anteproyecto tiene errores o que no
-              cumple con los criterios establecidos por la facultad, se te notificará para que realices las correcciones necesarias y,
-              sea nuevamente revisado para darle el aprobado final. 
-            </p>
+            <>
+              <p>Cada miembro del tribunal califica con el formulario <span class="font-semibold">CyT 4-6</span>. La nota final se compone así:</p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Promedio de las evaluaciones mensuales de la empresa: 35 %.</li>
+                <li>Informe escrito (redacción, bibliografía, aplicación de conocimientos, desarrollo del tema y presentación): 35 %.</li>
+                <li>Sustentación (exposición, dominio, preguntas y respuestas): 30 %.</li>
+              </ul>
+            </>
           )}
           {item.href === "#entrega-digital" && (
-            <p>                            
-              Una vez tengas el anteproyecto final corregido, entrégalo al decanato de la facultad en <span class="destacado font-bold">formato digital</span> junto con la presentación que usaste en la sustentación, para que sea revisado y aprobado. Ya no es necesario imprimirlo.
+            <p>
+              Una vez tengas el informe final corregido, entrégalo al decanato de la facultad en <span class="destacado font-bold">formato digital</span> junto con la presentación que usaste en la sustentación, para que sea revisado y aprobado. Ya no es necesario imprimirlo.
             </p>
           )}
         </Paso>
