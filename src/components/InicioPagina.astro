@@ -1,0 +1,152 @@
+---
+// Página de inicio compartida por todas las facultades.
+interface Props {
+  facultad: string;
+  logo: string;
+  docentes: { activo?: boolean }[];
+}
+
+const { facultad, logo, docentes } = Astro.props;
+
+const ruta = Astro.url.pathname;
+const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
+const totalAsesores = docentes.filter((d) => d.activo === true).length;
+
+// El recorrido de un estudiante por la guía, en el orden en que lo necesita.
+const etapas = [
+  {
+    href: `${basePath}/pasos`,
+    titulo: 'Sigue los pasos',
+    texto: 'Desde buscar la empresa y pasar la entrevista hasta la carta de autorización y la entrega del anteproyecto.',
+    enlace: 'Ver los pasos',
+  },
+  {
+    href: `${basePath}/asesores`,
+    titulo: 'Elige a tu asesor',
+    texto: `${totalAsesores} docentes de la facultad, con su cargo, edificio y correo para contactarlos.`,
+    enlace: 'Ver asesores',
+  },
+  {
+    href: `${basePath}/ejemplos`,
+    titulo: 'Redacta el anteproyecto',
+    texto: 'La estructura del documento, cómo redactar los objetivos y un ejemplo de cronograma.',
+    enlace: 'Ver ejemplos',
+  },
+  {
+    href: `${basePath}/tips`,
+    titulo: 'Prepárate para entregar',
+    texto: 'Consejos de redacción, formato, organización del tiempo y sustentación.',
+    enlace: 'Ver tips',
+  },
+];
+---
+
+<div class="mx-auto max-w-6xl pb-6">
+  <!-- Presentación -->
+  <div class="pt-2 pb-10 sm:pt-6 sm:pb-14">
+    <p class="m-0 flex items-center gap-3 text-[0.9375rem] font-medium text-[#6b5f6b]">
+      <img src={logo} alt="" width="36" height="36" class="h-9 w-9 shrink-0 rounded-lg bg-white object-contain p-0.5 ring-1 ring-[#7a1c79]/10" />
+      {facultad}
+    </p>
+    <h1 class="mt-5 mb-0 max-w-4xl text-[2.5rem] leading-[1.08] font-bold tracking-tight text-[#3b0d3a] sm:text-6xl">
+      Tu práctica profesional, de principio a fin
+    </h1>
+    <p class="mt-5 mb-0 text-lg leading-relaxed text-[#4b4453] sm:text-xl">
+      Una guía para los estudiantes de la Universidad Tecnológica de Panamá que eligieron la práctica profesional como
+      trabajo de graduación: qué hacer en cada etapa, quién puede asesorarte y cómo redactar tu anteproyecto.
+    </p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a
+        href={`${basePath}/pasos`}
+        class="inline-flex items-center justify-center rounded-xl bg-[#7a1c79] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30"
+      >
+        Ver los pasos
+      </a>
+      <a
+        href={`${basePath}/asesores`}
+        class="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3 font-semibold text-[#7a1c79] ring-1 ring-[#7a1c79]/20 transition-colors hover:ring-[#7a1c79]/50 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+      >
+        Buscar asesor
+      </a>
+    </div>
+  </div>
+
+  <!-- Recorrido -->
+  <section aria-labelledby="recorrido" class="mt-0 rounded-[1.75rem] bg-white p-6 shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)] ring-1 ring-[#7a1c79]/10 sm:p-10">
+    <h2 id="recorrido" class="m-0 text-2xl font-semibold text-[#2b1f2b] sm:text-[1.75rem]">Cómo avanzar con la guía</h2>
+    <p class="mt-2 mb-0 text-[#4b4453]">Cada sección cubre una etapa de la práctica, en el orden en que la vas a necesitar.</p>
+
+    <ol class="recorrido relative m-0 mt-8 grid list-none gap-0 p-0 lg:mt-10 lg:grid-cols-4 lg:gap-8">
+      {
+        etapas.map((etapa, i) => (
+          <li class="etapa group relative m-0 flex gap-5 pb-8 last:pb-0 lg:flex-col lg:gap-5 lg:pb-0">
+            <span
+              aria-hidden="true"
+              class="relative z-10 flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#7a1c79] text-lg font-bold text-white ring-[6px] ring-white tabular-nums transition-colors group-hover:bg-[#62165f]"
+            >
+              {i + 1}
+            </span>
+            <div class="min-w-0 pt-1.5 lg:pt-0">
+              <h3 class="m-0 text-lg leading-snug font-semibold text-[#2b1f2b]">
+                <a href={etapa.href} class="after:absolute after:inset-0 after:rounded-2xl focus:outline-hidden focus-visible:after:ring-4 focus-visible:after:ring-[#7a1c79]/25">
+                  {etapa.titulo}
+                </a>
+              </h3>
+              <p class="mt-2 mb-0 text-[0.9375rem] leading-relaxed text-[#4b4453]">{etapa.texto}</p>
+              <p class="mt-3 mb-0 text-[0.9375rem] font-semibold text-[#7a1c79] underline decoration-[#7a1c79]/30 underline-offset-[3px] group-hover:decoration-[#7a1c79]" aria-hidden="true">
+                {etapa.enlace}
+              </p>
+            </div>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <!-- Cierre -->
+  <div class="mt-6 grid gap-6 md:grid-cols-2">
+    <div class="rounded-[1.5rem] bg-[#f6f0f6] p-6 ring-1 ring-[#7a1c79]/10 sm:p-7">
+      <h2 class="m-0 text-lg font-semibold text-[#2b1f2b]">La guía no reemplaza a tu asesor</h2>
+      <p class="mt-2 mb-0 text-[#4b4453]">
+        Es un apoyo general y cada caso es distinto. Consulta con tu asesor y con tu facultad los requisitos que aplican
+        a tu práctica.
+      </p>
+    </div>
+    <div class="flex flex-col items-start rounded-[1.5rem] bg-white p-6 ring-1 ring-[#7a1c79]/10 sm:p-7">
+      <h2 class="m-0 text-lg font-semibold text-[#2b1f2b]">¿Falta algo o encontraste un error?</h2>
+      <p class="mt-2 mb-0 text-[#4b4453]">Cuéntanos qué cambiarías para que la guía le sirva a más estudiantes.</p>
+      <a
+        href={`${basePath}/sugerencias`}
+        class="mt-4 inline-flex items-center justify-center rounded-xl bg-white px-5 py-2.5 font-semibold text-[#7a1c79] ring-1 ring-[#7a1c79]/20 transition-colors hover:ring-[#7a1c79]/50 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+      >
+        Enviar una sugerencia
+      </a>
+    </div>
+  </div>
+</div>
+
+<style>
+  /* Línea que une las etapas: vertical en móvil, horizontal en escritorio. */
+  .etapa::before {
+    content: '';
+    position: absolute;
+    left: 1.375rem;
+    top: 2.75rem;
+    bottom: 0;
+    width: 2px;
+    background: rgb(122 28 121 / 0.18);
+  }
+  .etapa:last-child::before {
+    display: none;
+  }
+  @media (min-width: 1024px) {
+    .etapa::before {
+      left: 2.75rem;
+      right: -2rem;
+      top: 1.375rem;
+      bottom: auto;
+      width: auto;
+      height: 2px;
+    }
+  }
+</style>
