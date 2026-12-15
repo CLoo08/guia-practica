@@ -7,7 +7,7 @@
     "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD",
     "correo": "aldo.afranchi@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "ALMAENI SANCHEZ, AHLAM ALIA",
@@ -17,7 +17,7 @@
     "posicion": "PROFESOR ESPECIAL EVENTUAL",
     "correo": "ahlam.almaeni@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "ALMENGOR DOMINGUEZ DE CHANIS, ANGELA",
@@ -27,7 +27,7 @@
     "posicion": "INSTRUCTOR A-2 CON ESTABILIDAD 30 AÑOS (65%)",
     "correo": "angela.almengor@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "ALVARADO BARROSO DE ARAYA, AMARILIS DE LOS ANGELES",
@@ -47,7 +47,7 @@
     "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
     "correo": "anna.araba1@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "AROSEMENA CACERES, KARLA CRISTINA",
@@ -77,7 +77,7 @@
     "posicion": "INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
     "correo": "carlos.avila@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "BARAHONA BARRIOS, RAUL ARMANDO",
@@ -107,7 +107,7 @@
     "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
     "correo": "emilio.batista1@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "BELIZ OSORIO, NICHOLAS BENJAMIN",
@@ -127,7 +127,7 @@
     "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
     "correo": "gloria.bennett@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "BERNAL CASTILLO, BIEL RADOMIRO",
@@ -137,7 +137,7 @@
     "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 10 AÑOS (15%)",
     "correo": "biel.bernal@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "BONILLA ESPINOSA, WALTER ALBERTO",
@@ -147,7 +147,7 @@
     "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
     "correo": "walter.bonilla@utp.ac.pa",
     "activo": true,
-    "departamento": "Departamento de Ingeniería de Software"
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "BONILLA MORALES, BELEN BETZAIDA",
@@ -207,7 +207,7 @@
     "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD (DOCTORADO) 25 AÑOS (50%)",
     "correo": "denis.cedeno@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "CHAN LEI, RICARDO ALBERTO",
@@ -217,7 +217,7 @@
     "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 30 AÑOS (65%)",
     "correo": "ricardo.chan1@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Programación de Computadoras"
   },
   {
     "name": "CHERIGO VALDES, MAYLIN ITZEL",
@@ -227,7 +227,7 @@
     "posicion": "PROFESOR ESPECIAL EVENTUAL",
     "correo": "maylin.cherigo@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "CHIRU FIGUEROA, JOSE JAVIER",
@@ -245,7 +245,7 @@
     "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
     "edificio": "EDIFICIO # 3 (CVLS)",
     "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " clifton.clunie@utp.ac.pa",
+    "correo": "clifton.clunie@utp.ac.pa",
     "activo": true,
     "departamento": "Departamento de Ingeniería de Software"
   },
@@ -357,7 +357,7 @@
     "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
     "correo": "jesus.gonzalez@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "GUERRA BARROSO, ALCIDES",
@@ -384,10 +384,10 @@
     "image": "../../imagenes/default_portrait.webp",
     "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
     "edificio": "EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
     "correo": "gina.harris@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "HART MC FARLANE, KATHYA SVETLANA",
@@ -397,7 +397,7 @@
     "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
     "correo": "kathia.hart@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "HERRERA DOMINGUEZ, JEREMIAS",
@@ -497,7 +497,7 @@
     "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 30 AÑOS (65%)",
     "correo": "aly.martin@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "MARTINEZ HURTADO, LUIS ADONAY",
@@ -507,17 +507,17 @@
     "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 20 AÑOS (40%)",
     "correo": "luis.martinez10@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "MARTINEZ RIVERA, GUSTAVO",
     "image": "../../imagenes/default_portrait.webp",
     "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
     "edificio": "EDIFICIO # 3 (CVLS)",
-    "posicion": " PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
+    "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 15 AÑOS (25%)",
     "correo": "gustavo.martinez@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "MC LEAN RUIZ, JOSE ANTONIO",
@@ -527,7 +527,7 @@
     "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 10 AÑOS (15%)",
     "correo": "jose.mclean@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "MIGUELENA LEON DE , RAMFIS",
@@ -544,10 +544,10 @@
     "image": "../../imagenes/default_portrait.webp",
     "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
     "edificio": "EDIFICIO # 3 (CVLS)",
-    "posicion": " INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
-    "correo": " genier.miranda@utp.ac.pa",
+    "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 15 AÑOS (25%)",
+    "correo": "genier.miranda@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "MORALES SALAZAR, NESTOR IVAN",
@@ -557,7 +557,7 @@
     "posicion": "INSTRUCTOR A-3 CON ESTABILIDAD 25 AÑOS (50%)",
     "correo": "nestor.morales@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   },
   {
     "name": "MORENO RODRIGUEZ, GIANKARIS GENIVA",
@@ -577,7 +577,7 @@
     "posicion": "PROFESOR ESPECIAL EVENTUAL",
     "correo": "jose.moreno3@utp.ac.pa",
     "activo": true,
-    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "MOSCOTE SALDAÑA, ALEXIS ARIEL",
@@ -587,7 +587,7 @@
     "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 25 AÑOS (50%)",
     "correo": "alexis.moscote@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "MURILLO FERNANDEZ DE VELASQUEZ, MITZI MARIELA",
@@ -595,7 +595,7 @@
     "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
     "edificio": "EDIFICIO # 3 (CVLS)",
     "posicion": "PROFESOR REGULAR TITULAR 35 AÑOS (75%)",
-    "correo": " mitzi.murillo@utp.ac.pa",
+    "correo": "mitzi.murillo@utp.ac.pa",
     "activo": true,
     "departamento": "Departamento de Programación de Computadoras"
   },
@@ -627,7 +627,7 @@
     "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD",
     "correo": "erika.quintero@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Ingeniería de Software"
   },
   {
     "name": "RAMOS SALDAÑA, CRISPINA",
@@ -677,7 +677,7 @@
     "posicion": "PROFESOR ESPECIAL CON ESTABILIDAD 20 AÑOS (40%)",
     "correo": "ivan.rojas@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Computación y Simulación de Sistemas"
   },
   {
     "name": "ROVETTO RIOS DE , CARLOS ALVINO",
@@ -845,9 +845,9 @@
     "facultad": "FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES",
     "edificio": "EDIFICIO # 3 (CVLS)",
     "posicion": "INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
-    "correo": " roger.zambrano@utp.ac.pa",
+    "correo": "roger.zambrano@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Sistemas de Información, Control y Evaluación de Recursos Informáticos"
   },
   {
     "name": "ZAMORA AROSEMENA, JUAN ANTONIO",
@@ -867,6 +867,6 @@
     "posicion": "INSTRUCTOR A-1 CON ESTABILIDAD 25 AÑOS (50%)",
     "correo": "armando.zurita@utp.ac.pa",
     "activo": true,
-    "departamento": "Sin departamento"
+    "departamento": "Departamento de Arquitectura y Redes de Computadoras"
   }
 ]
