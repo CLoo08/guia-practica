@@ -1,6 +1,7 @@
 ---
 import '@/styles/global.css';
 import BarraNavegacion from '@/components/BarraNavegacion.astro';
+import PieDePagina from '@/components/PieDePagina.astro';
 
 interface Props {
 	title: string;
@@ -14,9 +15,6 @@ const DESCRIPCION_POR_DEFECTO =
 const { title, description = DESCRIPCION_POR_DEFECTO } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const imagenSocial = new URL('/imagenes/logo_utp.webp', Astro.site);
-// Año del footer: el de la compilación; un script lo actualiza en el navegador
-// para que no quede desfasado si el sitio no se vuelve a desplegar.
-const anioCompilacion = new Date().getFullYear();
 ---
 
 <!doctype html>
@@ -58,23 +56,7 @@ const anioCompilacion = new Date().getFullYear();
 			<main class="container mx-auto px-4 pt-24 pb-4 sm:pt-28">
 				<slot />
 			</main>
-			<footer class="bg-[#7a1c79] text-white py-3 sm:py-4 rounded-t-[40px]">
-				<div class="container mx-auto px-4 text-center">
-					<div class="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-4">
-						<img src="/imagenes/logo_utp_blanco.webp" alt="Logo en blanco de la Universidad Tecnológica de Panamá" class="w-10 h-10 sm:w-12 sm:h-12">												
-						<a 
-							href="https://utp.ac.pa/" 
-							target="_blank" 
-							class="hover:text-purple-200 m-0 text-sm sm:text-base"
-						>
-							Universidad Tecnológica de Panamá
-						</a>
-						<span class="text-lg hidden sm:inline">•</span>
-						<span class="m-0 text-sm sm:text-base">&copy; <span id="anio-actual">{anioCompilacion}</span> GuíaPráctica</span>
-						<script is:inline>document.getElementById('anio-actual').textContent = new Date().getFullYear();</script>
-					</div>
-				</div>
-			</footer>
+			<PieDePagina />
 			<!-- Modal HTML -->
 			<div id="myModal" class="modal space-y-0">
 			<span class="close">&times;</span>
