@@ -3,16 +3,24 @@ import Layout from '@/layouts/Layout.astro';
 import PasosPagina from '@/components/pasos/PasosPagina.astro';
 import Paso from '@/components/pasos/Paso.astro';
 import DownloadButton from '@/components/DownloadButton.astro';
+import Nota from '@/components/Nota.astro';
+
+// Basado en el «Reglamento de Trabajo de Graduación de la Facultad de Ingeniería
+// Civil V-2022» (capítulo X, Práctica Profesional) y en los formularios
+// publicados en fic.utp.ac.pa/secretaria-academica.
+const paginaFormularios = 'https://fic.utp.ac.pa/secretaria-academica';
+
 const navItems = [
   { href: "#requisitos", text: "Requisitos académicos previos" },
-  { href: "#solicitud", text: "Solicitud al Vicedecano Académico" },
-  { href: "#aceptacion-empresa", text: "Carta de aceptación de la empresa" },
-  { href: "#evaluacion-comite", text: "Evaluación por la Comisión de Facultad" },
-  { href: "#convenio-asesor", text: "Firma del convenio y asignación de asesor" },
-  { href: "#inicio-practica", text: "Inicio de la práctica profesional" },
-  { href: "#evaluaciones-mensuales", text: "Evaluaciones mensuales" },
-  { href: "#informe-final", text: "Entrega del Informe Final" },
-  { href: "#sustentacion", text: "Conformación del Tribunal y sustentación" }
+  { href: "#busqueda-empresa", text: "Búsqueda de la empresa" },
+  { href: "#solicitud", text: "Solicitud de práctica profesional" },
+  { href: "#aprobacion", text: "Revisión y aprobación de la solicitud" },
+  { href: "#inicio-practica", text: "Inicio de la práctica y seguro" },
+  { href: "#evaluaciones-supervisor", text: "Evaluaciones del supervisor (FIC-PP-01)" },
+  { href: "#informe-final", text: "Redacción del informe final" },
+  { href: "#solicitud-sustentacion", text: "Solicitud de sustentación" },
+  { href: "#sustentacion", text: "Sustentación y tribunal examinador" },
+  { href: "#entrega-final", text: "Entrega final del documento" }
 ];
 ---
 
@@ -22,70 +30,149 @@ const navItems = [
       {navItems.map((item, index) => (
         <Paso id={item.href.substring(1)} numero={index + 1} titulo={item.text}>
           {item.href === "#requisitos" && (
-            <p>
-              Debes haber aprobado todas las asignaturas del plan de estudios y poseer un índice académico acumulativo de al menos 1.00 para ser elegible.
-            </p>
+            <>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Estar cursando el <span class="destacado font-bold">último año</span> de tu plan de estudios.</li>
+                <li>Índice académico acumulativo de al menos <span class="destacado font-bold">1.0</span>.</li>
+                <li>Una certificación de tu coordinador de carrera de que cumples los requisitos.</li>
+              </ul>
+              <p class="mt-4">La práctica profesional es individual.</p>
+            </>
+          )}
+          {item.href === "#busqueda-empresa" && (
+            <>
+              <p>
+                Puedes elegir la empresa o institución por tu cuenta o con ayuda de docentes de la facultad. Las actividades deben ser afines a tu carrera y la práctica dura
+                <span class="destacado font-bold">seis meses</span> a tiempo completo (no menos de 130 días hábiles de 8 horas).
+              </p>
+              <p>
+                Necesitarás un supervisor en la empresa que sea un profesional idóneo. La empresa decide si te paga o no durante la práctica.
+              </p>
+            </>
           )}
           {item.href === "#solicitud" && (
-            <p>
-              Dirige una solicitud formal al Vicedecano Académico explicando tu propuesta de práctica, incluyendo:  
-            </p>
-            <ul class="list-disc pl-6">
-              <li>Nombre y ubicación de la empresa, con descripción de sus operaciones.</li>
-              <li>Puesto a ocupar y nombres/títulos de tus supervisores.</li>
-              <li>Cronograma detallado de actividades proyectadas.</li>
-            </ul>
+            <>
+              <p>
+                Llena el formulario de solicitud de práctica profesional con una descripción detallada de las actividades que harás. Envía todo en
+                <span class="destacado font-bold">un solo PDF</span> al correo <span class="font-semibold">tgraduacion.fic@utp.ac.pa</span>, en este orden:
+              </p>
+              <ol class="list-decimal ml-6 space-y-2">
+                <li>Formulario de solicitud de práctica profesional, firmado por tu asesor y tu supervisor.</li>
+                <li>Datos generales de la empresa o institución, firmados por una persona responsable en papel membretado.</li>
+                <li>Condiciones de trabajo acordadas con la empresa, en papel membretado: tu horario y que te aceptan por un periodo de 6 meses.</li>
+                <li>Certificación del coordinador de carrera.</li>
+                <li>Créditos no oficiales.</li>
+                <li>Currículum de tu supervisor (en español) y copia de su certificado de idoneidad.</li>
+              </ol>
+              <DownloadButton
+                fileUrl="/documentos/civil/solicitud-practica-profesional.pdf"
+                fileName="SOLICITUD DE PRÁCTICA PROFESIONAL FIC 2024.pdf"
+                text="Descarga la solicitud de práctica profesional"
+              />
+            </>
           )}
-          {item.href === "#aceptacion-empresa" && (
-            <p>
-              Adjunta una carta de aceptación de la empresa, donde se comprometa con:
-            </p>
-            <ul class="list-disc pl-6">
-              <li>Responsabilidades aceptadas hacia el estudiante.</li>
-              <li>Cubrimiento del seguro contra accidentes.</li>
-              <li>Supervisión técnica adecuada durante la práctica.</li>
-            </ul>
-          )}
-          {item.href === "#evaluacion-comite" && (
-            <p>
-              La solicitud será evaluada por una Comisión de tu facultad, presidida por el Vicedecano Académico e integrada al menos por dos jefes de departamento.
-            </p>
-          )}
-          {item.href === "#convenio-asesor" && (
-            <p>
-              Si es aprobada, se confeccionará un convenio tripartito (Rectorado, empresa, estudiante y decano) y se te asignará un asesor académico. 
-            </p>
+          {item.href === "#aprobacion" && (
+            <>
+              <p>
+                Tu coordinador de carrera hace una revisión preliminar y pasa la solicitud a la Secretaría Académica, que la verifica y la envía a la Comisión de Trabajo de Graduación.
+                La aprueban el Vicedecano Académico y el jefe del departamento afín a tu práctica.
+              </p>
+              <Nota title="¿Desde cuándo cuentan los seis meses?">
+                <p>
+                  Si la comisión aprueba tu solicitud, la fecha oficial de inicio es el día en que la Secretaría Académica recibió conforme tu propuesta. Desde esa fecha se cuentan los seis meses.
+                </p>
+              </Nota>
+            </>
           )}
           {item.href === "#inicio-practica" && (
-            <p>
-              Una vez firmado el convenio, inicia tu práctica profesional a tiempo completo por un periodo mínimo de 6 meses calendarios o 130 días hábiles.               
-            </p>
+            <>
+              <p>
+                Durante la práctica debes seguir los horarios, normas y reglamentos de la empresa según las condiciones que acordaron al inicio. Si la empresa o institución lo requiere, la facultad formaliza un acuerdo con ella.
+              </p>
+              <p>
+                Si ya terminaste todas las asignaturas de tu plan de estudios, debes mantener vigente tu <span class="destacado font-bold">seguro de vida y de accidentes</span> hasta que termine la práctica.
+                El formato para el trámite de la póliza está en la <a href={paginaFormularios} target="_blank" rel="noopener noreferrer">página de la Secretaría Académica</a>.
+              </p>
+            </>
           )}
-          {item.href === "#evaluaciones-mensuales" && (
-            <p>
-              Cada mes, el supervisor de empresa debe completar un formulario de evaluación, el cual el asesor revisará, firmará y enviará vía correo institucional. Guarda los originales.
-            </p>
+          {item.href === "#evaluaciones-supervisor" && (
+            <>
+              <p>
+                Tu supervisor te evalúa <span class="destacado font-bold">dos veces</span>: al completar el 50 % del tiempo de la práctica y al terminarla, con el formulario FIC-PP-01.
+                Estas evaluaciones valen el <span class="font-semibold">40 %</span> de tu nota final.
+              </p>
+              <p>
+                Lleva cada evaluación a la Secretaría Académica para que la registren y guarda una copia con el sello de recibido.
+              </p>
+              <DownloadButton
+                fileUrl="/documentos/civil/evaluacion-practica-fic-pp-01.pdf"
+                fileName="FIC-PP-01 EVALUACIÓN DE PRÁCTICA PROFESIONAL.pdf"
+                text="Descarga el formulario de evaluación FIC-PP-01"
+              />
+            </>
           )}
           {item.href === "#informe-final" && (
-            <p>
-              A más tardar 60 días después de concluir, presenta el Informe Final (original + 3 copias), debidamente aprobado por el supervisor. Debe incluir:
-            </p>
-            <ul class="list-disc pl-6">
-              <li>Introducción</li>
-              <li>Descripción detallada de las tareas (cálculos, diseños, etc.)</li>
-              <li>Conclusiones, recomendaciones y bibliografía.</li>
-            </ul>
-            <p>
-              Se distribuye: original a Biblioteca Central; una copia a Biblioteca de Facultad; copia a la empresa y copia para ti. 
-            </p>
+            <>
+              <p>Al terminar la práctica, redacta el informe con tu asesor usando la plantilla de la facultad. Sus partes principales son:</p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Carátula y resumen (título de la práctica, empresa, asesor, supervisor, fechas y descripción de la empresa en un máximo de 250 palabras).</li>
+                <li>Dedicatoria y agradecimientos, índices de contenido, figuras y tablas, e introducción.</li>
+                <li>Capítulos: objetivos y descripción general de la práctica, funciones desempeñadas y programación de actividades.</li>
+                <li>Conclusión de lo aprendido, recomendaciones, referencias bibliográficas y anexos.</li>
+              </ul>
+              <p>
+                Formato: tamaño carta, Times New Roman 12, interlineado 1.5, márgenes de 1" (el izquierdo de 1.5").
+                Antes de pedir la sustentación, un profesional idóneo del idioma español debe revisar la redacción y darte una certificación.
+              </p>
+              <DownloadButton
+                fileUrl="/documentos/civil/plantilla-informe-practica.docx"
+                fileName="PLANTILLA INFORME DE PRÁCTICA PROFESIONAL FIC 2024.docx"
+                text="Descarga la plantilla del informe"
+              />
+            </>
+          )}
+          {item.href === "#solicitud-sustentacion" && (
+            <>
+              <p>
+                Con el visto bueno de tu asesor, solicita la sustentación en el decanato al menos <span class="destacado font-bold">10 días hábiles</span> antes de la fecha que quieres. Entrega:
+              </p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Una copia digital (Word o PDF) de la versión final del informe.</li>
+                <li>Copia de la solicitud de aprobación de la práctica.</li>
+                <li>Formulario de aprobación del tribunal examinador.</li>
+                <li>Las evaluaciones de tu supervisor.</li>
+                <li>La certificación de revisión de español.</li>
+              </ul>
+              <p class="mt-4">El Vicedecano Académico revisa el formato. Cuando te dé el visto bueno, la facultad envía el documento al tribunal por correo.</p>
+            </>
           )}
           {item.href === "#sustentacion" && (
-            <p>
-              El Vicedecano designará un Tribunal Examinador: asesor académico (presidente), dos profesores afines, y el supervisor como invitado con voz.
-            </p>
-            <p>
-              El informe será revisado en 15 días hábiles; luego, presentarás públicamente tu trabajo (o privado si se autoriza). La nota final considera: promedio de evaluaciones, informe escrito y presentación oral. 
-            </p>
+            <>
+              <p>
+                El tribunal lo forman <span class="destacado font-bold">tres docentes</span> o investigadores, presidido por tu asesor. Puedes proponer a los miembros, pero el Vicedecano Académico puede rechazarlos o recomendar otros.
+              </p>
+              <p>Tu nota final se compone así:</p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Evaluaciones del supervisor (FIC-PP-01): 40 %.</li>
+                <li>Informe escrito (FIC-PP-02): 30 %.</li>
+                <li>Exposición oral ante el tribunal (FIC-PP-03): 30 %.</li>
+              </ul>
+              <p class="mt-4">La nota mínima para aprobar es <span class="font-semibold">C</span>. Después de sustentar, corrige lo que te indique el tribunal antes de la entrega final.</p>
+            </>
+          )}
+          {item.href === "#entrega-final" && (
+            <>
+              <p>Una vez aprobado el trabajo, entrega a la facultad:</p>
+              <ul class="list-disc ml-6 space-y-2">
+                <li>Un ejemplar impreso en papel bond con al menos 25 % de algodón, empastado en el color que indique la facultad (para la Biblioteca Central).</li>
+                <li>Un ejemplar en formato digital (para la biblioteca de la facultad).</li>
+                <li>Copia de la constancia de matrícula.</li>
+                <li>Copia del recibo de pago.</li>
+              </ul>
+              <Nota title="Antes de empastar" tipo="aviso">
+                <p>Lleva el ejemplar impreso al decanato para que verifiquen el formato antes de mandarlo a empastar.</p>
+              </Nota>
+            </>
           )}
         </Paso>
       ))}
