@@ -4,13 +4,25 @@
 import {
   secciones,
   portada,
-  partes,
+  partes as partesGenerales,
+  partesSistemas,
+  anexos as anexosGenerales,
+  anexosSistemas,
   introduccion,
   bloom,
   objetivosGenerales,
   objetivosEspecificos,
   planContenido,
 } from '@/data/ejemplos-data.js';
+
+interface Props {
+  /** Sistemas (FISC) pide documentos y detalles propios en el anteproyecto. */
+  sistemas?: boolean;
+}
+
+const { sistemas = false } = Astro.props;
+const partes = sistemas ? partesSistemas : partesGenerales;
+const anexos = sistemas ? anexosSistemas : anexosGenerales;
 
 const ruta = Astro.url.pathname;
 const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
@@ -227,6 +239,12 @@ const enlaceSeccion = (id: string) => `#${id}`;
           La forma más usual de presentarlo es un diagrama de Gantt. Puedes dividirlo por meses y cada mes en cuatro
           semanas.
         </p>
+        {sistemas && (
+          <p>
+            Los meses y las semanas no llevan fechas del calendario: numéralos como <strong>Mes 1, Mes 2</strong> y
+            <strong>Semana 1, Semana 2</strong>.
+          </p>
+        )}
       </section>
 
       <section id="ejemplos-cronogramas" class={tarjeta} data-seccion>
@@ -265,9 +283,7 @@ const enlaceSeccion = (id: string) => `#${id}`;
           el anteproyecto para iniciar la práctica profesional, incluye:
         </p>
         <ul>
-          <li>Créditos oficiales originales.</li>
-          <li>Carta original de la empresa.</li>
-          <li>Carta de autorización de la práctica profesional emitida por la facultad.</li>
+          {anexos.map((anexo) => <li>{anexo}</li>)}
         </ul>
       </section>
 

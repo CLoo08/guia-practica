@@ -55,6 +55,44 @@ export const partes = [
   { titulo: 'Carta de autorización' },
 ];
 
+// Sistemas (FISC): partes según el «Formulario de verificación de entrega de
+// documentos» de la facultad.
+export const partesSistemas = [
+  partes[0],
+  {
+    titulo: 'Formulario de registro oficial del tema',
+    detalle: 'Firmado por ti (o los integrantes) y por el asesor propuesto.',
+  },
+  ...partes.slice(1).flatMap((parte) => {
+    if (parte.titulo === 'Referencias y bibliografía') {
+      return [{ ...parte, detalle: 'En formato APA. Mínimo 10 referencias, actualizadas (preferiblemente de los últimos 5 años).' }];
+    }
+    if (parte.titulo === 'Créditos oficiales') {
+      return [
+        { titulo: 'Créditos oficiales y formulario de verificación de requisitos', detalle: 'Ambos los emite Secretaría Académica.' },
+        {
+          titulo: 'Constancia de matrícula y pago del seguro estudiantil',
+          detalle: 'Copia de cada integrante. La matrícula del trabajo de graduación debe cubrir el semestre en que desarrollas el proyecto.',
+        },
+      ];
+    }
+    return [parte];
+  }),
+];
+
+// Documentos que van en los anexos al entregar el anteproyecto.
+export const anexos = [
+  'Créditos oficiales originales.',
+  'Carta original de la empresa.',
+  'Carta de autorización de la práctica profesional emitida por la facultad.',
+];
+
+export const anexosSistemas = [
+  'Créditos oficiales originales y formulario de verificación de requisitos para trabajo de graduación (Secretaría Académica).',
+  'Copia de la constancia de matrícula del trabajo de graduación y del pago del seguro estudiantil de cada integrante.',
+  ...anexos.slice(1),
+];
+
 // Partes de la introducción.
 export const introduccion = [
   {
