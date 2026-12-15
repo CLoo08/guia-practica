@@ -1,0 +1,52 @@
+# Cada semana actualiza src/data/data-*.json con docentes.utp.ac.pa y, si
+# hay cambios, abre (o actualiza) un pull request para revisarlos.
+name: Actualizar docentes
+
+on:
+  schedule:
+    - cron: '0 12 * * 1' # lunes a las 7:00 a. m. de Panamá (12:00 UTC)
+  workflow_dispatch: # también se puede ejecutar a mano desde la pestaña Actions
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: actualizar-docentes
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+
+      - name: Leer docentes.utp.ac.pa
+        run: node scripts/actualizar-docentes.mjs
+        env:
+          RESUMEN: ${{ runner.temp }}/resumen.md
+
+      - name: Preparar la descripción del PR
+        run: |
+          {
+            echo 'Actualización automática de `src/data/data-*.json` con los datos de https://docentes.utp.ac.pa/.'
+            echo
+            cat "$RUNNER_TEMP/resumen.md"
+            echo
+            echo 'Los correos y el campo `activo` se conservan de los JSON actuales. Revisa los docentes nuevos antes de fusionar.'
+          } > "$RUNNER_TEMP/pr.md"
+
+      - name: Abrir o actualizar el pull request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          branch: datos/actualizar-docentes
+          delete-branch: true
+          add-paths: src/data/*.json
+          commit-message: Actualiza los datos de docentes desde docentes.utp.ac.pa
+          title: Actualiza los datos de docentes
+          body-path: ${{ runner.temp }}/pr.md
