@@ -1,0 +1,254 @@
+---
+// Barra de navegación: una pastilla fija y centrada. Al desplazarse, se vuelve
+// semitransparente y difumina el contenido que pasa por debajo.
+const ruta = Astro.url.pathname;
+const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
+
+// Sistemas vive en la raíz; el resto, en /facultad/<nombre>.
+const facultades = [
+  { href: '/', nombre: 'Facultad de Ingeniería de Sistemas Computacionales', corto: 'Sistemas' },
+  { href: '/facultad/cienciasytecnologia', nombre: 'Facultad de Ciencias y Tecnología', corto: 'Ciencias y Tecnología' },
+  { href: '/facultad/civil', nombre: 'Facultad de Ingeniería Civil', corto: 'Civil' },
+  { href: '/facultad/electrica', nombre: 'Facultad de Ingeniería Eléctrica', corto: 'Eléctrica' },
+  { href: '/facultad/industrial', nombre: 'Facultad de Ingeniería Industrial', corto: 'Industrial' },
+  { href: '/facultad/mecanica', nombre: 'Facultad de Ingeniería Mecánica', corto: 'Mecánica' },
+];
+const facultadActual = facultades.find((f) => f.href === (basePath || '/')) ?? facultades[0];
+
+const enlaces = [
+  { href: `${basePath}/pasos`, texto: 'Pasos' },
+  { href: `${basePath}/asesores`, texto: 'Asesores' },
+  { href: `${basePath}/ejemplos`, texto: 'Ejemplos' },
+  { href: `${basePath}/tips`, texto: 'Tips' },
+  { href: `${basePath}/sugerencias`, texto: 'Sugerencias' },
+];
+const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
+---
+
+<header class="barra pointer-events-none fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:pt-4">
+  <nav
+    aria-label="Principal"
+    class="pastilla pointer-events-auto relative mx-auto flex max-w-5xl items-center gap-2 rounded-full py-1.5 pr-1.5 pl-1.5 sm:gap-4 sm:pr-2"
+  >
+    <a
+      href={`${basePath}/`}
+      class="flex shrink-0 items-center gap-2.5 rounded-full py-0.5 pr-3 pl-0.5 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+    >
+      <img src="/imagenes/logo_utp.webp" alt="" width="40" height="40" class="h-10 w-10 rounded-full bg-white ring-1 ring-[#7a1c79]/15" />
+      <span class="text-[1.0625rem] font-bold tracking-tight text-[#3b0d3a]">GuíaPráctica</span>
+    </a>
+
+    <!-- Escritorio -->
+    <ul class="m-0 hidden flex-1 list-none items-center justify-center gap-1 p-0 lg:flex">
+      {
+        enlaces.map((e) => (
+          <li class="m-0">
+            <a
+              href={e.href}
+              aria-current={esActual(e.href) ? 'page' : undefined}
+              class="block rounded-full px-3.5 py-2 text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:bg-[#7a1c79] aria-[current=page]:text-white"
+            >
+              {e.texto}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+
+    <div class="relative ml-auto hidden lg:block">
+      <button
+        type="button"
+        id="boton-facultad"
+        aria-expanded="false"
+        aria-controls="lista-facultades"
+        aria-label={`${facultadActual.nombre}. Cambiar de facultad`}
+        class="flex items-center gap-2 rounded-full bg-[#7a1c79]/8 py-2 pr-3 pl-4 text-[0.9375rem] font-medium text-[#3b0d3a] transition-colors hover:bg-[#7a1c79]/14 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+      >
+        {facultadActual.corto}
+        <svg class="flecha h-4 w-4 text-[#7a1c79] transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9l6 6l6 -6" />
+        </svg>
+      </button>
+      <ul id="lista-facultades" hidden class="panel absolute top-[calc(100%+0.75rem)] right-0 m-0 w-80 list-none rounded-3xl p-2">
+        {
+          facultades.map((f) => (
+            <li class="m-0">
+              <a
+                href={f.href}
+                aria-current={f === facultadActual ? 'page' : undefined}
+                class="block rounded-2xl px-4 py-2.5 text-[0.9375rem] text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:font-semibold aria-[current=page]:text-[#7a1c79]"
+              >
+                {f.nombre}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    <!-- Móvil y tableta -->
+    <button
+      type="button"
+      id="boton-menu"
+      aria-expanded="false"
+      aria-controls="menu-movil"
+      aria-label="Abrir el menú"
+      class="ml-auto flex h-11 w-11 items-center justify-center rounded-full bg-[#7a1c79] text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30 lg:hidden"
+    >
+      <svg class="icono-abrir h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M4 8h16 M4 16h16" />
+      </svg>
+      <svg class="icono-cerrar hidden h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M6 6l12 12 M18 6l-12 12" />
+      </svg>
+    </button>
+
+    <div id="menu-movil" hidden class="panel absolute inset-x-0 top-[calc(100%+0.75rem)] max-h-[calc(100dvh-6.5rem)] overflow-y-auto rounded-[1.75rem] p-3 lg:hidden">
+      <ul class="m-0 list-none p-0">
+        {
+          enlaces.map((e) => (
+            <li class="m-0">
+              <a
+                href={e.href}
+                aria-current={esActual(e.href) ? 'page' : undefined}
+                class="block rounded-2xl px-4 py-3 text-lg font-medium text-[#2b1f2b] transition-colors hover:bg-[#7a1c79]/8 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:bg-[#7a1c79] aria-[current=page]:text-white"
+              >
+                {e.texto}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="mx-4 mt-4 mb-1.5 text-sm font-semibold text-[#6b5f6b]">Facultad</p>
+      <ul class="m-0 list-none p-0">
+        {
+          facultades.map((f) => (
+            <li class="m-0">
+              <a
+                href={f.href}
+                aria-current={f === facultadActual ? 'page' : undefined}
+                class="flex items-center justify-between gap-3 rounded-2xl px-4 py-2.5 text-[0.9375rem] text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:font-semibold aria-[current=page]:text-[#7a1c79]"
+              >
+                {f.nombre}
+                {f === facultadActual && (
+                  <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12l5 5l10 -10" />
+                  </svg>
+                )}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<style>
+  /* Vidrio: arriba del todo casi sólido; al desplazarse, más transparente y
+     con desenfoque para que el texto que pasa por debajo no compita.
+     El efecto va en ::before y no en la pastilla: un backdrop-filter en un
+     elemento impide que sus hijos (los paneles) difuminen la página. */
+  .pastilla {
+    isolation: isolate;
+  }
+  .pastilla::before,
+  .panel {
+    -webkit-backdrop-filter: blur(18px) saturate(1.6);
+    backdrop-filter: blur(18px) saturate(1.6);
+  }
+  .pastilla::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: rgb(255 255 255 / 0.92);
+    box-shadow:
+      0 0 0 1px rgb(122 28 121 / 0.1),
+      0 10px 30px -18px rgb(59 13 58 / 0.35);
+    transition:
+      background-color 0.3s ease,
+      box-shadow 0.3s ease;
+  }
+  .barra[data-desplazada] .pastilla::before {
+    background: rgb(255 255 255 / 0.6);
+    box-shadow:
+      0 0 0 1px rgb(122 28 121 / 0.12),
+      0 18px 40px -20px rgb(59 13 58 / 0.45);
+  }
+  /* Los paneles se leen como menús: casi opacos. */
+  .panel {
+    background: rgb(255 255 255 / 0.94);
+    box-shadow:
+      0 0 0 1px rgb(122 28 121 / 0.1),
+      0 24px 60px -24px rgb(59 13 58 / 0.45);
+  }
+  #boton-facultad[aria-expanded='true'] .flecha {
+    transform: rotate(180deg);
+  }
+  /* Sin transparencias si el sistema lo pide. */
+  @media (prefers-reduced-transparency: reduce) {
+    .pastilla::before,
+    .barra[data-desplazada] .pastilla::before,
+    .panel {
+      background: #fff;
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+</style>
+
+<script>
+  const barra = document.querySelector<HTMLElement>('header.barra');
+  if (barra) {
+    // Estado de desplazamiento para el efecto de vidrio.
+    const marcar = () => barra.toggleAttribute('data-desplazada', window.scrollY > 8);
+    marcar();
+    window.addEventListener('scroll', marcar, { passive: true });
+
+    // Un botón que abre y cierra un panel; se cierra con Escape, al tocar
+    // fuera o al elegir un enlace.
+    const conectar = (boton: HTMLButtonElement, panel: HTMLElement, alCambiar?: (abierto: boolean) => void) => {
+      const poner = (abierto: boolean) => {
+        panel.hidden = !abierto;
+        boton.setAttribute('aria-expanded', String(abierto));
+        alCambiar?.(abierto);
+      };
+      boton.addEventListener('click', (e) => {
+        e.stopPropagation();
+        poner(panel.hidden);
+      });
+      document.addEventListener('click', (e) => {
+        if (!panel.hidden && !panel.contains(e.target as Node)) poner(false);
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !panel.hidden) {
+          poner(false);
+          boton.focus();
+        }
+      });
+      panel.addEventListener('click', (e) => {
+        if ((e.target as HTMLElement).closest('a')) poner(false);
+      });
+    };
+
+    const botonFacultad = barra.querySelector<HTMLButtonElement>('#boton-facultad');
+    const listaFacultades = barra.querySelector<HTMLElement>('#lista-facultades');
+    if (botonFacultad && listaFacultades) conectar(botonFacultad, listaFacultades);
+
+    const botonMenu = barra.querySelector<HTMLButtonElement>('#boton-menu');
+    const menuMovil = barra.querySelector<HTMLElement>('#menu-movil');
+    if (botonMenu && menuMovil) {
+      conectar(botonMenu, menuMovil, (abierto) => {
+        botonMenu.setAttribute('aria-label', abierto ? 'Cerrar el menú' : 'Abrir el menú');
+        botonMenu.querySelector('.icono-abrir')!.classList.toggle('hidden', abierto);
+        botonMenu.querySelector('.icono-cerrar')!.classList.toggle('hidden', !abierto);
+      });
+      // Si la pantalla crece a escritorio con el menú abierto, se cierra.
+      window.matchMedia('(min-width: 1024px)').addEventListener('change', (m) => {
+        if (m.matches && !menuMovil.hidden) botonMenu.click();
+      });
+    }
+  }
+</script>
