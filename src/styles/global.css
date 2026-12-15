@@ -5,6 +5,13 @@
   OKLCH (más saturados); con estos valores el sitio conserva su aspecto original.
 */
 @theme {
+  /*
+    Rendimiento: cada grosor de la fuente del sistema es un archivo que el
+    navegador carga en el primer dibujado. El "medium" (500) se iguala al
+    seminegrita (600) para cargar un archivo menos.
+  */
+  --font-weight-medium: 600;
+
   --color-gray-50: #f9fafb;
   --color-gray-100: #f3f4f6;
   --color-gray-200: #e5e7eb;

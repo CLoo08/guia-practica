@@ -1,21 +1,107 @@
 ---
-import '@/styles/global.css';
+import Layout from '@/layouts/Layout.astro';
 
-const { title = "Página no encontrada" } = Astro.props;
+// Atajos a las secciones principales de la guía.
+const atajos = [
+  { href: '/pasos', titulo: 'Pasos', texto: 'El proceso de la práctica, etapa por etapa.' },
+  { href: '/asesores', titulo: 'Asesores', texto: 'Docentes que pueden asesorarte y cómo contactarlos.' },
+  { href: '/ejemplos', titulo: 'Ejemplos', texto: 'Estructura del anteproyecto y cómo redactarlo.' },
+  { href: '/tips', titulo: 'Tips', texto: 'Consejos de redacción, formato y sustentación.' },
+];
 ---
 
-<!DOCTYPE html>
-<html lang="es">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{title}</title>
-</head>
-<body>
-  <main class="container mx-auto px-4 py-4 text-center">
-    <h1>404 - Página no encontrada</h1>
-    <p>Lo sentimos, la página que estás buscando no existe.</p>
-    <a href="/" class="text-purple-600 hover:underline">Volver al inicio</a>
-  </main>
-</body>
-</html>
+<Layout title="Página no encontrada | GuíaPráctica" description="La página que buscas no existe en GuíaPráctica." noindex>
+  <div class="mx-auto max-w-4xl pt-4 pb-10 sm:pt-10">
+    <p class="m-0 inline-flex items-center rounded-full bg-[#7a1c79]/8 px-3.5 py-1.5 text-sm font-semibold tracking-wide text-[#7a1c79]">
+      Error 404
+    </p>
+    <h1 class="mt-5 mb-0 text-[2.25rem] leading-tight font-bold tracking-tight text-[#7a1c79] sm:text-5xl">
+      No encontramos esta página
+    </h1>
+    <p class="mt-4 mb-0 max-w-2xl text-lg leading-relaxed text-[#4b4453]">
+      Puede que el enlace esté mal escrito o que la página haya cambiado de lugar. Vuelve al inicio o sigue por una de
+      las secciones de la guía.
+    </p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a
+        href="/"
+        class="inline-flex items-center justify-center rounded-xl bg-[#7a1c79] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30"
+      >
+        Volver al inicio
+      </a>
+      <a
+        href="/sugerencias"
+        class="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3 font-semibold text-[#7a1c79] ring-1 ring-[#7a1c79]/20 transition-colors hover:ring-[#7a1c79]/50 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+      >
+        Reportar un enlace roto
+      </a>
+    </div>
+
+    <section
+      aria-labelledby="atajos"
+      class="mt-12 rounded-[1.75rem] bg-white p-6 shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)] ring-1 ring-[#7a1c79]/10 sm:p-8"
+    >
+      <h2 id="atajos" class="m-0 text-xl font-semibold text-[#7a1c79] sm:text-2xl">Quizás buscabas</h2>
+      <ul class="m-0 mt-5 grid list-none gap-3 p-0 sm:grid-cols-2">
+        {
+          atajos.map((a) => (
+            <li class="m-0">
+              <a
+                href={a.href}
+                class="group flex h-full items-start justify-between gap-3 rounded-2xl p-4 ring-1 ring-[#7a1c79]/10 transition-colors hover:bg-[#7a1c79]/5 hover:ring-[#7a1c79]/25 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+              >
+                <span>
+                  <span class="block font-semibold text-[#2b1f2b] group-hover:text-[#7a1c79]">{a.titulo}</span>
+                  <span class="mt-1 block text-sm text-[#6b5f6b]">{a.texto}</span>
+                </span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true" class="mt-0.5 h-5 w-5 shrink-0 text-[#7a1c79]/50 transition-transform group-hover:translate-x-0.5 group-hover:text-[#7a1c79]">
+                  <path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 0 1 .02-1.06L11.168 10 7.23 6.29a.75.75 0 1 1 1.04-1.08l4.5 4.25a.75.75 0 0 1 0 1.08l-4.5 4.25a.75.75 0 0 1-1.06-.02Z" clip-rule="evenodd" />
+                </svg>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  </div>
+</Layout>
+
+<script>
+  // La 404 se genera una sola vez, con los enlaces de Sistemas. Aquí se
+  // apuntan a la facultad del usuario: la de la URL que no existe
+  // (/facultad/civil/...) o, si no, la última que visitó.
+  const FACULTADES = ['cienciasytecnologia', 'civil', 'electrica', 'industrial', 'mecanica'];
+  const SECCIONES = ['/', '/pasos', '/asesores', '/ejemplos', '/tips', '/sugerencias'];
+
+  const deLaUrl = location.pathname.match(/^\/facultad\/([^/]+)/)?.[1];
+  let base = deLaUrl && FACULTADES.includes(deLaUrl) ? `/facultad/${deLaUrl}` : null;
+  if (base === null) {
+    try {
+      const guardada = localStorage.getItem('facultad') ?? '';
+      base = FACULTADES.some((f) => guardada === `/facultad/${f}`) ? guardada : '';
+    } catch {
+      base = '';
+    }
+  }
+
+  if (base) {
+    // Enlaces a las secciones (barra, pie y página), sin tocar los selectores de facultad.
+    document.querySelectorAll<HTMLAnchorElement>('a[href]').forEach((a) => {
+      const href = a.getAttribute('href')!;
+      if (SECCIONES.includes(href) && !a.closest('[data-lista-facultades]')) a.setAttribute('href', base + href);
+    });
+
+    // Selector de facultad: marca la facultad actual y cambia el nombre del botón.
+    document.querySelectorAll<HTMLAnchorElement>('[data-lista-facultades] a').forEach((a) => {
+      if (a.getAttribute('href') === base) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+    const actual = document.querySelector<HTMLAnchorElement>(`#lista-facultades a[href="${base}"]`);
+    const boton = document.querySelector<HTMLButtonElement>('#boton-facultad');
+    const texto = boton && [...boton.childNodes].find((n) => n.nodeType === Node.TEXT_NODE && n.textContent!.trim());
+    if (actual && boton && texto) {
+      texto.textContent = actual.dataset.corto!;
+      boton.setAttribute('aria-label', `${actual.textContent!.trim()}. Cambiar de facultad`);
+    }
+  }
+</script>
