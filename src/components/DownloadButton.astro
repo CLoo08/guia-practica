@@ -1,5 +1,6 @@
 ---
 // Enlace para descargar un documento (modelos de cartas y formularios).
+// Debajo del texto muestra el formato del archivo, p. ej. «Word (.docx)».
 interface Props {
   fileUrl: string;
   fileName: string;
@@ -9,17 +10,27 @@ interface Props {
 
 const { fileUrl, fileName, text, id } = Astro.props;
 const extension = fileUrl.slice(fileUrl.lastIndexOf('.')).toLowerCase();
+const nombresFormato: Record<string, string> = {
+  '.doc': 'Word',
+  '.docx': 'Word',
+  '.pdf': 'PDF',
+  '.xls': 'Excel',
+  '.xlsx': 'Excel',
+};
+const formato = nombresFormato[extension] ? `${nombresFormato[extension]} (${extension})` : extension;
 ---
 
 <a
   href={fileUrl}
   download={fileName}
   id={id?.replace(/^#/, '')}
-  class="boton-descarga mt-1 mb-4 inline-flex items-center gap-2.5 rounded-xl bg-white px-4 py-2.5 text-[0.9375rem] font-semibold text-[#7a1c79] no-underline ring-1 ring-[#7a1c79]/25 transition-colors hover:bg-[#f6f0f6] hover:ring-[#7a1c79]/50 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+  class="boton-descarga mt-1 mb-4 inline-flex items-center gap-3 rounded-xl bg-white px-4 py-2.5 text-[0.9375rem] font-semibold text-[#7a1c79] no-underline ring-1 ring-[#7a1c79]/25 transition-colors hover:bg-[#f6f0f6] hover:ring-[#7a1c79]/50 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
 >
   <svg class="h-5 w-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2 M7 11l5 5l5 -5 M12 4v12" />
   </svg>
-  <span>{text}</span>
-  <span class="text-sm font-medium text-[#6b5f6b]">{extension}</span>
+  <span class="flex flex-col leading-snug">
+    <span>{text}</span>
+    <span class="text-xs font-medium text-[#6b5f6b]">{formato}</span>
+  </span>
 </a>
