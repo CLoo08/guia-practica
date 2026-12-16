@@ -1,4 +1,5 @@
 ---
+import { basePathDe } from '@/data/facultades.js';
 // Página de Asesores compartida por todas las facultades. Los datos de cada
 // facultad (src/data/data-*.json) vienen de docentes.utp.ac.pa.
 import TarjetaAsesor from '@/components/asesores/TarjetaAsesor.astro';
@@ -23,7 +24,7 @@ interface Props {
 const { docentes, facultad, logo } = Astro.props;
 
 const ruta = Astro.url.pathname;
-const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
+const basePath = basePathDe(ruta);
 const POR_PAGINA = 12;
 const SIN_DEPARTAMENTO = 'Sin departamento';
 

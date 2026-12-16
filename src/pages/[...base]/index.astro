@@ -1,0 +1,14 @@
+---
+// Inicio de cada facultad: / (Sistemas) y /facultad/<slug>.
+import Layout from '@/layouts/Layout.astro';
+import InicioPagina from '@/components/InicioPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+import { docentesDe } from '@/data/docentes.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+---
+
+<Layout title="GuíaPráctica | Práctica profesional en la UTP">
+	<InicioPagina facultad={facultad.nombre} logo={facultad.logo} docentes={docentesDe(facultad)} />
+</Layout>

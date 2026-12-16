@@ -1,4 +1,5 @@
 ---
+import { basePathDe } from '@/data/facultades.js';
 // Página de inicio compartida por todas las facultades.
 interface Props {
   facultad: string;
@@ -9,7 +10,7 @@ interface Props {
 const { facultad, logo, docentes } = Astro.props;
 
 const ruta = Astro.url.pathname;
-const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
+const basePath = basePathDe(ruta);
 const totalAsesores = docentes.filter((d) => d.activo === true).length;
 
 // El recorrido de un estudiante por la guía, en el orden en que lo necesita.

@@ -1,4 +1,5 @@
 ---
+import { basePathDe, facultadDeRuta } from '@/data/facultades.js';
 // Estructura de la página de Pasos: encabezado, índice con avance y la línea
 // de recorrido. Cada página pasa sus pasos (para el índice) y los <Paso> en el slot.
 interface Props {
@@ -8,16 +9,9 @@ interface Props {
 const { pasos } = Astro.props;
 
 const ruta = Astro.url.pathname;
-const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
-const facultades: Record<string, string> = {
-  '': 'Facultad de Ingeniería de Sistemas Computacionales',
-  '/facultad/cienciasytecnologia': 'Facultad de Ciencias y Tecnología',
-  '/facultad/civil': 'Facultad de Ingeniería Civil',
-  '/facultad/electrica': 'Facultad de Ingeniería Eléctrica',
-  '/facultad/industrial': 'Facultad de Ingeniería Industrial',
-  '/facultad/mecanica': 'Facultad de Ingeniería Mecánica',
-};
-const facultad = facultades[basePath] ?? facultades[''];
+const basePath = basePathDe(ruta);
+const facultadActual = facultadDeRuta(ruta);
+const facultad = facultadActual.nombre;
 const total = pasos.length;
 ---
 

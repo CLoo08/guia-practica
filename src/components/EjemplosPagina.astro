@@ -1,4 +1,5 @@
 ---
+import { basePathDe } from '@/data/facultades.js';
 // Página de Ejemplos compartida por todas las facultades: guía de consulta
 // para redactar el anteproyecto.
 import {
@@ -25,7 +26,7 @@ const partes = sistemas ? partesSistemas : partesGenerales;
 const anexos = sistemas ? anexosSistemas : anexosGenerales;
 
 const ruta = Astro.url.pathname;
-const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
+const basePath = basePathDe(ruta);
 
 const tarjeta =
   'seccion mt-0 scroll-mt-28 rounded-[1.5rem] bg-white p-5 shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)] ring-1 ring-[#7a1c79]/10 sm:p-8';

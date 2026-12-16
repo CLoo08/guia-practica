@@ -1,11 +1,15 @@
 ---
 import Layout from '@/layouts/Layout.astro';
 import EjemplosPagina from '@/components/EjemplosPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
 ---
 
 <Layout
 	title="Ejemplos | GuíaPráctica"
 	description="Estructura del anteproyecto de práctica profesional, cómo redactar la introducción y los objetivos, y ejemplos de objetivos, plan de contenido y cronograma."
 >
-	<EjemplosPagina sistemas />
+	<EjemplosPagina sistemas={facultad.slug === 'sistemas'} />
 </Layout>

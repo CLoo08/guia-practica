@@ -1,8 +1,9 @@
 ---
+import { basePathDe } from '@/data/facultades.js';
 // Pie de página con el mismo lenguaje que la barra: una tarjeta blanca y
 // redondeada, separada de los bordes.
 const ruta = Astro.url.pathname;
-const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
+const basePath = basePathDe(ruta);
 
 const enlaces = [
   { href: `${basePath}/pasos`, texto: 'Pasos' },

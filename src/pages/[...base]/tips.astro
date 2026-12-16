@@ -1,6 +1,9 @@
 ---
 import Layout from '@/layouts/Layout.astro';
 import TipsPagina from '@/components/TipsPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
 ---
 
 <Layout
