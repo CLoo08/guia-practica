@@ -1,150 +1,21 @@
 ---
+// Los pasos de Mecánica están en src/content/pasos/mecanica.mdx.
+import { getEntry, render } from 'astro:content';
 import Layout from '@/layouts/Layout.astro';
 import PasosPagina from '@/components/pasos/PasosPagina.astro';
-import Paso from '@/components/pasos/Paso.astro';
-import DownloadButton from '@/components/DownloadButton.astro';
-import Nota from '@/components/Nota.astro';
+import { componentesPasos } from '@/components/pasos/mdx/index.js';
 
-// Basado en el «Procedimiento de Práctica Profesional» de la FIM y en los
-// formularios de fim.utp.ac.pa/secretaria-academica.
-const paginaFormularios = 'https://fim.utp.ac.pa/secretaria-academica';
-
-const navItems = [
-  { href: "#requisitos-academicos", text: "Requisitos académicos previos" },
-  { href: "#inscripcion-solicitud", text: "Inscripción de la solicitud" },
-  { href: "#asesor-supervisor", text: "Asesor y supervisor" },
-  { href: "#propuesta", text: "Confección de la propuesta" },
-  { href: "#envio-propuesta", text: "Envío de la propuesta" },
-  { href: "#seguro", text: "Seguro de la universidad" },
-  { href: "#aprobacion-convenio", text: "Aprobación, convenio e inicio de la práctica" },
-  { href: "#evaluaciones-mensuales", text: "Evaluaciones mensuales" },
-  { href: "#informe-final", text: "Elaboración del informe final" },
-  { href: "#solicitud-sustentacion", text: "Solicitud de sustentación y antiplagio" }
-];
+const entrada = await getEntry('pasos', 'mecanica');
+if (!entrada) throw new Error('Falta src/content/pasos/mecanica.mdx');
+const { Content, remarkPluginFrontmatter } = await render(entrada);
+const pasos = (remarkPluginFrontmatter.pasos as { id: string; titulo: string }[]).map((p) => ({
+  href: `#${p.id}`,
+  text: p.titulo,
+}));
 ---
 
-<Layout title="GuíaPráctica FIM - Pasos Detallados">
-
-  <PasosPagina pasos={navItems}>
-      {navItems.map((item, index) => (
-        <Paso id={item.href.substring(1)} numero={index + 1} titulo={item.text}>
-          {item.href === "#requisitos-academicos" && (
-            <>
-              <p>Revisa en tu historial de notas (sitio web de matrícula) que cumples con:</p>
-              <ul class="list-disc ml-6 space-y-2">
-                <li>Todas las asignaturas aprobadas hasta el <span class="destacado font-bold">cuarto año</span> (ingenierías) o el <span class="destacado font-bold">tercer año</span> (licenciaturas).</li>
-                <li>Índice académico de al menos <span class="destacado font-bold">1.0</span>.</li>
-              </ul>
-            </>
-          )}
-          {item.href === "#inscripcion-solicitud" && (
-            <>
-              <p>
-                Inscribe tu solicitud de práctica profesional en el formulario en línea «Solicitud de Tesis o Prácticas Profesionales como Trabajo de Graduación» de la
-                <a href={paginaFormularios} target="_blank" rel="noopener noreferrer">página de la Secretaría Académica</a> (necesitas tener activo tu correo UTP).
-              </p>
-              <p>Luego entrega en la Secretaría Académica:</p>
-              <ul class="list-disc ml-6 space-y-2">
-                <li>El formulario de solicitud de trabajo de graduación (Word o PDF).</li>
-                <li>Copia de tu cédula.</li>
-                <li>Tus créditos oficiales o no oficiales.</li>
-              </ul>
-              <p class="mt-4">
-                Tu coordinador de carrera hace la evaluación académica y, cuando la Vicedecana Académica la aprueba, recibes una <span class="destacado font-bold">nota que indica que puedes presentar tu propuesta</span>.
-                Envía también los datos de la empresa y el nombre de su representante legal para preparar el convenio.
-              </p>
-              <DownloadButton
-                fileUrl="/documentos/mecanica/solicitud-trabajo-graduacion.doc"
-                fileName="FORMULARIO DE SOLICITUD DE TRABAJO DE GRADUACIÓN FIM.doc"
-                text="Descarga el formulario de solicitud"
-              />
-            </>
-          )}
-          {item.href === "#asesor-supervisor" && (
-            <p>
-              Necesitas un asesor académico de la universidad: contacta a un profesor, explícale tu tema y pídele que te asesore. En la empresa, un ingeniero será tu supervisor.
-            </p>
-          )}
-          {item.href === "#propuesta" && (
-            <>
-              <p>Elabora la propuesta con tu asesor y tu supervisor. Debe contener:</p>
-              <ol class="list-decimal ml-6 space-y-2">
-                <li>Portada de presentación.</li>
-                <li>Descripción de la empresa: nombre, ubicación y funciones.</li>
-                <li>
-                  Descripción de la práctica: puesto, horario, nombre y cargo del supervisor (con su currículum y copias de su diploma e idoneidad), actividades, objetivos generales y específicos,
-                  justificación, delimitaciones y metodología.
-                </li>
-                <li>Estructura capitular.</li>
-                <li>Cronograma de actividades en formato Gantt.</li>
-                <li>Referencias bibliográficas en formato APA (7.ª edición).</li>
-                <li>Anexos.</li>
-              </ol>
-            </>
-          )}
-          {item.href === "#envio-propuesta" && (
-            <p>
-              Envía la propuesta a <span class="destacado font-bold">academica.fim@utp.ac.pa</span> con una nota dirigida a la Vicedecana Académica, firmada por ti y tu asesor, en la que la sometes a evaluación ante la Comisión Evaluadora.
-            </p>
-          )}
-          {item.href === "#seguro" && (
-            <>
-              <p>
-                Para entrar a la empresa debes tener el seguro de la universidad. Si tienes matrícula vigente, ya está incluido en tu constancia de matrícula; si no, paga B/. 3.00 por semestre.
-              </p>
-              <p>
-                Para obtener el documento del seguro, escribe a <span class="font-semibold">bienestar.estudiantil@utp.ac.pa</span> y adjunta la nota que indica que puedes presentar tu propuesta.
-              </p>
-            </>
-          )}
-          {item.href === "#aprobacion-convenio" && (
-            <>
-              <p>
-                Cuando aprueben tu propuesta, recibirás la nota de aprobación y el formulario de evaluación mensual. Consulta con la empresa quién firmará el convenio y envía sus datos a la facultad.
-              </p>
-              <p>
-                Los <span class="destacado font-bold">seis meses</span> de práctica empiezan cuando se aprueba tu tema y se confecciona el convenio. Mantén comunicación constante con tu asesor sobre tus avances.
-              </p>
-            </>
-          )}
-          {item.href === "#evaluaciones-mensuales" && (
-            <p>
-              Cada mes, tu supervisor llena el formulario de evaluación mensual que te envía la facultad. Necesitarás las <span class="destacado font-bold">seis evaluaciones</span> para solicitar la sustentación.
-            </p>
-          )}
-          {item.href === "#informe-final" && (
-            <>
-              <p>Al terminar los seis meses, redacta el informe final con referencias en formato APA (7.ª edición) y este formato:</p>
-              <ul class="list-disc ml-6 space-y-2">
-                <li>Papel bond blanco de 20 libras con 25 % de algodón, tamaño carta.</li>
-                <li>Letra Arial o Times New Roman de 12 puntos, a espacio y medio o doble.</li>
-                <li>Márgenes: 1½" arriba y a la izquierda, 1" a la derecha y abajo.</li>
-                <li>Número de página en el centro de la parte superior, desde el cuerpo del trabajo. La primera hoja, el agradecimiento y la dedicatoria no llevan número impreso.</li>
-                <li>Empastado con portada color vino.</li>
-              </ul>
-              <p class="mt-4">Un profesor de español debe revisar el documento y darte una certificación de revisión.</p>
-            </>
-          )}
-          {item.href === "#solicitud-sustentacion" && (
-            <>
-              <p>Envía a tu asesor por correo:</p>
-              <ul class="list-disc ml-6 space-y-2">
-                <li>La carta de aprobación de tu propuesta.</li>
-                <li>Copia de tu cédula.</li>
-                <li>El informe final en PDF.</li>
-                <li>La certificación de revisión del profesor de español.</li>
-                <li>Las seis evaluaciones mensuales de la empresa.</li>
-              </ul>
-              <p class="mt-4">
-                Tu asesor revisa el documento y, si lo aprueba, envía todo a tgraduacion.fim@utp.ac.pa (con copia a academica.fim@utp.ac.pa) con una carta de solicitud de sustentación dirigida a la Vicedecana Académica.
-                La facultad también tiene un formulario en línea de «Solicitud de Sustentación» en su <a href={paginaFormularios} target="_blank" rel="noopener noreferrer">página</a>.
-              </p>
-              <Nota title="Antiplagio" tipo="aviso">
-                <p>El Vicedecanato envía tu informe a un programa antiplagio. La similitud no debe superar el <span class="font-semibold">21 %</span> para que se apruebe la sustentación.</p>
-              </Nota>
-            </>
-          )}
-        </Paso>
-      ))}
+<Layout title={entrada.data.title}>
+  <PasosPagina pasos={pasos}>
+    <Content components={componentesPasos} />
   </PasosPagina>
 </Layout>
