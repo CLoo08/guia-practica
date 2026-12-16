@@ -61,3 +61,30 @@
     cursor: pointer;
   }
 }
+
+/*
+ * Brillo de carga para las imágenes: la clase .esqueleto pinta un fondo con
+ * un destello que se mueve mientras la imagen descarga, y el script de
+ * Layout.astro la quita cuando termina (o falla). Va fuera de las capas de
+ * Tailwind para ganarle al bg-* de la propia imagen mientras está cargando.
+ */
+.esqueleto {
+  background: linear-gradient(100deg, #f3ebf3 40%, #fcf9fc 50%, #f3ebf3 60%) #f3ebf3;
+  background-size: 200% 100%;
+  animation: esqueleto 1.4s ease-in-out infinite;
+}
+
+@keyframes esqueleto {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .esqueleto {
+    animation: none;
+  }
+}

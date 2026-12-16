@@ -283,6 +283,17 @@ const imagenSocial = new URL('/imagenes/logo_utp.webp', Astro.site);
 		}
 	}
 </style>
+<script>
+  // Quita el brillo de carga (.esqueleto) de cada imagen cuando termina de
+  // descargar o falla. Las diferidas (loading="lazy") lo pierden al cargar.
+  const quitarEsqueleto = (img: HTMLImageElement) => img.classList.remove('esqueleto');
+  document.querySelectorAll<HTMLImageElement>('img.esqueleto').forEach((img) => {
+    if (img.complete) return quitarEsqueleto(img);
+    img.addEventListener('load', () => quitarEsqueleto(img), { once: true });
+    img.addEventListener('error', () => quitarEsqueleto(img), { once: true });
+  });
+</script>
+
 <!--
   Sección de JavaScript:
   - Funcionalidad del modal para imágenes con clase "zoom-img".
