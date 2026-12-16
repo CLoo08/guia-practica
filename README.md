@@ -2,6 +2,8 @@
 
 Guía paso a paso para hacer la **práctica profesional como trabajo de graduación** en la Universidad Tecnológica de Panamá (UTP).
 
+<img width="1912" height="906" alt="image" src="https://github.com/user-attachments/assets/23dd094b-bac0-4a2e-8ca1-bc5349fa751f" />
+
 Sitio: https://guiapractica.vercel.app
 
 Cada facultad tiene su propia versión de la guía:
