@@ -1,19 +1,10 @@
 ---
+import { basePathDe, facultadDeRuta, facultades } from '@/data/facultades.js';
 // Barra de navegación: una pastilla fija y centrada. Al desplazarse, se vuelve
 // semitransparente y difumina el contenido que pasa por debajo.
 const ruta = Astro.url.pathname;
-const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
-
-// Sistemas vive en la raíz; el resto, en /facultad/<nombre>.
-const facultades = [
-  { href: '/', nombre: 'Facultad de Ingeniería de Sistemas Computacionales', corto: 'Sistemas' },
-  { href: '/facultad/cienciasytecnologia', nombre: 'Facultad de Ciencias y Tecnología', corto: 'Ciencias y Tecnología' },
-  { href: '/facultad/civil', nombre: 'Facultad de Ingeniería Civil', corto: 'Civil' },
-  { href: '/facultad/electrica', nombre: 'Facultad de Ingeniería Eléctrica', corto: 'Eléctrica' },
-  { href: '/facultad/industrial', nombre: 'Facultad de Ingeniería Industrial', corto: 'Industrial' },
-  { href: '/facultad/mecanica', nombre: 'Facultad de Ingeniería Mecánica', corto: 'Mecánica' },
-];
-const facultadActual = facultades.find((f) => f.href === (basePath || '/')) ?? facultades[0];
+const basePath = basePathDe(ruta);
+const facultadActual = facultadDeRuta(ruta);
 
 const enlaces = [
   { href: `${basePath}/pasos`, texto: 'Pasos' },
@@ -74,7 +65,7 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
           facultades.map((f) => (
             <li class="m-0">
               <a
-                href={f.href}
+                href={f.basePath || '/'}
                 data-corto={f.corto}
                 aria-current={f === facultadActual ? 'page' : undefined}
                 class="block rounded-2xl px-4 py-2.5 text-[0.9375rem] text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:font-semibold aria-[current=page]:text-[#7a1c79]"
@@ -126,7 +117,7 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
           facultades.map((f) => (
             <li class="m-0">
               <a
-                href={f.href}
+                href={f.basePath || '/'}
                 aria-current={f === facultadActual ? 'page' : undefined}
                 class="group flex items-center justify-between gap-3 rounded-2xl px-4 py-2.5 text-[0.9375rem] text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:font-semibold aria-[current=page]:text-[#7a1c79]"
               >

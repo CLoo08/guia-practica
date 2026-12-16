@@ -1,0 +1,12 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import FormSugerencias from '@/components/FormSugerencias.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+---
+
+<Layout title="Sugerencias | GuíaPráctica">
+	<FormSugerencias facultad={facultad.nombre} logo={facultad.logo} />
+</Layout>

@@ -12,6 +12,7 @@
 //   porque cambió su HTML), no se escribe nada y el script termina con error.
 
 import { readFile, writeFile } from 'node:fs/promises';
+import { facultades } from '../src/data/facultades.js';
 
 const SITIO = 'https://docentes.utp.ac.pa';
 const AGENTE = 'Mozilla/5.0 (compatible; actualizador-docentes)';
@@ -21,14 +22,8 @@ const MINIMO_RELATIVO = 0.6; // si llegan menos del 60 % de los docentes del JSO
 const FOTO_POR_DEFECTO = '../../imagenes/default_portrait.webp';
 const SIN_DEPARTAMENTO = 'Sin departamento';
 
-const FACULTADES = [
-  { archivo: 'data-sistemas.json', unidad: 'FACULTAD DE ING. DE SISTEMAS COMPUTACIONALES' },
-  { archivo: 'data-cienciasytecnologia.json', unidad: 'FACULTAD DE CIENCIAS Y TECNOLOGIA' },
-  { archivo: 'data-civil.json', unidad: 'FACULTAD DE INGENIERIA CIVIL' },
-  { archivo: 'data-electrica.json', unidad: 'FACULTAD DE INGENIERIA ELECTRICA' },
-  { archivo: 'data-industrial.json', unidad: 'FACULTAD DE INGENIERIA INDUSTRIAL' },
-  { archivo: 'data-mecanica.json', unidad: 'FACULTAD DE INGENIERIA MECANICA' },
-];
+// Archivo JSON y unidad de docentes.utp.ac.pa de cada facultad, desde el registro único.
+const FACULTADES = facultades.map((f) => ({ archivo: f.archivoDocentes, unidad: f.unidad }));
 
 const esperar = (ms) => new Promise((r) => setTimeout(r, ms));
 

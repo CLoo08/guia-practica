@@ -1,10 +1,11 @@
 ---
+import { basePathDe } from '@/data/facultades.js';
 // Página de Tips compartida por todas las facultades.
 import { temas } from '@/data/tips-data.js';
 
 // Ruta base de la facultad (Sistemas vive en la raíz) para enlazar a sus Pasos.
 const ruta = Astro.url.pathname;
-const basePath = ruta.startsWith('/facultad/') ? ruta.split('/').slice(0, 3).join('/') : '';
+const basePath = basePathDe(ruta);
 
 // Trazos de los íconos (24×24, estilo de línea).
 const iconos = {
