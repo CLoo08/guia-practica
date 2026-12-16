@@ -2,8 +2,8 @@
 // Un paso de la línea de recorrido. Va dentro de <PasosPagina>.
 interface Props {
   id: string;
-  /** En los pasos escritos en MDX lo pone src/utils/plugin-pasos.mjs. */
-  numero: number | string;
+  /** Lo pone src/utils/plugin-pasos.mjs según el orden de los pasos en el MDX. */
+  numero: string;
   titulo: string;
 }
 
