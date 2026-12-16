@@ -36,8 +36,7 @@ Necesitas Node.js 26 y pnpm 10.
 
 ```sh
 pnpm install
-cp .env.example .env   # y rellena los valores (ver «Variables de entorno»)
-pnpm dev               # http://localhost:4321
+pnpm dev      # http://localhost:4321
 ```
 
 | Comando | Qué hace |
@@ -45,18 +44,6 @@ pnpm dev               # http://localhost:4321
 | `pnpm dev` | Servidor de desarrollo en `localhost:4321` |
 | `pnpm build` | Genera el sitio en `dist/` |
 | `pnpm actualizar-docentes` | Actualiza los JSON de docentes desde docentes.utp.ac.pa |
-
-## Variables de entorno
-
-Solo las necesita el formulario de sugerencias. El resto del sitio funciona sin ellas.
-
-| Variable | Para qué |
-| --- | --- |
-| `RESEND_API_KEY` | Clave de la API de Resend |
-| `SUGGESTIONS_TO_EMAIL` | Correo que recibe las sugerencias |
-| `SUGGESTIONS_FROM_EMAIL` | Opcional. Remitente de un dominio verificado en Resend |
-
-En producción se configuran en el proyecto de Vercel. Nunca subas el archivo `.env` al repositorio.
 
 ## Estructura
 
