@@ -52,6 +52,9 @@ pnpm dev      # http://localhost:4321
 ```text
 src/
 ├── components/        Componentes de las páginas (pasos, asesores, botones, etc.)
+│   └── pasos/mdx/     Componentes que se pueden usar dentro de los pasos
+├── content/
+│   └── pasos/         Pasos de cada facultad en MDX (<slug>.mdx)
 ├── data/
 │   ├── facultades.js  Registro de las facultades: nombre, logo, ruta y JSON de docentes
 │   ├── docentes.js    Carga los docentes de cada facultad
@@ -60,25 +63,58 @@ src/
 │   └── tips-data.js
 ├── layouts/           Plantilla común (cabecera, metadatos, pie)
 ├── pages/
-│   ├── [...base]/     Inicio, asesores, ejemplos, tips y sugerencias de todas las facultades
-│   ├── facultad/      Pasos de cada facultad (salvo Sistemas)
-│   ├── pasos.astro    Pasos de Sistemas
+│   ├── [...base]/     Todas las páginas de todas las facultades (inicio, pasos, asesores, etc.)
 │   └── api/           Endpoint del formulario de sugerencias
-└── styles/
+├── styles/
+└── utils/
+    └── plugin-pasos.mjs  Numera los pasos y arma el índice al compilar
 scripts/
-└── actualizar-docentes.mjs
+├── actualizar-docentes.mjs
+└── generar-cronograma.mjs  Genera la imagen del ejemplo de cronograma
 public/
 ├── documentos/        Formularios y modelos que se descargan desde los pasos
 └── imagenes/
 ```
 
-Las páginas que comparten todas las facultades se generan desde `src/pages/[...base]/` con la lista de `src/data/facultades.js`. Sistemas vive en la raíz (`/`) y las demás en `/facultad/<slug>`.
+Las páginas de todas las facultades se generan desde `src/pages/[...base]/` con la lista de `src/data/facultades.js`. Sistemas vive en la raíz (`/`) y las demás en `/facultad/<slug>`.
 
 ## Tareas comunes
 
 ### Editar los pasos de una facultad
 
-Los pasos están en `src/pages/facultad/<slug>/pasos.astro` (los de Sistemas, en `src/pages/pasos.astro`). No cambies el `id` de un paso que ya existe: es la clave con la que se guarda qué pasos marcó cada estudiante.
+Los pasos de cada facultad están en `src/content/pasos/<slug>.mdx` (por ejemplo, `sistemas.mdx` o `civil.mdx`). MDX es Markdown que además acepta componentes: el texto se escribe como Markdown normal y cada paso va dentro de un `<Paso>`.
+
+```mdx
+---
+title: GuíaPráctica - Pasos de la Facultad de Ingeniería Civil
+description: Texto para buscadores (opcional).
+---
+
+<Paso id="busqueda-empresa" titulo="Búsqueda de la empresa">
+
+Lo primero es **encontrar la empresa**. Puedes revisar la [bolsa de trabajo](https://bolsadetrabajo.utp.ac.pa/).
+
+1. Un punto.
+2. Otro punto.
+
+</Paso>
+```
+
+- **Número e índice**: los pasos se numeran solos en el orden del archivo y el índice lateral se arma con sus títulos. Para reordenar, mueve el bloque completo.
+- **`id`**: obligatorio y único en el archivo. No cambies el `id` de un paso que ya existe: es la clave con la que se guarda qué pasos marcó cada estudiante. Si dos pasos repiten `id`, el build falla.
+- **Etiquetas en su propia línea**: escribe `<Paso ...>` y `</Paso>` (también `<Nota>`) cada una en su línea, separadas del texto por una línea en blanco. Si van en la misma línea que el texto, lo de adentro no admite párrafos ni listas.
+- **Enlaces**: los que van a otros sitios se abren en una pestaña nueva automáticamente.
+
+Componentes disponibles dentro de los pasos:
+
+| Componente | Para qué |
+| --- | --- |
+| `<Nota title="..." tipo="aviso">` | Recuadro de nota. Sin `tipo` es informativa; `tipo="aviso"` la muestra como advertencia |
+| `<DownloadButton fileUrl="/documentos/..." fileName="..." text="..." />` | Botón para descargar un documento de `public/documentos/` |
+| `<Descargas>` | Agrupa varios `DownloadButton` uno al lado del otro |
+| `<VerPaso paso="id" />` | Escribe «ver paso N» con el número actual de ese paso y un enlace. Si el `id` no existe, el build falla |
+
+Para imágenes se usa `<img>` con `width`, `height` y `loading="lazy"` (Markdown no permite indicar el tamaño). Los componentes se registran en `src/components/pasos/mdx/index.js`.
 
 ### Actualizar los docentes
 
@@ -90,9 +126,9 @@ También se puede correr a mano con `pnpm actualizar-docentes` o desde la pesta�
 
 1. Agrega la facultad a `src/data/facultades.js`.
 2. Agrega su JSON de docentes en `src/data/` y su logo en `public/imagenes/logos_facultades/`.
-3. Crea su página de pasos.
+3. Crea sus pasos en `src/content/pasos/<slug>.mdx`, con el mismo `slug` del registro.
 
-El inicio, los asesores, los ejemplos, los tips, las sugerencias, la barra de navegación y el script de docentes la toman del registro.
+Todas las páginas, la barra de navegación y el script de docentes la toman del registro. Si falta el archivo de pasos, el build falla indicándolo.
 
 ## Despliegue
 
