@@ -1,0 +1,12 @@
+---
+// Referencia a otro paso: <VerPaso paso="id-del-paso" /> muestra «ver paso N»
+// enlazado a ese paso. El número lo pone src/utils/plugin-pasos.mjs.
+interface Props {
+  paso: string;
+  numero: string;
+}
+
+const { paso, numero } = Astro.props;
+---
+
+<a href={`#${paso}`}>ver paso {numero}</a>
