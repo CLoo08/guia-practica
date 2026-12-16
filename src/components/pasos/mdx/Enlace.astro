@@ -1,0 +1,7 @@
+---
+// Enlace del Markdown de los pasos: los externos se abren en otra pestaña.
+const { href = '', ...resto } = Astro.props;
+const externo = /^https?:\/\//.test(href);
+---
+
+<a href={href} {...resto} {...(externo ? { target: '_blank', rel: 'noopener noreferrer' } : {})}><slot /></a>
