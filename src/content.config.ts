@@ -9,6 +9,8 @@ const pasos = defineCollection({
   schema: z.object({
     /** Título de la pestaña del navegador. */
     title: z.string(),
+    /** Descripción para buscadores; si falta, se usa la general del sitio. */
+    description: z.string().optional(),
   }),
 });
 

@@ -1,12 +1,18 @@
 ---
-// Los pasos de Mecánica están en src/content/pasos/mecanica.mdx.
+// Pasos de cada facultad: / (Sistemas) y /facultad/<slug>. El contenido está en
+// src/content/pasos/<slug>.mdx; src/utils/plugin-pasos.mjs numera los pasos y
+// arma la lista del índice.
 import { getEntry, render } from 'astro:content';
 import Layout from '@/layouts/Layout.astro';
 import PasosPagina from '@/components/pasos/PasosPagina.astro';
 import { componentesPasos } from '@/components/pasos/mdx/index.js';
+import { rutasDeFacultades } from '@/data/facultades.js';
 
-const entrada = await getEntry('pasos', 'mecanica');
-if (!entrada) throw new Error('Falta src/content/pasos/mecanica.mdx');
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+
+const entrada = await getEntry('pasos', facultad.slug);
+if (!entrada) throw new Error(`Falta src/content/pasos/${facultad.slug}.mdx`);
 const { Content, remarkPluginFrontmatter } = await render(entrada);
 const pasos = (remarkPluginFrontmatter.pasos as { id: string; titulo: string }[]).map((p) => ({
   href: `#${p.id}`,
@@ -14,7 +20,7 @@ const pasos = (remarkPluginFrontmatter.pasos as { id: string; titulo: string }[]
 }));
 ---
 
-<Layout title={entrada.data.title}>
+<Layout title={entrada.data.title} description={entrada.data.description}>
   <PasosPagina pasos={pasos}>
     <Content components={componentesPasos} />
   </PasosPagina>
