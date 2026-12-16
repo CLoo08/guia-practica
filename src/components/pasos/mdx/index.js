@@ -4,6 +4,7 @@ import Paso from '@/components/pasos/Paso.astro';
 import Nota from '@/components/Nota.astro';
 import DownloadButton from '@/components/DownloadButton.astro';
 import Enlace from './Enlace.astro';
+import Descargas from './Descargas.astro';
 import Destacado from './Destacado.astro';
 import ListaVinetas from './ListaVinetas.astro';
 import ListaNumerada from './ListaNumerada.astro';
@@ -12,6 +13,7 @@ export const componentesPasos = {
   Paso,
   Nota,
   DownloadButton,
+  Descargas,
   a: Enlace,
   strong: Destacado,
   ul: ListaVinetas,
