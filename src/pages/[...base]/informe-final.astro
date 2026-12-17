@@ -11,5 +11,5 @@ const { facultad } = Astro.props;
 	title="Informe final | GuíaPráctica"
 	description="Estructura del informe final de práctica profesional, cómo redactar cada parte a partir del anteproyecto, qué evidencias guardar y qué revisar antes de entregarlo."
 >
-	<InformeFinalPagina sistemas={facultad.slug === 'sistemas'} />
+	<InformeFinalPagina facultad={facultad} />
 </Layout>

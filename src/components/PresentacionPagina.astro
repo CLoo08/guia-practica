@@ -4,8 +4,11 @@ import GuiaConIndice from '@/components/guia/GuiaConIndice.astro';
 import Seccion from '@/components/guia/Seccion.astro';
 import Ejemplo from '@/components/guia/Ejemplo.astro';
 import Cierre from '@/components/guia/Cierre.astro';
+import EnTuFacultad from '@/components/guia/EnTuFacultad.astro';
+import { porFacultad } from '@/data/informe-presentacion-facultades.js';
 // Página de la presentación (sustentación), compartida por todas las
 // facultades. Desde «Cómo hablar en tu presentación», consejos de oratoria.
+// Lo propio de cada facultad (duración, nota, criterios) sale de porFacultad.
 import {
   secciones,
   bloques,
@@ -17,11 +20,12 @@ import {
 } from '@/data/presentacion-data.js';
 
 interface Props {
-  /** Sistemas (FISC): muestra lo que dice su reglamento. */
-  sistemas?: boolean;
+  /** Facultad del estudiante (de src/data/facultades.js). */
+  facultad: { slug: string; nombre: string };
 }
 
-const { sistemas = false } = Astro.props;
+const { facultad } = Astro.props;
+const datos = porFacultad[facultad.slug];
 const basePath = basePathDe(Astro.url.pathname);
 
 const subtitulo = 'mt-7 mb-0 text-lg font-semibold text-[#7a1c79]';
@@ -51,17 +55,32 @@ const subtitulo = 'mt-7 mb-0 text-lg font-semibold text-[#7a1c79]';
         <p class="mt-1 mb-0 text-[0.9375rem]">El tribunal decide la nota en privado y te la comunica al terminar.</p>
       </li>
     </ol>
-    {sistemas ? (
+    <p>La duración, el peso en la nota y lo que evalúa el tribunal cambian por facultad:</p>
+    <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
       <p>
-        En la FISC, el Reglamento de Trabajo de Graduación fija la exposición en <strong>30 a 45 minutos</strong>, y la
-        nota mínima para aprobar es <strong>C</strong>.
+        <strong>Duración:</strong>{' '}
+        {datos.duracion ?? 'la facultad no la publica en sus documentos. Pregúntale a tu asesor cuánto tiempo tendrás.'}
       </p>
-    ) : (
-      <p>
-        El tiempo de la exposición y los criterios de evaluación cambian por facultad. Revisa los
-        <a href={`${basePath}/pasos`}>pasos de tu facultad</a> y pregúntale a tu asesor.
-      </p>
-    )}
+      {datos.nota && (
+        <p>
+          <strong>Nota final:</strong>{' '}
+          {datos.nota.map(([parte, porcentaje]) => `${parte[0].toLowerCase()}${parte.slice(1)} ${porcentaje} %`).join(', ')}.
+          {datos.notaMinima && ` La nota mínima para aprobar es ${datos.notaMinima}.`}
+        </p>
+      )}
+      {datos.criteriosOral ? (
+        <>
+          <p class="mb-2"><strong>En la exposición, el tribunal evalúa:</strong></p>
+          <ul>
+            {datos.criteriosOral.map((c) => <li>{c}</li>)}
+          </ul>
+        </>
+      ) : (
+        <p>
+          La facultad no publica los criterios de la exposición oral: pídele a tu asesor el formulario de evaluación.
+        </p>
+      )}
+    </EnTuFacultad>
     <p>
       El tribunal ya leyó tu informe. La sustentación no es para repetirlo, sino para demostrar que dominas tu proyecto
       y que puedes explicarlo con claridad.
@@ -71,7 +90,7 @@ const subtitulo = 'mt-7 mb-0 text-lg font-semibold text-[#7a1c79]';
   <Seccion id="estructura" titulo="Estructura de la presentación">
     <p class="mt-3">
       Sigue el orden del informe, pero con menos detalle. Estos tiempos son una referencia para una exposición de 30 a
-      45 minutos: ajústalos al tiempo que te den.
+      45 minutos: ajústalos a la duración que fije tu facultad.
     </p>
     <ol class="m-0 mt-5 list-none divide-y divide-[#7a1c79]/10 overflow-hidden rounded-2xl p-0 ring-1 ring-[#7a1c79]/10">
       {bloques.map((b, i) => (
@@ -315,6 +334,15 @@ const subtitulo = 'mt-7 mb-0 text-lg font-semibold text-[#7a1c79]';
       <li><strong>No muevas tanto la cabeza</strong> y usa las manos dentro del encuadre.</li>
       <li><strong>Prueba antes</strong> el micrófono, la conexión y cómo compartir la pantalla.</li>
     </ul>
+    {datos.virtual ? (
+      <EnTuFacultad facultad={facultad.nombre} titulo={`Sustentación virtual en la ${facultad.nombre}`} fuentes={datos.fuentes}>
+        <ul>
+          {datos.virtual.map((regla) => <li>{regla}</li>)}
+        </ul>
+      </EnTuFacultad>
+    ) : (
+      <p>Si tu facultad permite la sustentación virtual, pregúntale a tu asesor qué plataforma se usa y si se graba.</p>
+    )}
   </Seccion>
 
   <Seccion id="ejercicios" titulo="Ejercicios para practicar">

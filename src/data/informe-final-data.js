@@ -15,6 +15,7 @@ export const secciones = [
   { id: 'cursos-aplicados', titulo: 'Cursos de la carrera aplicados' },
   { id: 'conclusiones-recomendaciones', titulo: 'Conclusiones y recomendaciones' },
   { id: 'referencias-anexos', titulo: 'Referencias y anexos' },
+  { id: 'evaluacion', titulo: 'Cómo se evalúa el informe' },
   { id: 'evidencias', titulo: 'Evidencias durante la práctica' },
   { id: 'revision-entrega', titulo: 'Revisión y entrega' },
   { id: 'errores-comunes', titulo: 'Errores comunes' },
