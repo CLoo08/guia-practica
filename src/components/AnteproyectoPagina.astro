@@ -2,16 +2,17 @@
 import { basePathDe } from '@/data/facultades.js';
 import GuiaConIndice from '@/components/guia/GuiaConIndice.astro';
 import Seccion from '@/components/guia/Seccion.astro';
+import Ejemplo from '@/components/guia/Ejemplo.astro';
 import Cierre from '@/components/guia/Cierre.astro';
-// Página del anteproyecto, compartida por todas las facultades: estructura del
-// documento, cómo redactar cada parte y ejemplos.
+import EnTuFacultad from '@/components/guia/EnTuFacultad.astro';
+// Página del anteproyecto. Cada facultad ve su propia estructura y solo las
+// secciones que le aplican (anteproyecto-facultades.js); las explicaciones y
+// los ejemplos comunes están en anteproyecto-data.js.
+import { anteproyectoPorFacultad } from '@/data/anteproyecto-facultades.js';
 import {
-  secciones,
-  portada,
-  partes as partesGenerales,
-  partesSistemas,
-  anexos as anexosGenerales,
-  anexosSistemas,
+  catalogoSecciones,
+  tablaObjetivos,
+  presupuesto,
   introduccion,
   bloom,
   objetivosGenerales,
@@ -20,52 +21,67 @@ import {
 } from '@/data/anteproyecto-data.js';
 
 interface Props {
-  /** Sistemas (FISC) pide documentos y detalles propios en el anteproyecto. */
-  sistemas?: boolean;
+  /** Facultad del estudiante (de src/data/facultades.js). */
+  facultad: { slug: string; nombre: string };
 }
 
-const { sistemas = false } = Astro.props;
-const partes = sistemas ? partesSistemas : partesGenerales;
-const anexos = sistemas ? anexosSistemas : anexosGenerales;
-
+const { facultad } = Astro.props;
+const datos = anteproyectoPorFacultad[facultad.slug];
+const sistemas = facultad.slug === 'sistemas';
 const basePath = basePathDe(Astro.url.pathname);
-const enlaceSeccion = (id: string) => `#${id}`;
+
+const muestra = (id: string) => datos.secciones.includes(id);
+const titulo = (id: string) => datos.titulos?.[id] ?? catalogoSecciones[id as keyof typeof catalogoSecciones];
+const notas = (id: string) => datos.enTuFacultad[id] ?? [];
+const nombres = {
+  anteproyecto: { pagina: 'Tu anteproyecto', estructura: 'Estructura del anteproyecto', articulo: 'el anteproyecto', pronombre: 'lo' },
+  propuesta: { pagina: 'Tu propuesta', estructura: 'Estructura de la propuesta', articulo: 'la propuesta', pronombre: 'la' },
+  solicitud: { pagina: 'Tu solicitud de práctica', estructura: 'Qué lleva la solicitud', articulo: 'la solicitud', pronombre: 'la' },
+}[datos.documento as 'anteproyecto' | 'propuesta' | 'solicitud'];
+const secciones = [
+  { id: 'estructura-basica', titulo: nombres.estructura },
+  ...Object.keys(catalogoSecciones)
+    .filter(muestra)
+    .map((id) => ({ id, titulo: titulo(id) })),
+];
 ---
 
-<GuiaConIndice
-  titulo="Tu anteproyecto"
-  intro="La estructura del anteproyecto, cómo redactar cada parte y ejemplos que puedes tomar como referencia."
-  secciones={secciones}
->
-  <Seccion id="estructura-basica" titulo="Estructura del anteproyecto">
-    <p class="mt-3">El anteproyecto lleva estas partes, en este orden. Las partes subrayadas tienen su explicación más abajo.</p>
+<GuiaConIndice titulo={nombres.pagina} intro={datos.intro} secciones={secciones}>
+  <Seccion id="estructura-basica" titulo={secciones[0].titulo}>
+    <p class="mt-3">
+      Cada facultad pide un documento distinto. Esta es la estructura de la {facultad.nombre}, en este orden.
+      {datos.secciones.length > 1 && ' Las partes subrayadas tienen su explicación más abajo.'}
+    </p>
 
-    <div class="mt-6 grid gap-8 md:grid-cols-[minmax(0,15rem)_minmax(0,1fr)] md:gap-10">
-      <figure class="m-0">
-        <div class="hoja mx-auto flex aspect-[8.5/11] max-w-[15rem] flex-col items-center justify-between rounded-md bg-white px-5 py-6 text-center text-[0.625rem] leading-snug font-semibold tracking-wide text-[#2b1f2b] shadow-[0_18px_40px_-18px_rgba(59,13,58,0.45)] ring-1 ring-[#2b1f2b]/10">
-          {portada.map((linea) => (
-            <span
-              class:list={[
-                'block w-full',
-                linea.campo && 'rounded-sm bg-[#f6f0f6] px-1 py-0.5 font-medium text-[#7a1c79]',
-              ]}
-            >
-              {linea.texto}
-            </span>
-          ))}
-        </div>
-        <figcaption class="mt-3 text-center text-sm text-[#6b5f6b]">
-          Portada. En <span class="rounded-sm bg-[#f6f0f6] px-0.5 text-[#7a1c79]">morado</span>, los datos que debes reemplazar.
-        </figcaption>
-      </figure>
+    <div class:list={['mt-6 grid gap-8', datos.portada && 'md:grid-cols-[minmax(0,15rem)_minmax(0,1fr)] md:gap-10']}>
+      {datos.portada && (
+        <figure class="m-0">
+          <div class="hoja mx-auto flex aspect-[8.5/11] max-w-[15rem] flex-col items-center justify-between rounded-md bg-white px-5 py-6 text-center text-[0.625rem] leading-snug font-semibold tracking-wide text-[#2b1f2b] shadow-[0_18px_40px_-18px_rgba(59,13,58,0.45)] ring-1 ring-[#2b1f2b]/10">
+            {datos.portada.map((linea) => (
+              <span
+                class:list={[
+                  'block w-full',
+                  linea.campo && 'rounded-sm bg-[#f6f0f6] px-1 py-0.5 font-medium text-[#7a1c79]',
+                ]}
+              >
+                {linea.texto}
+              </span>
+            ))}
+          </div>
+          <figcaption class="mt-3 text-center text-sm text-[#6b5f6b]">
+            Portada. En <span class="rounded-sm bg-[#f6f0f6] px-0.5 text-[#7a1c79]">morado</span>, los datos que debes
+            reemplazar. {datos.notaPortada}
+          </figcaption>
+        </figure>
+      )}
 
       <ol class="partes m-0 list-none p-0">
-        {partes.map((parte, i) => (
+        {datos.partes.map((parte, i) => (
           <li class="flex gap-3 border-b border-[#7a1c79]/10 py-3 first:pt-0 last:border-0 last:pb-0">
             <span class="w-6 shrink-0 pt-px text-right text-sm font-semibold text-[#7a1c79] tabular-nums">{i + 1}.</span>
             <span class="min-w-0">
               {parte.seccion ? (
-                <a href={enlaceSeccion(parte.seccion)} class="font-semibold">{parte.titulo}</a>
+                <a href={`#${parte.seccion}`} class="font-semibold">{parte.titulo}</a>
               ) : (
                 <span class="font-semibold text-[#2b1f2b]">{parte.titulo}</span>
               )}
@@ -75,184 +91,404 @@ const enlaceSeccion = (id: string) => `#${id}`;
         ))}
       </ol>
     </div>
-  </Seccion>
 
-  <Seccion id="introduccion" titulo="Cómo redactar la introducción">
-    <p class="mt-3">
-      En la introducción se explica la situación actual del sistema o proceso a crear, mejorar o reemplazar, y la
-      nueva propuesta. Incluye estas partes:
-    </p>
-    <ol class="mt-5 grid list-none gap-4 p-0 md:grid-cols-2">
-      {introduccion.map((parte, i) => (
-        <li class:list={['m-0 rounded-2xl bg-[#faf7fa] p-5 ring-1 ring-[#7a1c79]/10', !parte.puntos && 'md:col-span-2']}>
-          <p class="m-0 font-semibold text-[#2b1f2b]">
-            <span class="mr-1.5 text-[#7a1c79] tabular-nums">{i + 1}.</span>{parte.titulo}
-          </p>
-          {parte.detalle && <p class="mt-1 mb-0">{parte.detalle}</p>}
-          {parte.nota && (
-            <p class="mt-2 mb-0 text-[0.9375rem]">
-              <span class="font-semibold text-[#7a1c79]">Nota:</span> {parte.nota}
-            </p>
-          )}
-          {parte.puntos && (
-            <ul class="mt-2 mb-0 text-[0.9375rem]">
-              {parte.puntos.map(([nombre, texto]) => (
-                <li><strong>{nombre}:</strong> {texto}</li>
-              ))}
-            </ul>
-          )}
-        </li>
-      ))}
-    </ol>
-  </Seccion>
-
-  <Seccion id="objetivo-general" titulo="Cómo redactar el objetivo general">
-    <p class="mt-3">
-      El objetivo general describe el propósito del proyecto. Debe ser claro, específico y medible, y responder a la
-      pregunta «¿qué se espera lograr con el proyecto?». Para redactarlo puedes apoyarte en herramientas como la
-      Taxonomía de Bloom.
-    </p>
-
-    <h3 class="mt-7 mb-0 text-lg font-semibold text-[#7a1c79]">Taxonomía de Bloom</h3>
-    <p class="mt-2">
-      Es un marco teórico que clasifica los niveles de aprendizaje y pensamiento en seis categorías jerárquicas. Fue
-      desarrollada por Benjamin Bloom y otros investigadores en 1956, y revisada en 2001 por Anderson y Krathwohl.
-      Elige el verbo del nivel que corresponde a lo que quieres lograr. Estos son solo algunos de los verbos de cada
-      nivel.
-    </p>
-
-    <ol class="mt-5 list-none divide-y divide-[#7a1c79]/10 overflow-hidden rounded-2xl p-0 ring-1 ring-[#7a1c79]/10">
-      {bloom.map((n, i) => (
-        <li class="m-0 grid gap-2 p-4 sm:grid-cols-[11rem_minmax(0,1fr)] sm:gap-6 sm:p-5">
-          <div>
-            <p class="m-0 font-semibold text-[#2b1f2b]">
-              <span class="mr-1.5 text-[#7a1c79] tabular-nums">{i + 1}.</span>{n.nivel}
-            </p>
-            <p class="mt-1 mb-0 text-sm leading-snug text-[#6b5f6b]">{n.descripcion}</p>
-          </div>
-          <ul class="m-0 flex list-none flex-wrap content-start gap-1.5 p-0" aria-label={`Verbos del nivel ${n.nivel}`}>
-            {n.verbos.map((v) => (
-              <li class="m-0 rounded-full bg-[#f6f0f6] px-3 py-1 text-sm font-medium text-[#7a1c79]">{v}</li>
-            ))}
-          </ul>
-        </li>
-      ))}
-    </ol>
-  </Seccion>
-
-  <Seccion id="ejemplos-objetivo-general" titulo="Ejemplos de objetivo general">
-    <p class="mt-3">Cada objetivo empieza con un verbo en infinitivo que indica la acción principal.</p>
-    <ul class="objetivos mt-4">
-      {objetivosGenerales.map(([verbo, resto]) => <li><strong class="verbo">{verbo}</strong> {resto}</li>)}
-    </ul>
-  </Seccion>
-
-  <Seccion id="objetivos-especificos" titulo="Qué es un objetivo específico">
-    <p class="mt-3">
-      Un objetivo específico describe un resultado que se debe alcanzar para lograr el objetivo general. Son las
-      acciones concretas que, juntas, cumplen el objetivo general.
-    </p>
-  </Seccion>
-
-  <Seccion id="ejemplos-objetivos-especificos" titulo="Ejemplos de objetivos específicos">
-    <p class="mt-3">
-      Igual que en el objetivo general, puedes usar la Taxonomía de Bloom para expresar con precisión la acción que
-      quieres describir.
-    </p>
-    <ul class="objetivos mt-4">
-      {objetivosEspecificos.map(([verbo, resto]) => <li><strong class="verbo">{verbo}</strong> {resto}</li>)}
-    </ul>
-  </Seccion>
-
-  <Seccion id="plan-contenido" titulo="Plan de contenido">
-    <p class="mt-3">
-      El plan de contenido organiza la estructura de tu trabajo de graduación. Esta es una estructura básica: puedes
-      añadir las secciones que tu trabajo necesite.
-    </p>
-    <ol class="plan mt-5 list-none rounded-2xl bg-[#faf7fa] p-5 ring-1 ring-[#7a1c79]/10 sm:p-6">
-      {planContenido.map(([nivel, texto]) => (
-        <li
-          class:list={[
-            'm-0 py-1 text-[0.9375rem]',
-            nivel === 0 && 'font-semibold text-[#2b1f2b]',
-            nivel === 1 && 'ml-4 border-l-2 border-[#7a1c79]/15 pl-3 sm:ml-6',
-            nivel === 2 && 'ml-8 border-l-2 border-[#7a1c79]/15 pl-3 text-[#6b5f6b] sm:ml-12',
-          ]}
-        >
-          {texto}
-        </li>
-      ))}
-    </ol>
-  </Seccion>
-
-  <Seccion id="cronograma-actividades" titulo="Cronograma de actividades">
-    <p class="mt-3">
-      El cronograma organiza las tareas del proyecto, asigna responsables y fija fechas límite. Un cronograma bien
-      diseñado facilita la gestión del tiempo y los recursos, y ayuda a cumplir los objetivos sin retrasos.
-    </p>
-    <p>Para elaborarlo:</p>
-    <ul>
-      <li>Cada actividad debe poder asociarse a uno o más de tus objetivos específicos, y cada objetivo a sus actividades.</li>
-      <li>Identifica las tareas principales del proyecto y divídelas en actividades más pequeñas.</li>
-      <li>Ordena las actividades en una secuencia lógica y define las dependencias entre ellas.</li>
-    </ul>
-    <p>
-      La forma más usual de presentarlo es un diagrama de Gantt. Puedes dividirlo por meses y cada mes en cuatro
-      semanas.
-    </p>
-    {sistemas && (
-      <p>
-        Los meses y las semanas no llevan fechas del calendario: numéralos como <strong>Mes 1, Mes 2</strong> y
-        <strong>Semana 1, Semana 2</strong>.
-      </p>
+    {datos.notas.length > 0 && (
+      <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+        <ul>
+          {datos.notas.map((nota) => <li>{nota}</li>)}
+        </ul>
+      </EnTuFacultad>
     )}
   </Seccion>
 
-  <Seccion id="ejemplos-cronogramas" titulo="Ejemplo de cronograma">
-    <figure class="m-0 mt-4">
-      <img
-        src="/imagenes/cronograma-practica.svg"
-        alt="Ejemplo de cronograma de actividades en un diagrama de Gantt"
-        width="1380"
-        height="1040"
-        class="esqueleto zoom-img h-auto w-full rounded-xl ring-1 ring-[#7a1c79]/10"
-        data-url="/imagenes/cronograma-practica.svg"
-        data-alt="Ejemplo de cronograma de actividades"
-        loading="lazy"
-        decoding="async"
-      />
-      <figcaption class="mt-2 text-sm text-[#6b5f6b]">Toca la imagen para ampliarla.</figcaption>
-    </figure>
-  </Seccion>
+{muestra('introduccion') && (
+    <Seccion id="introduccion" titulo={titulo('introduccion')}>
+      {notas('introduccion').length > 0 && (
+        <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+          {notas('introduccion').map((n) => <p>{n}</p>)}
+        </EnTuFacultad>
+      )}
+      <p class="mt-3">
+        {sistemas
+          ? 'En la introducción se explica la situación actual del sistema o proceso a crear, mejorar o reemplazar, y la nueva propuesta. Incluye estas partes:'
+          : 'Esta es la introducción de un anteproyecto aprobado en la FISC. Ajusta su extensión a lo que pide tu facultad, pero puedes tomar de ella las ideas que te sirvan:'}
+      </p>
+      <ol class="mt-5 grid list-none gap-4 p-0 md:grid-cols-2">
+        {introduccion.map((parte, i) => (
+          <li class:list={['m-0 rounded-2xl bg-[#faf7fa] p-5 ring-1 ring-[#7a1c79]/10', !parte.puntos && 'md:col-span-2']}>
+            <p class="m-0 font-semibold text-[#2b1f2b]">
+              <span class="mr-1.5 text-[#7a1c79] tabular-nums">{i + 1}.</span>{parte.titulo}
+            </p>
+            {parte.detalle && <p class="mt-1 mb-0">{parte.detalle}</p>}
+            {parte.nota && (
+              <p class="mt-2 mb-0 text-[0.9375rem]">
+                <span class="font-semibold text-[#7a1c79]">Nota:</span> {parte.nota}
+              </p>
+            )}
+            {parte.puntos && (
+              <ul class="mt-2 mb-0 text-[0.9375rem]">
+                {parte.puntos.map(([nombre, texto]) => (
+                  <li><strong>{nombre}:</strong> {texto}</li>
+                ))}
+              </ul>
+            )}
+          </li>
+        ))}
+      </ol>
+    </Seccion>
+  )}
 
-  <Seccion id="herramientas-hardware-software" titulo="Herramientas de hardware y software">
-    <p class="mt-3">
-      Esta sección depende de la naturaleza de tu proyecto: menciona los requerimientos de hardware y software que
-      necesita.
-    </p>
-    <p>
-      <strong>Por ejemplo,</strong> en un proyecto de desarrollo de software puedes mencionar los lenguajes de
-      programación, las herramientas de desarrollo, el administrador de base de datos, el editor de código, el
-      sistema de control de versiones, las herramientas de organización del equipo y otras tecnologías importantes.
-    </p>
-  </Seccion>
+  {muestra('descripcion-empresa') && (
+    <Seccion id="descripcion-empresa" titulo={titulo('descripcion-empresa')}>
+      <p class="mt-3">
+        Presenta la empresa en pocos párrafos: su nombre, dónde está, a qué se dedica (sus productos o servicios) y su
+        importancia en su sector. Luego describe el departamento o área donde harás la práctica y qué papel tiene dentro
+        de la empresa.
+      </p>
+      <p>Cita la fuente de la misión, la visión y cualquier dato que tomes de la página web o de documentos de la empresa.</p>
+      {notas('descripcion-empresa').length > 0 && (
+        <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+          {notas('descripcion-empresa').map((n) => <p>{n}</p>)}
+        </EnTuFacultad>
+      )}
+    </Seccion>
+  )}
 
-  <Seccion id="anexos" titulo="Anexos">
-    <p class="mt-3">
-      Los anexos son documentos o información que complementan el contenido principal del trabajo. Cuando entregues
-      el anteproyecto para iniciar la práctica profesional, incluye:
-    </p>
-    <ul>
-      {anexos.map((anexo) => <li>{anexo}</li>)}
-    </ul>
-  </Seccion>
+  {muestra('planteamiento-problema') && (
+    <Seccion id="planteamiento-problema" titulo={titulo('planteamiento-problema')}>
+      <p class="mt-3">
+        Primero describe en general los departamentos o procesos relacionados con tu tema. Después plantea el problema
+        en dos partes:
+      </p>
+      <ul>
+        <li>
+          <strong>Enunciado del problema:</strong> describe el estado actual de la situación que vas a estudiar: qué
+          pasa, dónde y cómo afecta a la empresa.
+        </li>
+        <li>
+          <strong>Formulación del problema:</strong> conviértelo en preguntas. Una pregunta general, muy ligada al título
+          del proyecto, y preguntas específicas que se enfocan en partes del problema.
+        </li>
+      </ul>
+      <Ejemplo titulo="Ejemplo de formulación">
+        <p><strong>Pregunta general:</strong> ¿Cómo reducir el tiempo de despacho de pedidos en el centro de distribución?</p>
+        <p class="mb-1"><strong>Preguntas específicas:</strong></p>
+        <ul class="mt-0">
+          <li>¿Qué actividades del proceso de despacho no agregan valor?</li>
+          <li>¿Cómo influye la distribución del almacén en los recorridos de los operarios?</li>
+        </ul>
+      </Ejemplo>
+      <p>Después del planteamiento van los objetivos: cada pregunta específica suele dar lugar a un objetivo específico.</p>
+    </Seccion>
+  )}
+
+  {muestra('objetivo-general') && (
+    <Seccion id="objetivo-general" titulo={titulo('objetivo-general')}>
+      <p class="mt-3">
+        El objetivo general describe el propósito del proyecto. Debe ser claro, específico y medible, y responder a la
+        pregunta «¿qué se espera lograr con el proyecto?». Para redactarlo puedes apoyarte en herramientas como la
+        Taxonomía de Bloom.
+      </p>
+      {notas('objetivo-general').length > 0 && (
+        <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+          {notas('objetivo-general').map((n) => <p>{n}</p>)}
+        </EnTuFacultad>
+      )}
+
+      <h3 class="mt-7 mb-0 text-lg font-semibold text-[#7a1c79]">Taxonomía de Bloom</h3>
+      <p class="mt-2">
+        Es un marco teórico que clasifica los niveles de aprendizaje y pensamiento en seis categorías jerárquicas. Fue
+        desarrollada por Benjamin Bloom y otros investigadores en 1956, y revisada en 2001 por Anderson y Krathwohl.
+        Elige el verbo del nivel que corresponde a lo que quieres lograr. Estos son solo algunos de los verbos de cada
+        nivel.
+      </p>
+
+      <ol class="mt-5 list-none divide-y divide-[#7a1c79]/10 overflow-hidden rounded-2xl p-0 ring-1 ring-[#7a1c79]/10">
+        {bloom.map((n, i) => (
+          <li class="m-0 grid gap-2 p-4 sm:grid-cols-[11rem_minmax(0,1fr)] sm:gap-6 sm:p-5">
+            <div>
+              <p class="m-0 font-semibold text-[#2b1f2b]">
+                <span class="mr-1.5 text-[#7a1c79] tabular-nums">{i + 1}.</span>{n.nivel}
+              </p>
+              <p class="mt-1 mb-0 text-sm leading-snug text-[#6b5f6b]">{n.descripcion}</p>
+            </div>
+            <ul class="m-0 flex list-none flex-wrap content-start gap-1.5 p-0" aria-label={`Verbos del nivel ${n.nivel}`}>
+              {n.verbos.map((v) => (
+                <li class="m-0 rounded-full bg-[#f6f0f6] px-3 py-1 text-sm font-medium text-[#7a1c79]">{v}</li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ol>
+    </Seccion>
+  )}
+
+  {muestra('ejemplos-objetivo-general') && (
+    <Seccion id="ejemplos-objetivo-general" titulo={titulo('ejemplos-objetivo-general')}>
+      <p class="mt-3">
+        Cada objetivo empieza con un verbo en infinitivo que indica la acción principal.
+        {!sistemas && ' Estos ejemplos vienen de proyectos de software: usa la misma forma con el tema de tu carrera.'}
+      </p>
+      <ul class="objetivos mt-4">
+        {objetivosGenerales.map(([verbo, resto]) => <li><strong class="verbo">{verbo}</strong> {resto}</li>)}
+      </ul>
+    </Seccion>
+  )}
+
+  {muestra('objetivos-especificos') && (
+    <Seccion id="objetivos-especificos" titulo={titulo('objetivos-especificos')}>
+      <p class="mt-3">
+        Un objetivo específico describe un resultado que se debe alcanzar para lograr el objetivo general. Son las
+        acciones concretas que, juntas, cumplen el objetivo general.
+      </p>
+    </Seccion>
+  )}
+
+  {muestra('ejemplos-objetivos-especificos') && (
+    <Seccion id="ejemplos-objetivos-especificos" titulo={titulo('ejemplos-objetivos-especificos')}>
+      <p class="mt-3">
+        Igual que en el objetivo general, puedes usar la Taxonomía de Bloom para expresar con precisión la acción que
+        quieres describir.
+      </p>
+      <ul class="objetivos mt-4">
+        {objetivosEspecificos.map(([verbo, resto]) => <li><strong class="verbo">{verbo}</strong> {resto}</li>)}
+      </ul>
+    </Seccion>
+  )}
+
+  {muestra('tabla-objetivos') && (
+    <Seccion id="tabla-objetivos" titulo={titulo('tabla-objetivos')}>
+      <p class="mt-3">
+        Después del objetivo general va una tabla de tres columnas que une cada objetivo específico con las actividades
+        que harás para cumplirlo y con lo que vas a entregar al terminar.
+      </p>
+      <p>
+        <strong>Los aportes o productos finales</strong> son resultados tangibles: manuales, planos, diseños, equipos
+        instalados o configurados, pruebas de campo, informes técnicos.
+      </p>
+      <div class="mt-5 overflow-x-auto rounded-2xl ring-1 ring-[#7a1c79]/10">
+        <table class="m-0 w-full min-w-[36rem] border-collapse text-left text-[0.9375rem]">
+          <caption class="px-4 pt-4 text-left text-sm text-[#6b5f6b] sm:px-5">Tabla 1: Objetivos específicos, actividades relacionadas y aportes asociados (ejemplo).</caption>
+          <thead>
+            <tr class="text-[#2b1f2b]">
+              <th class="border-b border-[#7a1c79]/10 px-4 py-3 font-semibold sm:px-5">Objetivo específico</th>
+              <th class="border-b border-[#7a1c79]/10 px-4 py-3 font-semibold sm:px-5">Actividades relacionadas</th>
+              <th class="border-b border-[#7a1c79]/10 px-4 py-3 font-semibold sm:px-5">Aportes / productos finales</th>
+            </tr>
+          </thead>
+          <tbody>
+            {tablaObjetivos.map((fila) => (
+              <tr class="align-top">
+                {fila.map((celda) => <td class="border-b border-[#7a1c79]/10 px-4 py-3 sm:px-5">{celda}</td>)}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </Seccion>
+  )}
+
+  {muestra('justificacion') && (
+    <Seccion id="justificacion" titulo={titulo('justificacion')}>
+      <p class="mt-3">La justificación responde a «¿por qué vale la pena esta práctica?». Explica:</p>
+      <ul>
+        <li>Por qué es importante el trabajo que harás para la empresa: qué problema atiende o qué mejora.</li>
+        <li>Qué aporta a tu formación: qué conocimientos de la carrera aplicarás y qué aprenderás.</li>
+        <li>Qué aporta a la universidad, por ejemplo, la relación con la empresa o la experiencia para otros estudiantes.</li>
+      </ul>
+      <p>Sé concreto: los beneficios con datos convencen más que las frases generales.</p>
+    </Seccion>
+  )}
+
+  {muestra('descripcion-actividades') && (
+    <Seccion id="descripcion-actividades" titulo={titulo('descripcion-actividades')}>
+      <p class="mt-3">
+        Es la parte que más mira la comisión para aprobar tu práctica: debe poder ver qué harás y si es propio de tu
+        carrera. Para cada actividad indica:
+      </p>
+      <ul>
+        <li>Qué harás y en qué parte del proyecto o del proceso.</li>
+        <li>Cómo lo harás: métodos, estudios, diseños, pruebas, instalaciones o configuraciones.</li>
+        <li>Tu grado de participación y con quién trabajarás.</li>
+      </ul>
+      {facultad.slug !== 'electrica' && facultad.slug !== 'industrial' && (
+        <p>Incluye también el puesto que ocuparás y quién será tu supervisor en la empresa.</p>
+      )}
+      <Ejemplo titulo="Ejemplo: de vago a específico">
+        <p class="mb-1 text-sm font-medium text-[#6b5f6b]">Vago</p>
+        <p>Apoyar al departamento de mantenimiento.</p>
+        <p class="mb-1 text-sm font-medium text-[#7a1c79]">Específico</p>
+        <p class="font-medium text-[#2b1f2b]">
+          Elaborar el plan de mantenimiento preventivo de los cuatro compresores de la planta: inventario de los equipos,
+          revisión del historial de fallas y propuesta de frecuencias de inspección.
+        </p>
+      </Ejemplo>
+      {notas('descripcion-actividades').length > 0 && (
+        <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+          {notas('descripcion-actividades').map((n) => <p>{n}</p>)}
+        </EnTuFacultad>
+      )}
+    </Seccion>
+  )}
+
+  {muestra('limitaciones') && (
+    <Seccion id="limitaciones" titulo={titulo('limitaciones')}>
+      <p class="mt-3">
+        Marca los bordes de tu práctica para que nadie espere más de lo que vas a entregar.
+      </p>
+      <ul>
+        <li><strong>Delimitaciones:</strong> el alcance. Qué áreas, procesos o equipos abarca, y durante cuánto tiempo.</li>
+        <li><strong>Limitaciones:</strong> lo que puede restringir tu trabajo: acceso a información, datos confidenciales, tiempo o recursos.</li>
+      </ul>
+      {notas('limitaciones').length > 0 && (
+        <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+          {notas('limitaciones').map((n) => <p>{n}</p>)}
+        </EnTuFacultad>
+      )}
+    </Seccion>
+  )}
+
+  {muestra('metodologia') && (
+    <Seccion id="metodologia" titulo={titulo('metodologia')}>
+      <p class="mt-3">La metodología explica cómo vas a lograr los objetivos.</p>
+      <ul>
+        <li>
+          <strong>Procedimiento:</strong> los pasos que seguirás y las herramientas de análisis y medición de tu carrera
+          que usarás en cada uno. Deja claro cómo aplicarás lo que aprendiste en la carrera.
+        </li>
+        <li>
+          <strong>Fuentes de información:</strong> las primarias (entrevistas, observación, mediciones, datos de la
+          empresa) y las secundarias (libros, normas, manuales, artículos).
+        </li>
+      </ul>
+    </Seccion>
+  )}
+
+  {muestra('plan-contenido') && (
+    <Seccion id="plan-contenido" titulo={titulo('plan-contenido')}>
+      <p class="mt-3">
+        {sistemas
+          ? 'El plan de contenido organiza la estructura de tu trabajo de graduación. Esta es una estructura básica: puedes añadir las secciones que tu trabajo necesite.'
+          : 'Es el índice tentativo de tu informe final: muestra que tienes claro adónde quieres llegar. Puede cambiar durante la práctica. Este es el plan de contenido de un proyecto de software de la FISC, como referencia:'}
+      </p>
+      <ol class="plan mt-5 list-none rounded-2xl bg-[#faf7fa] p-5 ring-1 ring-[#7a1c79]/10 sm:p-6">
+        {planContenido.map(([nivel, texto]) => (
+          <li
+            class:list={[
+              'm-0 py-1 text-[0.9375rem]',
+              nivel === 0 && 'font-semibold text-[#2b1f2b]',
+              nivel === 1 && 'ml-4 border-l-2 border-[#7a1c79]/15 pl-3 sm:ml-6',
+              nivel === 2 && 'ml-8 border-l-2 border-[#7a1c79]/15 pl-3 text-[#6b5f6b] sm:ml-12',
+            ]}
+          >
+            {texto}
+          </li>
+        ))}
+      </ol>
+    </Seccion>
+  )}
+
+  {muestra('cronograma-actividades') && (
+    <Seccion id="cronograma-actividades" titulo={titulo('cronograma-actividades')}>
+      <p class="mt-3">
+        El cronograma organiza las tareas del proyecto, asigna responsables y fija fechas límite. Un cronograma bien
+        diseñado facilita la gestión del tiempo y los recursos, y ayuda a cumplir los objetivos sin retrasos.
+      </p>
+      <p>Para elaborarlo:</p>
+      <ul>
+        <li>Cada actividad debe poder asociarse a uno o más de tus objetivos específicos, y cada objetivo a sus actividades.</li>
+        <li>Identifica las tareas principales del proyecto y divídelas en actividades más pequeñas.</li>
+        <li>Ordena las actividades en una secuencia lógica y define las dependencias entre ellas.</li>
+      </ul>
+      <p>
+        La forma más usual de presentarlo es un diagrama de Gantt. Puedes dividirlo por meses y cada mes en cuatro
+        semanas.
+      </p>
+      {notas('cronograma-actividades').length > 0 && (
+        <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+          {notas('cronograma-actividades').map((n) => <p>{n}</p>)}
+        </EnTuFacultad>
+      )}
+    </Seccion>
+  )}
+
+  {muestra('ejemplos-cronogramas') && (
+    <Seccion id="ejemplos-cronogramas" titulo={titulo('ejemplos-cronogramas')}>
+      <figure class="m-0 mt-4">
+        <img
+          src="/imagenes/cronograma-practica.svg"
+          alt="Ejemplo de cronograma de actividades en un diagrama de Gantt"
+          width="1380"
+          height="1040"
+          class="esqueleto zoom-img h-auto w-full rounded-xl ring-1 ring-[#7a1c79]/10"
+          data-url="/imagenes/cronograma-practica.svg"
+          data-alt="Ejemplo de cronograma de actividades"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="mt-2 text-sm text-[#6b5f6b]">Toca la imagen para ampliarla.</figcaption>
+      </figure>
+    </Seccion>
+  )}
+
+  {muestra('herramientas-hardware-software') && (
+    <Seccion id="herramientas-hardware-software" titulo={titulo('herramientas-hardware-software')}>
+      <p class="mt-3">
+        Esta sección depende de la naturaleza de tu proyecto: menciona los requerimientos de hardware y software que
+        necesita.
+      </p>
+      <p>
+        <strong>Por ejemplo,</strong> en un proyecto de desarrollo de software puedes mencionar los lenguajes de
+        programación, las herramientas de desarrollo, el administrador de base de datos, el editor de código, el
+        sistema de control de versiones, las herramientas de organización del equipo y otras tecnologías importantes.
+      </p>
+      {notas('herramientas-hardware-software').length > 0 && (
+        <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+          {notas('herramientas-hardware-software').map((n) => <p>{n}</p>)}
+        </EnTuFacultad>
+      )}
+    </Seccion>
+  )}
+
+  {muestra('presupuesto') && (
+    <Seccion id="presupuesto" titulo={titulo('presupuesto')}>
+      <p class="mt-3">
+        Incluye los costos que tendrás tú durante la práctica, como transporte, alimentación y material bibliográfico.
+        Una tabla con el concepto, el cálculo y el monto es suficiente.
+      </p>
+      <Ejemplo titulo="Ejemplo de presupuesto (montos ilustrativos)">
+        <dl class="m-0 divide-y divide-[#7a1c79]/10">
+          {presupuesto.map(([concepto, detalle, monto]) => (
+            <div class="grid gap-1 py-2.5 first:pt-0 last:pb-0 sm:grid-cols-[11rem_minmax(0,1fr)_6rem] sm:gap-4">
+              <dt class="font-semibold text-[#2b1f2b]">{concepto}</dt>
+              <dd class="m-0">{detalle}</dd>
+              <dd class="m-0 tabular-nums sm:text-right">{monto}</dd>
+            </div>
+          ))}
+        </dl>
+      </Ejemplo>
+    </Seccion>
+  )}
+
+  {muestra('entrega') && (
+    <Seccion id="entrega" titulo={titulo('entrega')}>
+      <p class="mt-3">{datos.entrega.titulo}</p>
+      <ul>
+        {datos.entrega.items.map((item) => <li>{item}</li>)}
+      </ul>
+      <p>
+        Los formularios y el trámite completo están en los <a href={`${basePath}/pasos`}>pasos de tu facultad</a>.
+      </p>
+    </Seccion>
+  )}
 
   <Cierre
-    titulo="¿Ya tienes tu anteproyecto?"
-    texto="Revisa los pasos para entregarlo y busca a tu asesor."
+    titulo={`¿Ya tienes ${nombres.articulo}?`}
+    texto={`Revisa los pasos para entregar${nombres.pronombre} y busca a tu asesor.`}
     enlaces={[
       { href: `${basePath}/pasos`, texto: 'Ver los pasos' },
       { href: `${basePath}/asesores`, texto: 'Ver asesores' },
     ]}
   />
 </GuiaConIndice>
+

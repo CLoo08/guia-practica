@@ -1,96 +1,50 @@
-// Contenido de la página del Anteproyecto, compartido por todas las facultades.
+// Contenido de la página del Anteproyecto común a las facultades. Lo propio de
+// cada una (estructura, secciones que aplican, entrega) está en
+// anteproyecto-facultades.js.
 
-// Secciones de la página (para el índice lateral).
-export const secciones = [
-  { id: 'estructura-basica', titulo: 'Estructura del anteproyecto' },
-  { id: 'introduccion', titulo: 'Cómo redactar la introducción' },
-  { id: 'objetivo-general', titulo: 'Cómo redactar el objetivo general' },
-  { id: 'ejemplos-objetivo-general', titulo: 'Ejemplos de objetivo general' },
-  { id: 'objetivos-especificos', titulo: 'Qué es un objetivo específico' },
-  { id: 'ejemplos-objetivos-especificos', titulo: 'Ejemplos de objetivos específicos' },
-  { id: 'plan-contenido', titulo: 'Plan de contenido' },
-  { id: 'cronograma-actividades', titulo: 'Cronograma de actividades' },
-  { id: 'ejemplos-cronogramas', titulo: 'Ejemplo de cronograma' },
-  { id: 'herramientas-hardware-software', titulo: 'Herramientas de hardware y software' },
-  { id: 'anexos', titulo: 'Anexos' },
+// Todas las secciones explicativas posibles, en el orden en que aparecen en la
+// página. Cada facultad muestra solo las suyas y puede cambiarles el título.
+export const catalogoSecciones = {
+  introduccion: 'Cómo redactar la introducción',
+  'descripcion-empresa': 'Descripción de la empresa',
+  'planteamiento-problema': 'Planteamiento del problema',
+  'objetivo-general': 'Cómo redactar el objetivo general',
+  'ejemplos-objetivo-general': 'Ejemplos de objetivo general',
+  'objetivos-especificos': 'Qué es un objetivo específico',
+  'ejemplos-objetivos-especificos': 'Ejemplos de objetivos específicos',
+  'tabla-objetivos': 'Objetivos, actividades y aportes',
+  justificacion: 'Justificación',
+  'descripcion-actividades': 'Descripción de las actividades',
+  limitaciones: 'Limitaciones',
+  metodologia: 'Metodología',
+  'plan-contenido': 'Plan de contenido',
+  'cronograma-actividades': 'Cronograma de actividades',
+  'ejemplos-cronogramas': 'Ejemplo de cronograma',
+  'herramientas-hardware-software': 'Herramientas de hardware y software',
+  presupuesto: 'Presupuesto',
+  entrega: 'Qué entregas',
+};
+
+// Ejemplo de la tabla de la FIE: [objetivo específico, actividades, aportes].
+export const tablaObjetivos = [
+  [
+    'Elaborar el levantamiento de la red eléctrica de la planta.',
+    'Recorrido de las instalaciones, revisión de planos existentes y medición de cargas.',
+    'Planos unifilares actualizados.',
+  ],
+  [
+    'Evaluar la calidad de la energía en los tableros principales.',
+    'Instalación del analizador de redes, registro de mediciones durante dos semanas y análisis de armónicos.',
+    'Informe técnico con las mediciones y recomendaciones.',
+  ],
 ];
 
-// Portada: `campo: true` marca los datos que el estudiante debe reemplazar.
-export const portada = [
-  { texto: 'UNIVERSIDAD TECNOLÓGICA DE PANAMÁ' },
-  { texto: 'FACULTAD', campo: true },
-  { texto: 'TÍTULO DEL ANTEPROYECTO', campo: true, separado: true },
-  { texto: 'ANTEPROYECTO DE TRABAJO DE GRADUACIÓN PRÁCTICA PROFESIONAL' },
-  { texto: 'ASESOR', separado: true },
-  { texto: 'NOMBRE DEL ASESOR', campo: true },
-  { texto: 'INTEGRANTE', separado: true },
-  { texto: 'NOMBRE DEL INTEGRANTE', campo: true },
-  {
-    texto: 'TRABAJO DE GRADUACIÓN PARA OPTAR AL TÍTULO DE NOMBRE DEL TÍTULO (LICENCIATURA O INGENIERÍA EN ...)',
-    separado: true,
-  },
-  { texto: '20XX', campo: true },
-];
-
-// Partes del anteproyecto, en orden. `seccion` enlaza a su explicación.
-export const partes = [
-  { titulo: 'Portada', detalle: 'Con los datos de la muestra.' },
-  {
-    titulo: 'Índice',
-    detalle: 'Cuenta desde la página del índice hasta la última (posiblemente la carta de autorización de la práctica profesional).',
-  },
-  {
-    titulo: 'Introducción',
-    detalle: 'Situación actual del sistema o proceso a crear, mejorar o reemplazar, y la nueva propuesta.',
-    seccion: 'introduccion',
-  },
-  { titulo: 'Objetivos', detalle: 'Objetivo general y objetivos específicos.', seccion: 'objetivo-general' },
-  { titulo: 'Plan de contenido', seccion: 'plan-contenido' },
-  { titulo: 'Referencias y bibliografía', detalle: 'En formato APA.' },
-  { titulo: 'Cronograma de actividades', seccion: 'cronograma-actividades' },
-  { titulo: 'Herramientas de hardware y software', seccion: 'herramientas-hardware-software' },
-  { titulo: 'Anexos', seccion: 'anexos' },
-  { titulo: 'Créditos oficiales' },
-  { titulo: 'Carta de la empresa' },
-  { titulo: 'Carta de autorización' },
-];
-
-// Sistemas (FISC): partes según el «Formulario de verificación de entrega de
-// documentos» de la facultad.
-export const partesSistemas = [
-  partes[0],
-  {
-    titulo: 'Formulario de registro oficial del tema',
-    detalle: 'Firmado por ti (o los integrantes) y por el asesor propuesto.',
-  },
-  ...partes.slice(1).flatMap((parte) => {
-    if (parte.titulo === 'Referencias y bibliografía') {
-      return [{ ...parte, detalle: 'En formato APA. Mínimo 10 referencias, actualizadas (preferiblemente de los últimos 5 años).' }];
-    }
-    if (parte.titulo === 'Créditos oficiales') {
-      return [
-        { titulo: 'Créditos oficiales y formulario de verificación de requisitos', detalle: 'Ambos los emite Secretaría Académica.' },
-        {
-          titulo: 'Constancia de matrícula y pago del seguro estudiantil',
-          detalle: 'Copia de cada integrante. La matrícula del trabajo de graduación debe cubrir el semestre en que desarrollas el proyecto.',
-        },
-      ];
-    }
-    return [parte];
-  }),
-];
-
-// Documentos que van en los anexos al entregar el anteproyecto.
-export const anexos = [
-  'Créditos oficiales originales.',
-  'Carta original de la empresa.',
-  'Carta de autorización de la práctica profesional emitida por la facultad.',
-];
-
-export const anexosSistemas = [
-  'Créditos oficiales originales y formulario de verificación de requisitos para trabajo de graduación (Secretaría Académica).',
-  'Copia de la constancia de matrícula del trabajo de graduación y del pago del seguro estudiantil de cada integrante.',
-  ...anexos.slice(1),
+// Ejemplo de presupuesto de la FII: [concepto, detalle, monto].
+export const presupuesto = [
+  ['Transporte', 'Pasajes de ida y vuelta, 22 días al mes por 6 meses', 'B/. 264.00'],
+  ['Alimentación', 'Almuerzo, 22 días al mes por 6 meses', 'B/. 660.00'],
+  ['Material bibliográfico', 'Normas y libros de consulta', 'B/. 40.00'],
+  ['Impresiones y empaste', 'Anteproyecto e informe final', 'B/. 60.00'],
 ];
 
 // Partes de la introducción.

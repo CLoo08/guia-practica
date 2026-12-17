@@ -21,15 +21,48 @@ export const secciones = [
   { id: 'errores-comunes', titulo: 'Errores comunes' },
 ];
 
-// Cómo pasa cada parte del anteproyecto al informe: [anteproyecto, informe].
-export const delAnteproyecto = [
-  ['Introducción (situación actual y propuesta)', 'Se convierte en la descripción del proyecto: situación actual, problemática y justificación, ahora en pasado.'],
-  ['Objetivo general y específicos', 'Se mantienen iguales. Si alguno cambió durante la práctica, acuérdalo con tu asesor antes de modificarlo.'],
-  ['Plan de contenido', 'Es el punto de partida del índice: cada capítulo del plan se llena con lo que hiciste.'],
-  ['Cronograma de actividades', 'Se actualiza con lo que realmente pasó: actividades nuevas, retrasos y fechas reales.'],
-  ['Herramientas de hardware y software', 'Se amplía: describe cada herramienta, para qué la usaste y cita la fuente de su definición.'],
-  ['Referencias', 'Se conservan y se agregan las nuevas. Todas en el mismo formato (por lo general, APA 7).'],
-];
+// Cómo pasa cada parte del anteproyecto (o de la propuesta) al informe, por
+// facultad: [parte del anteproyecto, qué pasa con ella en el informe].
+export const delAnteproyecto = {
+  sistemas: [
+    ['Introducción (situación actual y propuesta)', 'Se convierte en la descripción del proyecto: situación actual, problemática y justificación, ahora en pasado.'],
+    ['Objetivo general y específicos', 'Se mantienen iguales. Si alguno cambió durante la práctica, acuérdalo con tu asesor antes de modificarlo.'],
+    ['Plan de contenido', 'Es el punto de partida del índice: cada capítulo del plan se llena con lo que hiciste.'],
+    ['Cronograma de actividades', 'Se actualiza con lo que realmente pasó: actividades nuevas, retrasos y fechas reales.'],
+    ['Herramientas de hardware y software', 'Se amplía: describe cada herramienta, para qué la usaste y cita la fuente de su definición.'],
+    ['Referencias', 'Se conservan y se agregan las nuevas. Todas en el mismo formato (por lo general, APA 7).'],
+  ],
+  electrica: [
+    ['Introducción, empresa, antecedentes, justificación y limitaciones', 'Se reúnen en el Capítulo 1 (Introducción) del informe, ahora en pasado.'],
+    ['Objetivos y tabla de aportes', 'Se mantienen. En las conclusiones indicas cuánto se cumplió cada objetivo y qué aportaste.'],
+    ['Descripción de las actividades', 'Pasa a «Proyectos y actividades», con lo que realmente hiciste, incluidas las actividades que no estaban en el plan.'],
+    ['Cronograma', 'Va en el Capítulo 1 como cronograma de las actividades realizadas.'],
+    ['Referencias', 'Se conservan y se agregan las nuevas, en el mismo formato numérico.'],
+  ],
+  industrial: [
+    ['Introducción', 'Es la base de la introducción del informe (de 2 a 3 páginas), ahora en pasado.'],
+    ['Antecedentes de la empresa', 'Es la base del Capítulo 1.'],
+    ['Metodología', 'Pasa al Capítulo 2 como el procedimiento que realmente seguiste.'],
+    ['Objetivos', 'Se mantienen: el Capítulo 3 (interpretación de resultados) y las conclusiones responden a ellos.'],
+    ['Bibliografía', 'Se conserva y se agregan las nuevas fuentes, en APA o IEEE.'],
+  ],
+  mecanica: [
+    ['Estructura capitular', 'Es el punto de partida del índice: cada capítulo se llena con lo que hiciste.'],
+    ['Descripción de la empresa y de la práctica', 'Se reescriben en pasado, con lo que realmente hiciste.'],
+    ['Objetivos', 'Se mantienen. Si alguno cambió durante la práctica, acuérdalo con tu asesor.'],
+    ['Cronograma', 'Se actualiza con lo que realmente pasó: actividades nuevas, retrasos y fechas reales.'],
+    ['Referencias', 'Se conservan y se agregan las nuevas, en APA 7.'],
+  ],
+  cienciasytecnologia: [
+    ['Objetivos generales y específicos', 'Se mantienen: el informe también los lleva, después de la introducción.'],
+    ['Justificación, empresa y actividades', 'Son la base del cuerpo del trabajo, ahora en pasado.'],
+    ['La propuesta completa', 'La propuesta aprobada va en los anexos del informe.'],
+  ],
+  civil: [
+    ['Descripción de la práctica (en la solicitud)', 'Es la base de los capítulos 1 (Objetivos y descripción general) y 2 (Funciones desempeñadas).'],
+    ['Datos generales de la empresa', 'Son la base de la descripción de la empresa del resumen (máximo 250 palabras).'],
+  ],
+};
 
 // Partes del informe, en orden. `seccion` enlaza a su explicación en la página.
 export const partes = [

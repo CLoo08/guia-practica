@@ -30,12 +30,16 @@ const { facultad } = Astro.props;
 const sistemas = facultad.slug === 'sistemas';
 const datos = porFacultad[facultad.slug];
 const basePath = basePathDe(Astro.url.pathname);
+// Cómo llama cada facultad al documento previo a la práctica.
+const previo = { civil: 'la solicitud', electrica: 'la propuesta', mecanica: 'la propuesta', cienciasytecnologia: 'la propuesta' }[facultad.slug] ?? 'el anteproyecto';
+const tituloPrevio = `${previo.startsWith('el ') ? 'Del' : 'De la'} ${previo.replace(/^(el|la) /, '')} al informe`;
+const indice = secciones.map((s) => (s.id === 'del-anteproyecto-al-informe' ? { ...s, titulo: tituloPrevio } : s));
 ---
 
 <GuiaConIndice
   titulo="Tu informe final"
   intro="Qué partes lleva el informe de la práctica profesional, cómo redactar cada una a partir del anteproyecto y qué revisar antes de entregarlo."
-  secciones={secciones}
+  secciones={indice}
 >
   <Seccion id="que-es" titulo="Qué es el informe final">
     <p class="mt-3">
@@ -54,10 +58,10 @@ const basePath = basePathDe(Astro.url.pathname);
     </p>
   </Seccion>
 
-  <Seccion id="del-anteproyecto-al-informe" titulo="Del anteproyecto al informe">
-    <p class="mt-3">No empiezas de cero: buena parte del anteproyecto pasa al informe con algunos cambios.</p>
+  <Seccion id="del-anteproyecto-al-informe" titulo={tituloPrevio}>
+    <p class="mt-3">No empiezas de cero: buena parte de {previo} pasa al informe con algunos cambios.</p>
     <dl class="m-0 mt-5 divide-y divide-[#7a1c79]/10 overflow-hidden rounded-2xl ring-1 ring-[#7a1c79]/10">
-      {delAnteproyecto.map(([parte, cambio]) => (
+      {delAnteproyecto[facultad.slug].map(([parte, cambio]) => (
         <div class="grid gap-1 p-4 sm:grid-cols-[13rem_minmax(0,1fr)] sm:gap-6 sm:p-5">
           <dt class="font-semibold text-[#2b1f2b]">{parte}</dt>
           <dd class="m-0 text-[0.9375rem]">{cambio}</dd>
@@ -65,7 +69,7 @@ const basePath = basePathDe(Astro.url.pathname);
       ))}
     </dl>
     <Ejemplo titulo="Del futuro al pasado">
-      <p class="mb-1 text-sm font-medium text-[#6b5f6b]">En el anteproyecto</p>
+      <p class="mb-1 text-sm font-medium text-[#6b5f6b]">En {previo}</p>
       <p>Se desarrollará un sistema para el control del envío y recepción de archivos físicos.</p>
       <p class="mb-1 text-sm font-medium text-[#7a1c79]">En el informe</p>
       <p class="font-medium text-[#2b1f2b]">Se desarrolló un sistema para el control del envío y recepción de archivos físicos.</p>

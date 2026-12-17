@@ -59,8 +59,10 @@ src/
 │   ├── facultades.js  Registro de las facultades: nombre, logo, ruta y JSON de docentes
 │   ├── docentes.js    Carga los docentes de cada facultad
 │   ├── data-*.json    Docentes de cada facultad (los actualiza un script)
-│   ├── anteproyecto-data.js
+│   ├── anteproyecto-data.js              Explicaciones y ejemplos comunes del anteproyecto
+│   ├── anteproyecto-facultades.js        Anteproyecto o propuesta de cada facultad
 │   ├── informe-final-data.js
+│   ├── informe-presentacion-facultades.js  Informe y sustentación de cada facultad
 │   ├── presentacion-data.js
 │   └── tips-data.js
 ├── layouts/           Plantilla común (cabecera, metadatos, pie)
@@ -129,6 +131,7 @@ También se puede correr a mano con `pnpm actualizar-docentes` o desde la pesta�
 1. Agrega la facultad a `src/data/facultades.js`.
 2. Agrega su JSON de docentes en `src/data/` y su logo en `public/imagenes/logos_facultades/`.
 3. Crea sus pasos en `src/content/pasos/<slug>.mdx`, con el mismo `slug` del registro.
+4. Agrega lo que pide para el anteproyecto en `src/data/anteproyecto-facultades.js`, para el informe y la sustentación en `src/data/informe-presentacion-facultades.js`, y su fila de `delAnteproyecto` en `src/data/informe-final-data.js`.
 
 Todas las páginas, la barra de navegación y el script de docentes la toman del registro. Si falta el archivo de pasos, el build falla indicándolo.
 

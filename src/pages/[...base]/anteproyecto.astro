@@ -9,7 +9,7 @@ const { facultad } = Astro.props;
 
 <Layout
 	title="Anteproyecto | GuíaPráctica"
-	description="Estructura del anteproyecto de práctica profesional, cómo redactar la introducción y los objetivos, y ejemplos de objetivos, plan de contenido y cronograma."
+	description="Estructura del anteproyecto o propuesta de práctica profesional de cada facultad, cómo redactar cada parte y ejemplos."
 >
-	<AnteproyectoPagina sistemas={facultad.slug === 'sistemas'} />
+	<AnteproyectoPagina facultad={facultad} />
 </Layout>
