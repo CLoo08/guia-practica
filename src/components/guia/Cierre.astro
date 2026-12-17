@@ -1,0 +1,32 @@
+---
+// Llamada a la acción al final de una guía: un texto y uno o dos botones.
+interface Props {
+  titulo: string;
+  texto: string;
+  enlaces: { href: string; texto: string }[];
+}
+
+const { titulo, texto, enlaces } = Astro.props;
+---
+
+<aside class="flex flex-col items-start gap-4 rounded-[1.5rem] bg-[#f6f0f6] p-6 ring-1 ring-[#7a1c79]/10 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+  <div>
+    <p class="m-0 text-xl font-semibold text-[#2b1f2b]">{titulo}</p>
+    <p class="mt-1 mb-0">{texto}</p>
+  </div>
+  <div class="flex shrink-0 flex-wrap gap-3">
+    {enlaces.map((e, i) => (
+      <a
+        href={e.href}
+        class:list={[
+          'boton inline-flex items-center justify-center rounded-xl px-5 py-2.5 font-semibold transition-colors focus:outline-hidden focus-visible:ring-4',
+          i === 0
+            ? 'bg-[#7a1c79] text-white hover:bg-[#62165f] focus-visible:ring-[#7a1c79]/30'
+            : 'bg-white text-[#7a1c79] ring-1 ring-[#7a1c79]/20 hover:ring-[#7a1c79]/50 focus-visible:ring-[#7a1c79]/25',
+        ]}
+      >
+        {e.texto}
+      </a>
+    ))}
+  </div>
+</aside>

@@ -59,7 +59,9 @@ src/
 │   ├── facultades.js  Registro de las facultades: nombre, logo, ruta y JSON de docentes
 │   ├── docentes.js    Carga los docentes de cada facultad
 │   ├── data-*.json    Docentes de cada facultad (los actualiza un script)
-│   ├── ejemplos-data.js
+│   ├── anteproyecto-data.js
+│   ├── informe-final-data.js
+│   ├── presentacion-data.js
 │   └── tips-data.js
 ├── layouts/           Plantilla común (cabecera, metadatos, pie)
 ├── pages/

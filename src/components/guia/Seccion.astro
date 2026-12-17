@@ -1,0 +1,15 @@
+---
+// Tarjeta de una sección dentro de GuiaConIndice. El id debe coincidir con
+// el de la lista `secciones` para que aparezca y se resalte en el índice.
+interface Props {
+  id: string;
+  titulo: string;
+}
+
+const { id, titulo } = Astro.props;
+---
+
+<section id={id} class="seccion mt-0 scroll-mt-28 rounded-[1.5rem] bg-white p-5 shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)] ring-1 ring-[#7a1c79]/10 sm:p-8" data-seccion>
+  <h2 class="m-0 text-xl leading-snug font-semibold text-[#7a1c79] sm:text-2xl">{titulo}</h2>
+  <slot />
+</section>

@@ -1,0 +1,15 @@
+---
+// Recuadro para un ejemplo dentro de una sección de guía.
+interface Props {
+  titulo?: string;
+}
+
+const { titulo = 'Ejemplo' } = Astro.props;
+---
+
+<figure class="ejemplo m-0 mt-5 mb-4 rounded-2xl bg-[#faf7fa] p-5 ring-1 ring-[#7a1c79]/10 sm:p-6">
+  <figcaption class="mb-2 text-sm font-semibold tracking-wide text-[#7a1c79] uppercase">{titulo}</figcaption>
+  <div class="text-[0.9375rem] [&>:last-child]:mb-0">
+    <slot />
+  </div>
+</figure>

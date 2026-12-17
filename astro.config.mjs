@@ -5,6 +5,7 @@ import vercel from '@astrojs/vercel';
 import mdx from '@astrojs/mdx';
 import { satteri } from '@astrojs/markdown-satteri';
 import { pluginPasos } from './src/utils/plugin-pasos.mjs';
+import { facultades } from './src/data/facultades.js';
 
 export default defineConfig({
   site: 'https://guiapractica.vercel.app',
@@ -16,6 +17,11 @@ export default defineConfig({
   // renderizado y mejora el FCP/LCP en móvil.
   build: { inlineStylesheets: 'always' },
   integrations: [sitemap(), mdx()],
+  // La página de Ejemplos pasó a llamarse Anteproyecto: los enlaces viejos
+  // (/ejemplos y /facultad/<slug>/ejemplos) siguen funcionando.
+  redirects: Object.fromEntries(
+    facultades.map((f) => [`${f.basePath}/ejemplos`, `${f.basePath}/anteproyecto`]),
+  ),
   markdown: {
     // Los pasos de cada facultad están en MDX (src/content/pasos). pluginPasos
     // los numera y arma la lista del índice.

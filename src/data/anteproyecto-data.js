@@ -1,4 +1,4 @@
-// Contenido de la página de Ejemplos, compartido por todas las facultades.
+// Contenido de la página del Anteproyecto, compartido por todas las facultades.
 
 // Secciones de la página (para el índice lateral).
 export const secciones = [

@@ -1,0 +1,15 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import InformeFinalPagina from '@/components/InformeFinalPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+---
+
+<Layout
+	title="Informe final | GuíaPráctica"
+	description="Estructura del informe final de práctica profesional, cómo redactar cada parte a partir del anteproyecto, qué evidencias guardar y qué revisar antes de entregarlo."
+>
+	<InformeFinalPagina sistemas={facultad.slug === 'sistemas'} />
+</Layout>
