@@ -1,0 +1,30 @@
+---
+// Recuadro con lo que pide la facultad del estudiante, con sus fuentes al pie.
+interface Props {
+  facultad: string;
+  titulo?: string;
+  fuentes?: { texto: string; href: string }[];
+}
+
+const { facultad, titulo, fuentes = [] } = Astro.props;
+---
+
+<aside class="en-tu-facultad mt-5 mb-4 rounded-2xl border-l-4 border-[#7a1c79] bg-[#f6f0f6] p-5 sm:p-6">
+  <p class="m-0 text-sm font-semibold tracking-wide text-[#7a1c79] uppercase">{titulo ?? `En la ${facultad}`}</p>
+  <div class="mt-2 text-[0.9375rem] [&>:last-child]:mb-0">
+    <slot />
+  </div>
+  {fuentes.length > 0 && (
+    <p class="mt-4 mb-0 text-sm text-[#6b5f6b]">
+      Fuente:{' '}
+      {fuentes.map((f, i) => (
+        <>
+          {i > 0 && '; '}
+          <a href={f.href} target={f.href.startsWith('http') ? '_blank' : undefined} rel={f.href.startsWith('http') ? 'noopener noreferrer' : undefined}>
+            {f.texto}
+          </a>
+        </>
+      ))}.
+    </p>
+  )}
+</aside>

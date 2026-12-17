@@ -1,0 +1,15 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import PresentacionPagina from '@/components/PresentacionPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+---
+
+<Layout
+	title="Presentación | GuíaPráctica"
+	description="Cómo preparar la sustentación de la práctica profesional: estructura de la presentación, guion, preguntas del tribunal y consejos de oratoria para hablar con seguridad."
+>
+	<PresentacionPagina facultad={facultad} />
+</Layout>

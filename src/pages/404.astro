@@ -5,7 +5,9 @@ import Layout from '@/layouts/Layout.astro';
 const atajos = [
   { href: '/pasos', titulo: 'Pasos', texto: 'El proceso de la práctica, etapa por etapa.' },
   { href: '/asesores', titulo: 'Asesores', texto: 'Docentes que pueden asesorarte y cómo contactarlos.' },
-  { href: '/ejemplos', titulo: 'Ejemplos', texto: 'Estructura del anteproyecto y cómo redactarlo.' },
+  { href: '/anteproyecto', titulo: 'Anteproyecto', texto: 'Estructura del anteproyecto y cómo redactarlo.' },
+  { href: '/informe-final', titulo: 'Informe final', texto: 'Partes del informe, cómo redactarlas y cómo entregarlo.' },
+  { href: '/presentacion', titulo: 'Presentación', texto: 'Cómo preparar la sustentación y hablar con seguridad.' },
   { href: '/tips', titulo: 'Tips', texto: 'Consejos de redacción, formato y sustentación.' },
 ];
 ---
@@ -71,7 +73,7 @@ const atajos = [
   // apuntan a la facultad del usuario: la de la URL que no existe
   // (/facultad/civil/...) o, si no, la última que visitó.
   const FACULTADES = ['cienciasytecnologia', 'civil', 'electrica', 'industrial', 'mecanica'];
-  const SECCIONES = ['/', '/pasos', '/asesores', '/ejemplos', '/tips', '/sugerencias'];
+  const SECCIONES = ['/', '/pasos', '/asesores', '/anteproyecto', '/informe-final', '/presentacion', '/tips', '/sugerencias'];
 
   const deLaUrl = location.pathname.match(/^\/facultad\/([^/]+)/)?.[1];
   let base = deLaUrl && FACULTADES.includes(deLaUrl) ? `/facultad/${deLaUrl}` : null;

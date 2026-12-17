@@ -1,0 +1,411 @@
+---
+import { basePathDe } from '@/data/facultades.js';
+import GuiaConIndice from '@/components/guia/GuiaConIndice.astro';
+import Seccion from '@/components/guia/Seccion.astro';
+import Ejemplo from '@/components/guia/Ejemplo.astro';
+import Cierre from '@/components/guia/Cierre.astro';
+import EnTuFacultad from '@/components/guia/EnTuFacultad.astro';
+import DownloadButton from '@/components/DownloadButton.astro';
+import { porFacultad } from '@/data/informe-presentacion-facultades.js';
+// Página del informe final, compartida por todas las facultades. Lo propio de
+// cada facultad (estructura, resumen, evaluación) sale de porFacultad.
+import {
+  secciones,
+  delAnteproyecto,
+  partes,
+  resumen,
+  antecedentes,
+  descripcionProyecto,
+  cursosEjemplo,
+  criteriosEvaluacion,
+  errores,
+} from '@/data/informe-final-data.js';
+
+interface Props {
+  /** Facultad del estudiante (de src/data/facultades.js). */
+  facultad: { slug: string; nombre: string };
+}
+
+const { facultad } = Astro.props;
+const sistemas = facultad.slug === 'sistemas';
+const datos = porFacultad[facultad.slug];
+const basePath = basePathDe(Astro.url.pathname);
+// Cómo llama cada facultad al documento previo a la práctica.
+const previo = { civil: 'la solicitud', electrica: 'la propuesta', mecanica: 'la propuesta', cienciasytecnologia: 'la propuesta' }[facultad.slug] ?? 'el anteproyecto';
+const tituloPrevio = `${previo.startsWith('el ') ? 'Del' : 'De la'} ${previo.replace(/^(el|la) /, '')} al informe`;
+const indice = secciones.map((s) => (s.id === 'del-anteproyecto-al-informe' ? { ...s, titulo: tituloPrevio } : s));
+---
+
+<GuiaConIndice
+  titulo="Tu informe final"
+  intro="Qué partes lleva el informe de la práctica profesional, cómo redactar cada una a partir del anteproyecto y qué revisar antes de entregarlo."
+  secciones={indice}
+>
+  <Seccion id="que-es" titulo="Qué es el informe final">
+    <p class="mt-3">
+      El informe final cuenta lo que hiciste durante la práctica profesional: dónde trabajaste, qué problema
+      resolviste, cómo lo hiciste y qué resultados obtuviste. Es el documento que lee el tribunal antes de tu
+      sustentación y el que queda en la facultad cuando apruebas.
+    </p>
+    <p>
+      El anteproyecto describe lo que <strong>vas a hacer</strong>; el informe describe lo que <strong>hiciste</strong>.
+      Por eso se escribe en pasado («se desarrolló», «se aplicó una encuesta») y se apoya en evidencias: capturas,
+      tablas, diagramas y resultados.
+    </p>
+    <p>
+      Cada facultad tiene su propio formato y su plantilla. Lo que ves aquí es una estructura general que funciona como
+      punto de partida: confirma el formato con tu asesor y en los <a href={`${basePath}/pasos`}>pasos de tu facultad</a>.
+    </p>
+  </Seccion>
+
+  <Seccion id="del-anteproyecto-al-informe" titulo={tituloPrevio}>
+    <p class="mt-3">No empiezas de cero: buena parte de {previo} pasa al informe con algunos cambios.</p>
+    <dl class="m-0 mt-5 divide-y divide-[#7a1c79]/10 overflow-hidden rounded-2xl ring-1 ring-[#7a1c79]/10">
+      {delAnteproyecto[facultad.slug].map(([parte, cambio]) => (
+        <div class="grid gap-1 p-4 sm:grid-cols-[13rem_minmax(0,1fr)] sm:gap-6 sm:p-5">
+          <dt class="font-semibold text-[#2b1f2b]">{parte}</dt>
+          <dd class="m-0 text-[0.9375rem]">{cambio}</dd>
+        </div>
+      ))}
+    </dl>
+    <Ejemplo titulo="Del futuro al pasado">
+      <p class="mb-1 text-sm font-medium text-[#6b5f6b]">En {previo}</p>
+      <p>Se desarrollará un sistema para el control del envío y recepción de archivos físicos.</p>
+      <p class="mb-1 text-sm font-medium text-[#7a1c79]">En el informe</p>
+      <p class="font-medium text-[#2b1f2b]">Se desarrolló un sistema para el control del envío y recepción de archivos físicos.</p>
+    </Ejemplo>
+  </Seccion>
+
+  <Seccion id="estructura" titulo="Estructura del informe">
+    <p class="mt-3">
+      La estructura del informe cambia por facultad. Empieza por la que pide la tuya y usa la estructura detallada de
+      abajo como guía para redactar cada parte.
+    </p>
+    <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+      {datos.estructura && (
+        <ol class="mt-0 mb-4 list-decimal space-y-1 pl-5 marker:font-semibold marker:text-[#7a1c79]">
+          {datos.estructura.map((parte) => <li>{parte}</li>)}
+        </ol>
+      )}
+      {datos.notas.length > 0 && (
+        <ul>
+          {datos.notas.map((nota) => <li>{nota}</li>)}
+        </ul>
+      )}
+      {datos.plantilla && (
+        <DownloadButton fileUrl={datos.plantilla.href} fileName={datos.plantilla.nombre} text="Descarga la plantilla del informe" />
+      )}
+    </EnTuFacultad>
+
+    <h3 class="mt-7 mb-0 text-lg font-semibold text-[#7a1c79]">Estructura detallada de referencia</h3>
+    <p class="mt-2">
+      Esta es la estructura de un informe de práctica profesional aprobado en la FISC. Si tu facultad usa otros
+      capítulos, el contenido es el mismo: solo se reparte distinto. Las partes subrayadas tienen su explicación más
+      abajo.
+    </p>
+    <ol class="m-0 mt-5 list-none p-0">
+      {partes.map((parte, i) => (
+        <li class="flex gap-3 border-b border-[#7a1c79]/10 py-3 first:pt-0 last:border-0 last:pb-0">
+          <span class="w-6 shrink-0 pt-px text-right text-sm font-semibold text-[#7a1c79] tabular-nums">{i + 1}.</span>
+          <span class="min-w-0">
+            <a href={`#${parte.seccion}`} class="font-semibold">{parte.titulo}</a>
+            {parte.detalle && <span class="mt-0.5 block text-[0.9375rem] text-[#6b5f6b]">{parte.detalle}</span>}
+          </span>
+        </li>
+      ))}
+    </ol>
+  </Seccion>
+
+  <Seccion id="paginas-preliminares" titulo="Páginas preliminares">
+    <ul class="mt-3">
+      <li>
+        <strong>Portada y página de presentación.</strong> La portada lleva los datos del trabajo; la página de presentación
+        los repite y agrega «Trabajo de graduación para optar al título de…». Usa el mismo formato que en el anteproyecto.
+      </li>
+      <li>
+        <strong>Dedicatoria y agradecimiento.</strong> Son personales y breves. En el agradecimiento menciona a tu asesor,
+        a tu supervisor y al equipo de la empresa.
+      </li>
+      <li>
+        <strong>Índices.</strong> Genera el índice general con los estilos de título (Título 1, Título 2…) y los índices de
+        tablas y figuras con «Insertar título». Así se actualizan solos cuando cambias el documento.
+      </li>
+      <li>
+        <strong>Glosario o lista de siglas.</strong> Si tu proyecto usa términos propios de la empresa o del sistema,
+        defínelos aquí en orden alfabético. Ayuda al tribunal, que no conoce la empresa.
+      </li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="introduccion-resumen" titulo="Introducción, resumen y abstract">
+    <p class="mt-3">
+      <strong>La introducción</strong> presenta el documento: dónde se hizo la práctica, durante cuánto tiempo, qué
+      contiene cada capítulo y cómo termina (conclusiones y recomendaciones). Escríbela al final, cuando ya sabes qué
+      dice el resto del informe.
+    </p>
+    <p><strong>El resumen</strong> cuenta el proyecto completo en una página, en este orden:</p>
+    <ol class="mt-4 mb-4 grid list-none gap-3 p-0 sm:grid-cols-2">
+      {resumen.map(([nombre, texto], i) => (
+        <li class="m-0 rounded-2xl bg-[#faf7fa] p-4 ring-1 ring-[#7a1c79]/10">
+          <p class="m-0 font-semibold text-[#2b1f2b]"><span class="mr-1.5 text-[#7a1c79] tabular-nums">{i + 1}.</span>{nombre}</p>
+          <p class="mt-1 mb-0 text-[0.9375rem]">{texto}</p>
+        </li>
+      ))}
+    </ol>
+    <p>
+      <strong>El abstract</strong> es el resumen traducido al inglés.
+      {!datos.resumen && 'Si tu facultad pide una extensión o un formato concreto, tu asesor te lo indicará.'}
+    </p>
+    {datos.resumen && (
+      <EnTuFacultad facultad={facultad.nombre}>
+        <p>{datos.resumen}</p>
+      </EnTuFacultad>
+    )}
+    <Ejemplo titulo="Ejemplo de resumen (fragmento)">
+      <p>
+        Este informe detalla las actividades llevadas a cabo durante seis meses de práctica profesional en el
+        Departamento de Desarrollo de Sistemas de Información de la Universidad Tecnológica de Panamá. Durante este
+        período se desarrolló el nuevo Sistema de Valija, cuyo objetivo fue reemplazar una plataforma creada en 2001 que
+        presentaba problemas de escalabilidad, redundancia de datos y falta de integración con otros sistemas
+        institucionales.
+      </p>
+      <p>
+        Se aplicó la metodología Kanban para gestionar las tareas y se utilizaron tecnologías como C#, ASP.NET y
+        Bootstrap. Entre los logros destacan el rediseño de la interfaz, la validación de documentos con códigos QR y la
+        elaboración de un manual de usuario y de la documentación técnica.
+      </p>
+    </Ejemplo>
+  </Seccion>
+
+  <Seccion id="antecedentes" titulo="Antecedentes de la empresa">
+    <p class="mt-3">Presenta la empresa al tribunal. Toma los datos de su sitio web o de documentos oficiales, y cítalos.</p>
+    <ul>
+      {antecedentes.map(([nombre, texto]) => <li><strong>{nombre}:</strong> {texto}</li>)}
+    </ul>
+  </Seccion>
+
+  <Seccion id="descripcion-proyecto" titulo="Descripción del proyecto">
+    <p class="mt-3">Este capítulo explica el proyecto antes de entrar en lo que hiciste. Casi todo sale del anteproyecto:</p>
+    <ul>
+      {descripcionProyecto.map(([nombre, texto]) => <li><strong>{nombre}:</strong> {texto}</li>)}
+    </ul>
+  </Seccion>
+
+  <Seccion id="actividades" titulo="Actividades realizadas">
+    <p class="mt-3">
+      Es el corazón del informe. Divídelo en un capítulo por cada fase de tu proyecto, en el orden en que ocurrieron.
+      En un proyecto de software suelen ser análisis de requerimientos, diseño, desarrollo, pruebas y documentación; en
+      otras carreras pueden ser diagnóstico, propuesta, ejecución y seguimiento.
+    </p>
+    <p>En cada fase explica:</p>
+    <ul>
+      <li><strong>Qué hiciste</strong> y con qué herramientas.</li>
+      <li><strong>Por qué</strong> lo hiciste así: qué alternativas había y qué decidiste.</li>
+      <li><strong>Qué resultado obtuviste</strong>, con capturas, tablas, diagramas o datos.</li>
+      <li><strong>Qué problemas encontraste</strong> y cómo los resolviste.</li>
+    </ul>
+    <p>
+      Mostrar cómo evolucionó tu trabajo le da peso al informe. Si guardaste capturas de cada versión (por ejemplo,
+      «Pantalla de inicio de sesión, versión 1.0, 1.1 y 1.2»), preséntalas en orden y explica qué cambió y por qué.
+    </p>
+    <Ejemplo titulo="Ejemplo de capítulos en un proyecto de software">
+      <ul class="mb-0">
+        <li>Capítulo III: Análisis de requerimientos (planificación, encuesta a 48 usuarios y sus resultados).</li>
+        <li>Capítulo IV: Diseño del sistema y de la base de datos (prototipos en Figma y modelo entidad-relación).</li>
+        <li>Capítulo V: Desarrollo de las funcionalidades (una sección por pantalla o módulo).</li>
+      </ul>
+    </Ejemplo>
+  </Seccion>
+
+  <Seccion id="cursos-aplicados" titulo="Cursos de la carrera aplicados">
+    <p class="mt-3">
+      El tribunal quiere ver que la práctica puso a prueba lo que aprendiste en la carrera. Nombra los cursos y di en
+      qué parte del proyecto aplicaste cada uno. Una tabla de dos columnas basta.
+    </p>
+    <Ejemplo titulo="Ejemplo (Licenciatura en Desarrollo de Software)">
+      <dl class="m-0 divide-y divide-[#7a1c79]/10">
+        {cursosEjemplo.map(([curso, uso]) => (
+          <div class="grid gap-1 py-2.5 first:pt-0 last:pb-0 sm:grid-cols-[14rem_minmax(0,1fr)] sm:gap-4">
+            <dt class="font-semibold text-[#2b1f2b]">{curso}</dt>
+            <dd class="m-0">{uso}</dd>
+          </div>
+        ))}
+      </dl>
+    </Ejemplo>
+    <p>
+      Agrega también qué cursos deberían <strong>ampliarse, mejorarse o cambiarse</strong> a partir de lo que viviste en
+      la empresa: qué te hizo falta saber y qué tuviste que aprender por tu cuenta. El instructivo de la FISC lo pide
+      de forma explícita, y en cualquier facultad es una pregunta frecuente del tribunal.
+    </p>
+  </Seccion>
+
+  <Seccion id="conclusiones-recomendaciones" titulo="Conclusiones y recomendaciones">
+    <p class="mt-3">
+      <strong>Las conclusiones</strong> responden a tus objetivos. Repasa cada objetivo específico y di qué se logró,
+      con datos cuando puedas. No agregues información nueva: todo lo que concluyes debe estar explicado antes en el
+      informe.
+    </p>
+    <p><strong>Las recomendaciones</strong> se leen mejor separadas por destinatario:</p>
+    <ul>
+      <li><strong>Para el proyecto:</strong> mejoras pendientes, mantenimiento y siguientes versiones.</li>
+      <li><strong>Para la empresa o el departamento:</strong> cambios en procesos, capacitación o recursos.</li>
+      <li><strong>Para la universidad:</strong> qué mejorarías del proceso de la práctica profesional.</li>
+    </ul>
+    <Ejemplo>
+      <p>
+        <strong>Conclusión:</strong> La arquitectura Modelo-Vista-Controlador permitió un desarrollo modular que facilita
+        agregar funcionalidades en futuras versiones.
+      </p>
+      <p>
+        <strong>Recomendación para el proyecto:</strong> Revisar periódicamente las respuestas de los usuarios para
+        priorizar las mejoras de las siguientes versiones.
+      </p>
+    </Ejemplo>
+  </Seccion>
+
+  <Seccion id="referencias-anexos" titulo="Referencias y anexos">
+    <p class="mt-3">
+      <strong>Referencias:</strong> usa el formato que pida tu facultad (por lo general, APA 7) en todo el documento.
+      Cita la misión y la visión de la empresa, la definición de cada herramienta y cualquier dato que no sea tuyo. Un
+      gestor de referencias como Zotero o el administrador de fuentes de Word te ahorra errores.
+    </p>
+    <p>
+      <strong>Anexos:</strong> lo que apoya el informe pero interrumpiría la lectura: prototipos, la encuesta completa,
+      diagramas grandes, el manual de usuario o las evaluaciones mensuales. Ponles letra o número y menciónalos en el
+      texto («ver Anexo B»).
+    </p>
+  </Seccion>
+
+  <Seccion id="evaluacion" titulo="Cómo se evalúa el informe">
+    <p class="mt-3">
+      Cada miembro del tribunal califica el informe escrito con un formulario de la facultad. Conocer los criterios
+      antes de escribir te dice dónde poner el esfuerzo.
+    </p>
+    <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+      {datos.nota && (
+        <>
+          <p class="mb-2">La nota final de la práctica se compone así:</p>
+          <ul>
+            {datos.nota.map(([parte, porcentaje]) => <li><strong>{porcentaje} %</strong> {parte}</li>)}
+          </ul>
+        </>
+      )}
+      {datos.criteriosInforme ? (
+        <>
+          <p class="mb-2">En el informe escrito, el tribunal evalúa:</p>
+          <ul>
+            {datos.criteriosInforme.map((c) => <li>{c}</li>)}
+          </ul>
+        </>
+      ) : (
+        <p>
+          La facultad no publica los criterios con los que el tribunal califica el informe. Pídele a tu asesor el
+          formulario de evaluación.
+        </p>
+      )}
+      {datos.notaMinima && <p>La nota mínima para aprobar es <strong>{datos.notaMinima}</strong>.</p>}
+    </EnTuFacultad>
+  </Seccion>
+
+  <Seccion id="evidencias" titulo="Evidencias durante la práctica">
+    <p class="mt-3">
+      El informe se escribe mucho más rápido si guardas evidencias desde el primer día. Al final de seis meses ya no
+      recuerdas qué hiciste en la segunda semana.
+    </p>
+    <ul>
+      <li><strong>Lleva una bitácora.</strong> Una nota por día con lo que hiciste, lo que quedó pendiente y los problemas que resolviste.</li>
+      <li><strong>Captura cada versión</strong> de tu trabajo antes de cambiarla. Ponle la fecha o el número de versión al nombre del archivo.</li>
+      <li><strong>Toma fotos</strong> de tu lugar y puesto de trabajo. Si firmaste un acuerdo de confidencialidad, pregunta antes qué puedes fotografiar o mostrar.</li>
+      <li><strong>Guarda lo que produces:</strong> encuestas y sus resultados, diagramas, prototipos, manuales y correos con acuerdos importantes.</li>
+      <li><strong>Escribe mientras avanzas.</strong> Al terminar cada fase, redacta su capítulo; al final solo tendrás que revisar.</li>
+    </ul>
+
+    <h3 class="mt-7 mb-0 text-lg font-semibold text-[#7a1c79]">Evaluaciones mensuales</h3>
+    <p class="mt-2">
+      Cada mes tu supervisor en la empresa llena un formulario de evaluación, y tú se lo haces llegar a tu asesor. En la
+      FISC, el formulario califica de 1 a 5 estos criterios:
+    </p>
+    <ul>
+      {criteriosEvaluacion.map(([nombre, texto]) => <li><strong>{nombre}:</strong> {texto}</li>)}
+    </ul>
+    {sistemas ? (
+      <p>
+        En la FISC, los 420 puntos que se pueden acumular en los seis meses equivalen al <strong>35 % de la nota
+        final</strong>. Entrega cada evaluación a tiempo y guarda una copia.
+      </p>
+    ) : (
+      <p>
+        Los criterios cambian por facultad.
+        {datos.nota
+          ? ` En la tuya, las evaluaciones de la empresa valen el ${datos.nota[0][1]} % de la nota final.`
+          : ' Revisa los pasos de la tuya.'}
+        {' '}Entrega cada evaluación a tiempo y guarda una copia.
+      </p>
+    )}
+  </Seccion>
+
+  <Seccion id="revision-entrega" titulo="Revisión y entrega">
+    <ol class="mt-3 mb-4 list-decimal space-y-2 pl-5 marker:font-semibold marker:text-[#7a1c79]">
+      <li>
+        <strong>Revisiones con tu asesor.</strong> Entrégale los capítulos a medida que los terminas; no esperes a tener
+        el informe completo. Cuenta con varias rondas de correcciones.
+      </li>
+      <li>
+        <strong>Revisión de español.</strong> Un profesional idóneo del idioma español (por lo general, un profesor de
+        español) revisa la ortografía y la redacción y firma una carta que certifica que el documento cumple con los
+        requisitos del idioma.
+      </li>
+      <li>
+        <strong>Visto bueno y solicitud de sustentación.</strong> Con la aprobación de tu asesor, pides la fecha de
+        sustentación en tu facultad.
+      </li>
+      <li>
+        <strong>Correcciones del tribunal.</strong> Después de sustentar, aplica los cambios que pida cada miembro del
+        tribunal. Tu asesor los verifica antes de la entrega final.
+      </li>
+      <li>
+        <strong>Entrega final.</strong> Según tu facultad, en digital o impresa y empastada. Si va empastada, el lomo lleva
+        tu nombre, el título del trabajo y el año.
+      </li>
+    </ol>
+    {sistemas && (
+      <>
+        <p>
+          En la FISC, según el Reglamento de Trabajo de Graduación, la solicitud de sustentación se hace en el decanato
+          con al menos <strong>10 días hábiles</strong> de anticipación y lleva:
+        </p>
+        <ul>
+          <li>Un original y dos copias del informe, sin empastar, para el tribunal.</li>
+          <li>La certificación de la revisión de español.</li>
+          <li>Una copia digital del informe en formato de procesador de texto.</li>
+          <li>El formulario de solicitud de sustentación.</li>
+        </ul>
+      </>
+    )}
+    <p>
+      Los plazos, formularios y formatos de entrega de cada facultad están en los
+      <a href={`${basePath}/pasos`}>pasos</a>.
+    </p>
+  </Seccion>
+
+  <Seccion id="errores-comunes" titulo="Errores comunes">
+    <p class="mt-3">Errores reales que aparecieron al revisar un informe, y cómo evitarlos.</p>
+    <ul class="m-0 mt-5 grid list-none gap-3 p-0">
+      {errores.map(([error, solucion]) => (
+        <li class="m-0 rounded-2xl bg-[#faf7fa] p-4 ring-1 ring-[#7a1c79]/10 sm:p-5">
+          <p class="m-0 font-semibold text-[#2b1f2b]">{error}</p>
+          <p class="mt-1 mb-0 text-[0.9375rem]">{solucion}</p>
+        </li>
+      ))}
+    </ul>
+  </Seccion>
+
+  <Cierre
+    titulo="¿Terminaste el informe?"
+    texto="Prepara la presentación para la sustentación."
+    enlaces={[
+      { href: `${basePath}/presentacion`, texto: 'Ver la presentación' },
+      { href: `${basePath}/pasos`, texto: 'Ver los pasos' },
+    ]}
+  />
+</GuiaConIndice>

@@ -1,0 +1,15 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import AnteproyectoPagina from '@/components/AnteproyectoPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+---
+
+<Layout
+	title="Anteproyecto | GuíaPráctica"
+	description="Estructura del anteproyecto o propuesta de práctica profesional de cada facultad, cómo redactar cada parte y ejemplos."
+>
+	<AnteproyectoPagina facultad={facultad} />
+</Layout>

@@ -1,7 +1,8 @@
 ---
 import { basePathDe, facultadDeRuta, facultades } from '@/data/facultades.js';
-// Barra de navegación: una pastilla fija y centrada. Al desplazarse, se vuelve
-// semitransparente y difumina el contenido que pasa por debajo.
+// Barra de navegación: una pastilla fija y centrada. Los enlaces completos se
+// muestran desde xl (1280 px): por debajo no caben con el selector de facultad.
+// Al desplazarse, se vuelve semitransparente y difumina lo que pasa por debajo.
 const ruta = Astro.url.pathname;
 const basePath = basePathDe(ruta);
 const facultadActual = facultadDeRuta(ruta);
@@ -9,7 +10,9 @@ const facultadActual = facultadDeRuta(ruta);
 const enlaces = [
   { href: `${basePath}/pasos`, texto: 'Pasos' },
   { href: `${basePath}/asesores`, texto: 'Asesores' },
-  { href: `${basePath}/ejemplos`, texto: 'Ejemplos' },
+  { href: `${basePath}/anteproyecto`, texto: 'Anteproyecto' },
+  { href: `${basePath}/informe-final`, texto: 'Informe final' },
+  { href: `${basePath}/presentacion`, texto: 'Presentación' },
   { href: `${basePath}/tips`, texto: 'Tips' },
   { href: `${basePath}/sugerencias`, texto: 'Sugerencias' },
 ];
@@ -19,7 +22,7 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
 <header class="barra pointer-events-none fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:pt-4">
   <nav
     aria-label="Principal"
-    class="pastilla pointer-events-auto relative mx-auto flex max-w-5xl items-center gap-2 rounded-full py-1.5 pr-1.5 pl-1.5 sm:gap-4 sm:pr-2"
+    class="pastilla pointer-events-auto relative mx-auto flex max-w-6xl items-center gap-2 rounded-full py-1.5 pr-1.5 pl-1.5 sm:gap-4 sm:pr-2"
   >
     <a
       href={`${basePath}/`}
@@ -30,14 +33,14 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
     </a>
 
     <!-- Escritorio -->
-    <ul class="m-0 hidden flex-1 list-none items-center justify-center gap-1 p-0 lg:flex">
+    <ul class="m-0 hidden flex-1 list-none items-center justify-center gap-1 p-0 xl:flex">
       {
         enlaces.map((e) => (
           <li class="m-0">
             <a
               href={e.href}
               aria-current={esActual(e.href) ? 'page' : undefined}
-              class="block rounded-full px-3.5 py-2 text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:bg-[#7a1c79] aria-[current=page]:text-white"
+              class="block rounded-full px-3.5 py-2 whitespace-nowrap text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:bg-[#7a1c79] aria-[current=page]:text-white"
             >
               {e.texto}
             </a>
@@ -46,14 +49,14 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
       }
     </ul>
 
-    <div class="relative ml-auto hidden lg:block">
+    <div class="relative ml-auto hidden xl:block">
       <button
         type="button"
         id="boton-facultad"
         aria-expanded="false"
         aria-controls="lista-facultades"
         aria-label={`${facultadActual.nombre}. Cambiar de facultad`}
-        class="flex items-center gap-2 rounded-full bg-[#7a1c79]/8 py-2 pr-3 pl-4 text-[0.9375rem] font-medium text-[#3b0d3a] transition-colors hover:bg-[#7a1c79]/14 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+        class="flex items-center gap-2 rounded-full bg-[#7a1c79]/8 py-2 pr-3 pl-4 whitespace-nowrap text-[0.9375rem] font-medium text-[#3b0d3a] transition-colors hover:bg-[#7a1c79]/14 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
       >
         {facultadActual.corto}
         <svg class="flecha h-4 w-4 text-[#7a1c79] transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -85,7 +88,7 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
       aria-expanded="false"
       aria-controls="menu-movil"
       aria-label="Abrir el menú"
-      class="ml-auto flex h-11 w-11 items-center justify-center rounded-full bg-[#7a1c79] text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30 lg:hidden"
+      class="ml-auto flex h-11 w-11 items-center justify-center rounded-full bg-[#7a1c79] text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30 xl:hidden"
     >
       <svg class="icono-abrir h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
         <path d="M4 8h16 M4 16h16" />
@@ -95,7 +98,7 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
       </svg>
     </button>
 
-    <div id="menu-movil" hidden class="panel absolute inset-x-0 top-[calc(100%+0.75rem)] max-h-[calc(100dvh-6.5rem)] overflow-y-auto rounded-[1.75rem] p-3 lg:hidden">
+    <div id="menu-movil" hidden class="panel absolute inset-x-0 top-[calc(100%+0.75rem)] max-h-[calc(100dvh-6.5rem)] overflow-y-auto rounded-[1.75rem] p-3 xl:hidden">
       <ul class="m-0 list-none p-0">
         {
           enlaces.map((e) => (
@@ -236,7 +239,7 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
         botonMenu.querySelector('.icono-cerrar')!.classList.toggle('hidden', !abierto);
       });
       // Si la pantalla crece a escritorio con el menú abierto, se cierra.
-      window.matchMedia('(min-width: 1024px)').addEventListener('change', (m) => {
+      window.matchMedia('(min-width: 1280px)').addEventListener('change', (m) => {
         if (m.matches && !menuMovil.hidden) botonMenu.click();
       });
     }

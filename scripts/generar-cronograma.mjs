@@ -1,5 +1,5 @@
 // Genera public/imagenes/cronograma-practica.svg, el ejemplo de cronograma
-// (diagrama de Gantt) que se muestra en la página de ejemplos.
+// (diagrama de Gantt) que se muestra en la página del anteproyecto.
 //
 // Para cambiar actividades o semanas, edita «sprints» y vuelve a correr:
 //   node scripts/generar-cronograma.mjs

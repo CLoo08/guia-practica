@@ -1,0 +1,378 @@
+---
+import { basePathDe } from '@/data/facultades.js';
+import GuiaConIndice from '@/components/guia/GuiaConIndice.astro';
+import Seccion from '@/components/guia/Seccion.astro';
+import Ejemplo from '@/components/guia/Ejemplo.astro';
+import Cierre from '@/components/guia/Cierre.astro';
+import EnTuFacultad from '@/components/guia/EnTuFacultad.astro';
+import { porFacultad } from '@/data/informe-presentacion-facultades.js';
+// Página de la presentación (sustentación), compartida por todas las
+// facultades. Desde «Cómo hablar en tu presentación», consejos de oratoria.
+// Lo propio de cada facultad (duración, nota, criterios) sale de porFacultad.
+import {
+  secciones,
+  bloques,
+  preguntas,
+  cambiosPalabras,
+  vocabularioDatos,
+  ejercicios,
+  listaDia,
+} from '@/data/presentacion-data.js';
+
+interface Props {
+  /** Facultad del estudiante (de src/data/facultades.js). */
+  facultad: { slug: string; nombre: string };
+}
+
+const { facultad } = Astro.props;
+const datos = porFacultad[facultad.slug];
+const basePath = basePathDe(Astro.url.pathname);
+
+const subtitulo = 'mt-7 mb-0 text-lg font-semibold text-[#7a1c79]';
+---
+
+<GuiaConIndice
+  titulo="Tu presentación"
+  intro="Cómo preparar la sustentación de la práctica profesional: la estructura de la presentación, el guion, las preguntas del tribunal y consejos para hablar con seguridad."
+  secciones={secciones}
+>
+  <Seccion id="como-es" titulo="Cómo es la sustentación">
+    <p class="mt-3">
+      La sustentación es la presentación oral de tu trabajo ante un tribunal de tres profesores, que preside tu asesor.
+      Por lo general es pública y tiene tres partes:
+    </p>
+    <ol class="mt-4 mb-4 grid list-none gap-3 p-0 md:grid-cols-3">
+      <li class="m-0 rounded-2xl bg-[#faf7fa] p-4 ring-1 ring-[#7a1c79]/10">
+        <p class="m-0 font-semibold text-[#2b1f2b]"><span class="mr-1.5 text-[#7a1c79]">1.</span>Exposición</p>
+        <p class="mt-1 mb-0 text-[0.9375rem]">Presentas tu trabajo, apoyándote en diapositivas.</p>
+      </li>
+      <li class="m-0 rounded-2xl bg-[#faf7fa] p-4 ring-1 ring-[#7a1c79]/10">
+        <p class="m-0 font-semibold text-[#2b1f2b]"><span class="mr-1.5 text-[#7a1c79]">2.</span>Preguntas</p>
+        <p class="mt-1 mb-0 text-[0.9375rem]">Cada miembro del tribunal te hace preguntas y te pide aclaraciones.</p>
+      </li>
+      <li class="m-0 rounded-2xl bg-[#faf7fa] p-4 ring-1 ring-[#7a1c79]/10">
+        <p class="m-0 font-semibold text-[#2b1f2b]"><span class="mr-1.5 text-[#7a1c79]">3.</span>Deliberación</p>
+        <p class="mt-1 mb-0 text-[0.9375rem]">El tribunal decide la nota en privado y te la comunica al terminar.</p>
+      </li>
+    </ol>
+    <p>La duración, el peso en la nota y lo que evalúa el tribunal cambian por facultad:</p>
+    <EnTuFacultad facultad={facultad.nombre} fuentes={datos.fuentes}>
+      <p>
+        <strong>Duración:</strong>{' '}
+        {datos.duracion ?? 'la facultad no la publica en sus documentos. Pregúntale a tu asesor cuánto tiempo tendrás.'}
+      </p>
+      {datos.nota && (
+        <p>
+          <strong>Nota final:</strong>{' '}
+          {datos.nota.map(([parte, porcentaje]) => `${parte[0].toLowerCase()}${parte.slice(1)} ${porcentaje} %`).join(', ')}.
+          {datos.notaMinima && ` La nota mínima para aprobar es ${datos.notaMinima}.`}
+        </p>
+      )}
+      {datos.criteriosOral ? (
+        <>
+          <p class="mb-2"><strong>En la exposición, el tribunal evalúa:</strong></p>
+          <ul>
+            {datos.criteriosOral.map((c) => <li>{c}</li>)}
+          </ul>
+        </>
+      ) : (
+        <p>
+          La facultad no publica los criterios de la exposición oral: pídele a tu asesor el formulario de evaluación.
+        </p>
+      )}
+    </EnTuFacultad>
+    <p>
+      El tribunal ya leyó tu informe. La sustentación no es para repetirlo, sino para demostrar que dominas tu proyecto
+      y que puedes explicarlo con claridad.
+    </p>
+  </Seccion>
+
+  <Seccion id="estructura" titulo="Estructura de la presentación">
+    <p class="mt-3">
+      Sigue el orden del informe, pero con menos detalle. Estos tiempos son una referencia para una exposición de 30 a
+      45 minutos: ajústalos a la duración que fije tu facultad.
+    </p>
+    <ol class="m-0 mt-5 list-none divide-y divide-[#7a1c79]/10 overflow-hidden rounded-2xl p-0 ring-1 ring-[#7a1c79]/10">
+      {bloques.map((b, i) => (
+        <li class="m-0 grid gap-1 p-4 sm:grid-cols-[minmax(0,1fr)_5.5rem] sm:gap-6 sm:p-5">
+          <div>
+            <p class="m-0 font-semibold text-[#2b1f2b]"><span class="mr-1.5 text-[#7a1c79] tabular-nums">{i + 1}.</span>{b.titulo}</p>
+            <p class="mt-1 mb-0 text-[0.9375rem]">{b.detalle}</p>
+          </div>
+          <p class="m-0 text-sm font-semibold text-[#7a1c79] tabular-nums sm:pt-0.5 sm:text-right">{b.tiempo}</p>
+        </li>
+      ))}
+    </ol>
+    <ul class="mt-5">
+      <li>
+        <strong>Resume los antecedentes de la empresa.</strong> La historia, la misión y la visión ya están en el informe; en
+        la presentación basta con una diapositiva o con mencionarlos en la introducción.
+      </li>
+      <li><strong>Menciona los cursos en general,</strong> no uno por uno con todo su contenido.</li>
+      <li>
+        <strong>Separa las recomendaciones:</strong> las del proyecto, las de la empresa y las de la universidad o el
+        proceso de la práctica.
+      </li>
+      <li>
+        <strong>Dedica más tiempo a lo que hiciste</strong> (actividades y resultados) que al contexto.
+      </li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="diapositivas" titulo="Diseño de las diapositivas">
+    <p class="mt-3">Las diapositivas te acompañan; no son un documento para leer.</p>
+    <ul>
+      <li><strong>Una idea por diapositiva:</strong> un título y una imagen, o pocas palabras clave. Si hay mucho texto, terminarás leyéndolo.</li>
+      <li><strong>Muestra resultados reales:</strong> capturas, fotos, diagramas y gráficos de tu proyecto.</li>
+      <li><strong>Ubica al tribunal:</strong> numera las diapositivas y pon en una esquina el bloque en el que vas (por ejemplo, «04 Actividades realizadas»).</li>
+      <li><strong>Usa una plantilla sobria,</strong> con los colores de la universidad o de tu facultad, y letra grande que se lea desde el fondo del salón.</li>
+      <li><strong>Usa tablas sencillas</strong> para lo que se compara: roles y permisos, antes y después, versiones.</li>
+      <li><strong>Hazlas mientras preparas el guion:</strong> armar cada diapositiva te ayuda a recordar lo que vas a decir.</li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="guion" titulo="Escribe tu guion">
+    <p class="mt-3">
+      Escribe en una o dos páginas los puntos que vas a decir en cada bloque. No es para memorizarlo palabra por palabra,
+      sino para ordenar tus ideas y saber cómo pasar de un tema al siguiente.
+    </p>
+
+    <h3 class={subtitulo}>La apertura</h3>
+    <p class="mt-2">Saluda, preséntate, di el título de tu trabajo y agradece a tu asesor y al tribunal.</p>
+    <Ejemplo titulo="Ejemplo de apertura">
+      <p>
+        Muy buenos días. Mi nombre es [tu nombre] y hoy les presentaré mi sustentación para optar al título de [título].
+        Mi trabajo se titula «[título del trabajo]». Quiero agradecer a mi asesor, [nombre], por su apoyo antes, durante y
+        después de la práctica, y a los miembros del tribunal, [nombres], por su presencia.
+      </p>
+      <p>
+        Durante esta presentación compartiré las actividades que realicé en la práctica profesional, los resultados que
+        obtuve y lo que aprendí en el proceso.
+      </p>
+    </Ejemplo>
+
+    <h3 class={subtitulo}>La introducción: cuenta una historia</h3>
+    <p class="mt-2">
+      Una historia breve capta la atención mejor que una lista de datos: dónde llegaste, qué reto encontraste y qué
+      significaba resolverlo.
+    </p>
+    <Ejemplo>
+      <p>
+        En el Departamento de Desarrollo de Sistemas de Información de la UTP comenzó una experiencia transformadora:
+        crear el nuevo Sistema de Valija, para mejorar el control del envío y recepción de documentos físicos dentro de
+        la institución. Cada día traía una nueva tarea técnica y, con ella, la oportunidad de aplicar en un entorno real
+        lo aprendido en la carrera.
+      </p>
+    </Ejemplo>
+
+    <h3 class={subtitulo}>Las transiciones y el cierre</h3>
+    <ul class="mt-2">
+      <li>Une los bloques con frases cortas: «Con esto en mente, veamos…», «Ahora pasemos a los resultados».</li>
+      <li>
+        Si tu proyecto reemplaza o mejora algo que ya existía, habla de ello con respeto: vienes a mejorar, no a criticar
+        el trabajo de otros. Quienes lo hicieron pueden estar en la sala.
+      </li>
+      <li>
+        Cierra con tus tres ideas principales, agradece y di: «Quedo atento a sus preguntas».
+      </li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="ensayo" titulo="Cómo ensayar">
+    <ul class="mt-3">
+      <li><strong>Ensaya con cronómetro</strong> hasta ajustarte al tiempo. Anota cuánto tardas en cada bloque.</li>
+      <li><strong>Ensaya en voz alta y de pie,</strong> con las diapositivas, como lo harás ese día.</li>
+      <li><strong>Grábate</strong> y mírate: postura, gestos, muletillas y ritmo.</li>
+      <li><strong>Presenta ante alguien</strong> (amigos, familia o compañeros) y pídeles que te hagan preguntas.</li>
+      <li>
+        <strong>Equilibra el tiempo de cada idea:</strong> desarróllala bien y no la abandones enseguida, pero tampoco te
+        quedes tanto en una que no te alcance para las demás.
+      </li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="preguntas" titulo="Preguntas del tribunal">
+    <p class="mt-3">El tribunal quiere confirmar que el trabajo es tuyo y que entiendes tus decisiones. Prepara respuestas para preguntas como estas:</p>
+    <ul>
+      {preguntas.map((p) => <li>{p}</li>)}
+    </ul>
+    <p>
+      Ten a mano datos concretos (cuántos usuarios, cuánto tiempo se redujo, cuántas versiones hubo) y repasa tu informe
+      la noche anterior. Si no sabes una respuesta, dilo con honestidad y explica cómo la buscarías.
+    </p>
+  </Seccion>
+
+  <Seccion id="hablar" titulo="Cómo hablar en tu presentación">
+    <p class="mt-3">
+      Estos consejos sirven para cualquier facultad. Hablar en público se aprende con práctica, y la seguridad viene de
+      dos cosas: <strong>confianza</strong> en lo que sabes y <strong>conexión</strong> con quienes te escuchan.
+    </p>
+    <p>
+      Comunicar bien es llevar lo complejo a lo sencillo. Lo transmites con el tono de voz, la postura, la mirada, los
+      gestos y las pausas, no solo con las palabras.
+    </p>
+  </Seccion>
+
+  <Seccion id="voz" titulo="Voz, ritmo y pausas">
+    <ul class="mt-3">
+      <li><strong>Empieza con la voz firme.</strong> Un inicio en voz baja transmite inseguridad.</li>
+      <li><strong>Cierra las frases en un tono más grave o plano,</strong> no hacia los agudos: suena más seguro.</li>
+      <li>
+        <strong>Haz silencios de uno a cuatro segundos</strong> después de una idea importante, y mira al público mientras
+        tanto. Un silencio pesa más que una muletilla.
+      </li>
+      <li><strong>Piensa antes de hablar</strong> y habla con fluidez: mejor una pausa breve que llenar el espacio con «eh…».</li>
+      <li><strong>Transmite emoción:</strong> varía la entonación según lo que cuentas. El tono monótono hace que el público se desconecte.</li>
+      <li><strong>Respira bien</strong> para no quedarte sin aire a mitad de una frase.</li>
+      <li><strong>Evita chasquear la lengua</strong> entre frases.</li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="no-verbal" titulo="Lenguaje no verbal">
+    <ul class="mt-3">
+      <li><strong>Mira a los ojos</strong> a los miembros del tribunal y al público, no a la pantalla.</li>
+      <li><strong>Mantén una postura firme</strong>: hombros abiertos y los pies bien apoyados.</li>
+      <li><strong>Usa las manos</strong> para acompañar lo que dices, con gestos naturales.</li>
+      <li><strong>Muévete con intención:</strong> puedes caminar un poco al cambiar de idea, pero sin ir y venir sin parar.</li>
+      <li><strong>Sé auténtico:</strong> no imites a otra persona. Sé tu mejor versión.</li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="mensaje" titulo="Estructura del mensaje">
+    <ul class="mt-3">
+      <li><strong>Regla de tres:</strong> destaca tres ideas clave. Es lo que el público recuerda.</li>
+      <li><strong>Una idea por minuto:</strong> decir menos con claridad es mejor que saturar de información.</li>
+      <li><strong>La emoción antes que la información:</strong> pregúntate qué quieres que sienta el tribunal al escucharte.</li>
+      <li><strong>Lo primero que dices pesa más:</strong> empieza cada bloque con su idea principal.</li>
+      <li><strong>Si hablas de un problema, menciona primero la solución.</strong> Y las cifras negativas, mejor en porcentaje.</li>
+      <li><strong>Sé específico:</strong> un ejemplo concreto convence más que un adjetivo.</li>
+    </ul>
+
+    <h3 class={subtitulo}>Tres formas de empezar</h3>
+    <ul class="mt-2">
+      <li><strong>Un gancho:</strong> un dato o una frase que sorprenda.</li>
+      <li><strong>Una pregunta</strong> que involucre a los demás.</li>
+      <li><strong>Una historia</strong> breve sobre tu experiencia.</li>
+    </ul>
+
+    <h3 class={subtitulo}>Dos estructuras para responder o argumentar</h3>
+    <ul class="mt-2">
+      <li>
+        <strong>Tesis:</strong> plantea la pregunta, anuncia tus puntos y desarrolla cada uno. «Hay tres razones por las que
+        elegimos esta arquitectura: primero…, segundo… y tercero… Por eso la elegimos».
+      </li>
+      <li>
+        <strong>Argumentación:</strong> responde la pregunta, sustenta la respuesta con hechos y datos, y termina con una
+        conclusión que resuma la evidencia.
+      </li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="palabras" titulo="Palabras y muletillas">
+    <dl class="m-0 mt-5 divide-y divide-[#7a1c79]/10 overflow-hidden rounded-2xl ring-1 ring-[#7a1c79]/10">
+      <div class="hidden bg-[#faf7fa] px-5 py-2.5 text-sm font-semibold text-[#6b5f6b] sm:grid sm:grid-cols-2 sm:gap-6" aria-hidden="true">
+        <span>Evita</span><span>En su lugar</span>
+      </div>
+      {cambiosPalabras.map(([evitar, mejor]) => (
+        <div class="grid gap-1 p-4 sm:grid-cols-2 sm:gap-6 sm:px-5">
+          <dt class="text-[0.9375rem] text-[#8a3b3b]"><span class="sr-only">Evita: </span>{evitar}</dt>
+          <dd class="m-0 text-[0.9375rem] font-medium text-[#2b1f2b]"><span class="sr-only">En su lugar: </span>{mejor}</dd>
+        </div>
+      ))}
+    </dl>
+
+    <h3 class={subtitulo}>Para explicar gráficos y estadísticas</h3>
+    <p class="mt-2">
+      Dedica entre 10 y 15 segundos a cada dato: si un gráfico tiene ocho puntos, no te detengas a argumentar cada uno.
+      Estas frases ayudan a variar:
+    </p>
+    <ul class="m-0 mb-4 flex list-none flex-wrap gap-2 p-0">
+      {vocabularioDatos.map((v) => (
+        <li class="m-0 rounded-full bg-[#f6f0f6] px-3.5 py-1.5 text-sm font-medium text-[#7a1c79]">{v}</li>
+      ))}
+    </ul>
+    <p>Aprender palabras nuevas te da más opciones y evita que repitas siempre las mismas.</p>
+  </Seccion>
+
+  <Seccion id="responder" titulo="Responder sin quedarte en blanco">
+    <ul class="mt-3">
+      <li>
+        <strong>Escucha la pregunta completa</strong> sin interrumpir. No puedes responder bien lo que no escuchaste bien.
+      </li>
+      <li>
+        <strong>Simplifica la pregunta:</strong> muchas preguntas son más sencillas de lo que parecen. Busca las palabras
+        clave y responde a eso.
+      </li>
+      <li>
+        <strong>Parafrasea al empezar:</strong> repetir la pregunta con tus palabras confirma que la entendiste y te da unos
+        segundos para pensar.
+      </li>
+      <li>
+        <strong>Responde, explica y repite:</strong> da la respuesta, explícala con un ejemplo de tu proyecto y cierra
+        repitiendo la idea principal.
+      </li>
+      <li><strong>Mantente en el tema</strong> de la pregunta; no cambies a otro que domines mejor.</li>
+    </ul>
+    <Ejemplo titulo="Ejemplo: simplificar y parafrasear">
+      <p>
+        <strong>Pregunta:</strong> «Considerando las limitaciones del sistema anterior y las necesidades de las distintas
+        unidades, ¿de qué manera las decisiones de diseño que tomaste contribuyen a la sostenibilidad del sistema a largo
+        plazo?»
+      </p>
+      <p><strong>Lo que en realidad pregunta:</strong> ¿por qué tu diseño hará que el sistema sea fácil de mantener?</p>
+      <p>
+        <strong>Inicio de la respuesta:</strong> «Elegí este diseño para que el sistema sea fácil de mantener a largo plazo,
+        por dos razones…»
+      </p>
+    </Ejemplo>
+  </Seccion>
+
+  <Seccion id="virtual" titulo="Si la sustentación es virtual">
+    <ul class="mt-3">
+      <li><strong>Mira a la cámara,</strong> no a tu imagen ni a la pantalla: así el tribunal siente que lo miras a los ojos.</li>
+      <li><strong>Mantente encuadrado</strong> todo el tiempo, con la cámara a la altura de los ojos y buena luz de frente.</li>
+      <li><strong>No muevas tanto la cabeza</strong> y usa las manos dentro del encuadre.</li>
+      <li><strong>Prueba antes</strong> el micrófono, la conexión y cómo compartir la pantalla.</li>
+    </ul>
+    {datos.virtual ? (
+      <EnTuFacultad facultad={facultad.nombre} titulo={`Sustentación virtual en la ${facultad.nombre}`} fuentes={datos.fuentes}>
+        <ul>
+          {datos.virtual.map((regla) => <li>{regla}</li>)}
+        </ul>
+      </EnTuFacultad>
+    ) : (
+      <p>Si tu facultad permite la sustentación virtual, pregúntale a tu asesor qué plataforma se usa y si se graba.</p>
+    )}
+  </Seccion>
+
+  <Seccion id="ejercicios" titulo="Ejercicios para practicar">
+    <p class="mt-3">Unos minutos al día durante las semanas previas marcan la diferencia.</p>
+    <ul class="m-0 mt-5 grid list-none gap-3 p-0 md:grid-cols-2">
+      {ejercicios.map(([nombre, texto]) => (
+        <li class="m-0 rounded-2xl bg-[#faf7fa] p-4 ring-1 ring-[#7a1c79]/10 sm:p-5">
+          <p class="m-0 font-semibold text-[#2b1f2b]">{nombre}</p>
+          <p class="mt-1 mb-0 text-[0.9375rem]">{texto}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="mt-5">
+      Leer contenido variado (libros, revistas, podcasts) y los juegos con tiempo límite, como el ajedrez o las damas,
+      también entrenan la rapidez mental para responder preguntas.
+    </p>
+  </Seccion>
+
+  <Seccion id="dia" titulo="El día de la sustentación">
+    <ul class="mt-3">
+      {listaDia.map((item) => <li>{item}</li>)}
+    </ul>
+  </Seccion>
+
+  <Cierre
+    titulo="¿Todavía estás con el informe?"
+    texto="Revisa qué partes lleva y qué revisar antes de entregarlo."
+    enlaces={[
+      { href: `${basePath}/informe-final`, texto: 'Ver el informe final' },
+      { href: `${basePath}/tips`, texto: 'Ver tips' },
+    ]}
+  />
+</GuiaConIndice>
