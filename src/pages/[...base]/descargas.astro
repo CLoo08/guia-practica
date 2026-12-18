@@ -1,0 +1,15 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import DescargasPagina from '@/components/DescargasPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+---
+
+<Layout
+	title={`Formatos y descargas - ${facultad.corto} | GuíaPráctica`}
+	description={`Formularios, modelos de carta y plantillas de la práctica profesional de la ${facultad.nombre} de la Universidad Tecnológica de Panamá, ordenados según los pasos.`}
+>
+	<DescargasPagina />
+</Layout>

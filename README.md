@@ -21,7 +21,10 @@ Y en cada una, estas secciones:
 
 - **Pasos**: el proceso de la práctica en orden. El estudiante puede marcar cada paso como hecho; el avance se guarda en su navegador.
 - **Asesores**: docentes activos de la facultad, con búsqueda y filtro por departamento.
-- **Ejemplos**: estructura del anteproyecto y cómo redactarlo.
+- **Anteproyecto**, **Informe final** y **Presentación**: qué pide cada facultad y cómo redactarlo y presentarlo.
+- **Descargas**: todos los formatos de la facultad en un solo lugar. Salen de los botones de descarga de sus pasos.
+- **Planificador**: el estudiante pone la fecha de inicio de su práctica (y, si quiere, la de sustentación) y ve cuándo vence cada entrega. Puede bajarlas en un `.ics` para su calendario o imprimirlas.
+- **Preguntas frecuentes**: dudas comunes y de cada facultad, con enlace al paso que las explica.
 - **Tips**: consejos de redacción, organización y sustentación.
 - **Sugerencias**: formulario para reportar errores o proponer mejoras, que llega por correo.
 
@@ -64,6 +67,8 @@ src/
 │   ├── informe-final-data.js
 │   ├── informe-presentacion-facultades.js  Informe y sustentación de cada facultad
 │   ├── presentacion-data.js
+│   ├── preguntas-data.js     Preguntas frecuentes, comunes y por facultad
+│   ├── planificador-data.js  Plazos de cada facultad para el planificador
 │   └── tips-data.js
 ├── layouts/           Plantilla común (cabecera, metadatos, pie)
 ├── pages/
@@ -71,10 +76,13 @@ src/
 │   └── api/           Endpoint del formulario de sugerencias
 ├── styles/
 └── utils/
-    └── plugin-pasos.mjs  Numera los pasos y arma el índice al compilar
+    ├── plugin-pasos.mjs  Numera los pasos y arma el índice al compilar
+    ├── pasos-fuente.js   Lee los pasos y sus descargas para Descargas, Preguntas y Planificador
+    └── fechas.js         Cálculo de fechas del planificador
 scripts/
 ├── actualizar-docentes.mjs
-└── generar-cronograma.mjs  Genera la imagen del ejemplo de cronograma
+├── generar-cronograma.mjs  Genera la imagen del ejemplo de cronograma
+└── generar-og.mjs          Genera la imagen para redes sociales de cada facultad
 public/
 ├── documentos/        Formularios y modelos que se descargan desde los pasos
 └── imagenes/
@@ -108,6 +116,7 @@ Lo primero es **encontrar la empresa**. Puedes revisar la [bolsa de trabajo](htt
 - **`id`**: obligatorio y único en el archivo. No cambies el `id` de un paso que ya existe: es la clave con la que se guarda qué pasos marcó cada estudiante. Si dos pasos repiten `id`, el build falla.
 - **Etiquetas en su propia línea**: escribe `<Paso ...>` y `</Paso>` (también `<Nota>`) cada una en su línea, separadas del texto por una línea en blanco. Si van en la misma línea que el texto, lo de adentro no admite párrafos ni listas.
 - **Enlaces**: los que van a otros sitios se abren en una pestaña nueva automáticamente.
+- **Plazos**: si cambias un plazo o un requisito, revisa también `src/data/preguntas-data.js` y `src/data/planificador-data.js`, que los resumen.
 
 Componentes disponibles dentro de los pasos:
 
@@ -132,8 +141,10 @@ También se puede correr a mano con `pnpm actualizar-docentes` o desde la pesta�
 2. Agrega su JSON de docentes en `src/data/` y su logo en `public/imagenes/logos_facultades/`.
 3. Crea sus pasos en `src/content/pasos/<slug>.mdx`, con el mismo `slug` del registro.
 4. Agrega lo que pide para el anteproyecto en `src/data/anteproyecto-facultades.js`, para el informe y la sustentación en `src/data/informe-presentacion-facultades.js`, y su fila de `delAnteproyecto` en `src/data/informe-final-data.js`.
+5. Agrega sus preguntas en `src/data/preguntas-data.js` y sus plazos en `src/data/planificador-data.js`.
+6. Corre `node scripts/generar-og.mjs` para crear su imagen para redes sociales.
 
-Todas las páginas, la barra de navegación y el script de docentes la toman del registro. Si falta el archivo de pasos, el build falla indicándolo.
+Todas las páginas, la barra de navegación y el script de docentes la toman del registro. Si una pregunta o un hito del planificador apunta a un paso que no existe, el build falla. Si falta el archivo de pasos, el build falla indicándolo.
 
 ## Despliegue
 

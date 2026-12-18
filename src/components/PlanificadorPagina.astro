@@ -1,0 +1,354 @@
+---
+import { basePathDe, facultadDeRuta } from '@/data/facultades.js';
+import { planes } from '@/data/planificador-data.js';
+import { pasosDe } from '@/utils/pasos-fuente.js';
+import Nota from '@/components/Nota.astro';
+// Planificador de fechas: el estudiante pone la fecha de inicio de su práctica
+// (y, si quiere, la de la sustentación) y ve las fechas de cada hito de su
+// facultad. Todo se calcula en el navegador; las fechas se guardan en
+// localStorage, como el avance de los pasos.
+
+const ruta = Astro.url.pathname;
+const basePath = basePathDe(ruta);
+const facultad = facultadDeRuta(ruta);
+const plan = planes[facultad.slug];
+if (!plan) throw new Error(`src/data/planificador-data.js: falta el plan de «${facultad.slug}».`);
+
+// Cada hito enlaza a su paso; si el paso no existe, el build falla.
+const pasos = pasosDe(facultad.slug);
+const enlacePaso = (id: string) => {
+  const paso = pasos.find((p) => p.id === id);
+  if (!paso) throw new Error(`src/data/planificador-data.js: el paso «${id}» no existe en ${facultad.slug}.mdx.`);
+  return { href: `${basePath}/pasos#${paso.id}`, texto: `Paso ${paso.numero}: ${paso.titulo}` };
+};
+
+const datos = {
+  clave: `guiapractica:planificador:${basePath || '/'}`,
+  slug: facultad.slug,
+  facultad: facultad.nombre,
+  sitio: new URL(`${basePath}/planificador`, Astro.site).href,
+  inicio: { titulo: 'Empiezas la práctica', enlace: enlacePaso(plan.inicio.paso) },
+  hitos: plan.hitos.map((h) => ({ ...h, enlace: enlacePaso(h.paso) })),
+};
+---
+
+<div class="planificador mx-auto max-w-4xl pb-6">
+  <div class="pt-2 pb-8 sm:pt-4">
+    <h1 class="m-0 text-[2.25rem] leading-tight font-bold text-[#7a1c79] sm:text-5xl">Planificador de fechas</h1>
+    <p class="mt-4 mb-0 text-lg text-[#4b4453]">
+      Pon la fecha en que empieza tu práctica y te mostramos cuándo vence cada entrega en la {facultad.nombre}. Puedes
+      agregar las fechas a tu calendario o imprimirlas.
+    </p>
+  </div>
+
+  <form class="formulario rounded-[1.5rem] bg-white p-5 shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)] ring-1 ring-[#7a1c79]/10 sm:p-7" onsubmit="return false">
+    <div class:list={['grid gap-6', plan.sustentacion && 'sm:grid-cols-2']}>
+      <div>
+        <label for="fecha-inicio" class="block font-semibold text-[#2b1f2b]">{plan.inicio.etiqueta}</label>
+        <p id="ayuda-inicio" class="mt-1 mb-3 text-sm leading-normal text-[#6b5f6b]">{plan.inicio.ayuda}</p>
+        <input
+          id="fecha-inicio"
+          name="inicio"
+          type="date"
+          aria-describedby="ayuda-inicio"
+          class="w-full rounded-xl border border-[#e6dce6] bg-white px-4 py-2.5 text-[#2b1f2b] focus:border-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+        />
+      </div>
+      {
+        plan.sustentacion && (
+          <div>
+            <label for="fecha-sustentacion" class="block font-semibold text-[#2b1f2b]">
+              Fecha deseada de sustentación <span class="font-normal text-[#6b5f6b]">(opcional)</span>
+            </label>
+            <p id="ayuda-sustentacion" class="mt-1 mb-3 text-sm leading-normal text-[#6b5f6b]">{plan.sustentacion.ayuda}</p>
+            <input
+              id="fecha-sustentacion"
+              name="sustentacion"
+              type="date"
+              aria-describedby="ayuda-sustentacion"
+              class="w-full rounded-xl border border-[#e6dce6] bg-white px-4 py-2.5 text-[#2b1f2b] focus:border-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+            />
+          </div>
+        )
+      }
+    </div>
+  </form>
+
+  <section aria-labelledby="titulo-fechas" class="mt-8">
+    <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+      <h2 id="titulo-fechas" class="m-0 text-2xl font-semibold text-[#2b1f2b]">Tus fechas</h2>
+      <div class="acciones flex flex-wrap gap-3">
+        <button
+          type="button"
+          data-accion="calendario"
+          disabled
+          class="inline-flex items-center gap-2 rounded-xl bg-[#7a1c79] px-5 py-2.5 font-semibold text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30 disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12z M16 3v4 M8 3v4 M4 11h16 M12 14v4 M10 16h4" />
+          </svg>
+          Agregar a mi calendario
+        </button>
+        <button
+          type="button"
+          data-accion="imprimir"
+          disabled
+          class="inline-flex items-center gap-2 rounded-xl bg-white px-5 py-2.5 font-semibold text-[#7a1c79] ring-1 ring-[#7a1c79]/20 transition-colors hover:ring-[#7a1c79]/50 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          Imprimir
+        </button>
+      </div>
+    </div>
+
+    <p class="vacio mt-4 mb-0 rounded-[1.5rem] bg-[#faf7fa] p-6 text-[#4b4453] ring-1 ring-[#7a1c79]/10">
+      Elige la fecha de inicio para ver tus fechas.
+    </p>
+    <ol class="linea m-0 mt-6 hidden list-none p-0" aria-live="polite"></ol>
+    <p class="falta-sustentacion mt-4 mb-0 hidden text-[0.9375rem] text-[#6b5f6b]">
+      Pon la fecha en que quieres sustentar para ver también los plazos de la solicitud de sustentación.
+    </p>
+  </section>
+
+  <div class="mt-8">
+    <Nota title="Son fechas de referencia">
+      <p>
+        Se calculan con los plazos que indican los pasos de tu facultad. Los días hábiles cuentan de lunes a viernes y no
+        descuentan los feriados de Panamá. Confirma las fechas con tu asesor y con la Secretaría Académica.
+      </p>
+    </Nota>
+  </div>
+
+  <script type="application/json" id="datos-planificador" set:html={JSON.stringify(datos)} />
+</div>
+
+<style is:global>
+  .planificador .hito[data-pasado] .hito-punto {
+    background-color: #7a1c79;
+    border-color: #7a1c79;
+  }
+  .planificador .hito[data-pasado] .hito-fecha::after {
+    content: ' · ya pasó';
+    font-weight: 400;
+    color: #6b5f6b;
+  }
+  @media print {
+    header.barra,
+    footer,
+    .planificador .acciones,
+    .planificador .vacio {
+      display: none !important;
+    }
+    .planificador .tarjeta-hito {
+      box-shadow: none !important;
+      break-inside: avoid;
+    }
+  }
+</style>
+
+<script>
+  import { leerFecha, desplazar, fechaIcs, sumarDias } from '@/utils/fechas.js';
+
+  type Enlace = { href: string; texto: string };
+  type Desplazamiento = { meses?: number; diasCalendario?: number; diasHabiles?: number };
+  type Hito = Desplazamiento & {
+    titulo: string;
+    detalle?: string;
+    desde: 'inicio' | 'sustentacion';
+    hasta?: Desplazamiento;
+    tipo?: 'limite' | 'hito';
+    enlace: Enlace;
+  };
+  type Datos = {
+    clave: string;
+    slug: string;
+    facultad: string;
+    sitio: string;
+    inicio: { titulo: string; enlace: Enlace };
+    hitos: Hito[];
+  };
+  type Fila = { titulo: string; detalle?: string; fecha: Date; hasta?: Date; tipo?: string; enlace?: Enlace };
+
+  const raiz = document.querySelector<HTMLElement>('.planificador');
+  const json = document.getElementById('datos-planificador');
+  if (raiz && json) {
+    const datos: Datos = JSON.parse(json.textContent!);
+    const inputInicio = raiz.querySelector<HTMLInputElement>('#fecha-inicio')!;
+    const inputSustentacion = raiz.querySelector<HTMLInputElement>('#fecha-sustentacion');
+    const linea = raiz.querySelector<HTMLOListElement>('.linea')!;
+    const vacio = raiz.querySelector<HTMLElement>('.vacio')!;
+    const faltaSustentacion = raiz.querySelector<HTMLElement>('.falta-sustentacion')!;
+    const botones = [...raiz.querySelectorAll<HTMLButtonElement>('[data-accion]')];
+
+    const formato = new Intl.DateTimeFormat('es-PA', {
+      weekday: 'long',
+      day: 'numeric',
+      month: 'long',
+      year: 'numeric',
+      timeZone: 'UTC',
+    });
+    const mayuscula = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
+    const hoy = leerFecha(new Date().toLocaleDateString('en-CA'))!;
+
+    let filas: Fila[] = [];
+
+    function calcular(): Fila[] {
+      const inicio = leerFecha(inputInicio.value);
+      if (!inicio) return [];
+      const sustentacion = leerFecha(inputSustentacion?.value ?? '');
+
+      const resultado: Fila[] = [{ titulo: datos.inicio.titulo, fecha: inicio, tipo: 'hito', enlace: datos.inicio.enlace }];
+      for (const h of datos.hitos) {
+        const base = h.desde === 'inicio' ? inicio : sustentacion;
+        if (!base) continue;
+        resultado.push({
+          titulo: h.titulo,
+          detalle: h.detalle,
+          fecha: desplazar(base, h),
+          hasta: h.hasta ? desplazar(base, h.hasta) : undefined,
+          tipo: h.tipo,
+          enlace: h.enlace,
+        });
+      }
+      if (sustentacion) resultado.push({ titulo: 'Sustentación', fecha: sustentacion, tipo: 'hito' });
+      return resultado.sort((a, b) => a.fecha.getTime() - b.fecha.getTime());
+    }
+
+    function crear<K extends keyof HTMLElementTagNameMap>(etiqueta: K, clase: string, texto?: string) {
+      const el = document.createElement(etiqueta);
+      el.className = clase;
+      if (texto) el.textContent = texto;
+      return el;
+    }
+
+    function dibujar() {
+      filas = calcular();
+      linea.replaceChildren();
+      const hay = filas.length > 0;
+      linea.classList.toggle('hidden', !hay);
+      vacio.classList.toggle('hidden', hay);
+      botones.forEach((b) => (b.disabled = !hay));
+      faltaSustentacion.classList.toggle('hidden', !hay || !inputSustentacion || !!leerFecha(inputSustentacion.value));
+
+      for (const fila of filas) {
+        // La raya vertical (::before) une los puntos de la línea de tiempo.
+        const li = crear(
+          'li',
+          'hito relative grid grid-cols-[1rem_minmax(0,1fr)] gap-x-4 pb-4 last:pb-0 before:absolute before:top-0 before:bottom-0 before:left-[0.4375rem] before:w-0.5 before:bg-[#7a1c79]/15 first:before:top-6 last:before:bottom-auto last:before:h-6',
+        );
+        if ((fila.hasta ?? fila.fecha) < hoy) li.dataset.pasado = '';
+
+        const punto = crear(
+          'span',
+          'hito-punto relative z-10 mt-5 h-4 w-4 rounded-full border-2 bg-white ' +
+            (fila.tipo === 'limite' ? 'border-[#b4442f]' : 'border-[#7a1c79]/40'),
+        );
+        punto.setAttribute('aria-hidden', 'true');
+
+        const tarjeta = crear(
+          'div',
+          'tarjeta-hito rounded-[1.25rem] bg-white p-5 shadow-[0_24px_60px_-34px_rgba(59,13,58,0.35)] ring-1 ' +
+            (fila.tipo === 'limite' ? 'ring-[#b4442f]/20' : 'ring-[#7a1c79]/10'),
+        );
+        const textoFecha = fila.hasta
+          ? `Entre el ${formato.format(fila.fecha)} y el ${formato.format(fila.hasta)}`
+          : mayuscula(formato.format(fila.fecha));
+        tarjeta.append(
+          crear('p', 'hito-fecha m-0 text-sm font-semibold ' + (fila.tipo === 'limite' ? 'text-[#9a3412]' : 'text-[#7a1c79]'), textoFecha),
+          crear('p', 'mt-1 mb-0 text-lg leading-snug font-semibold text-[#2b1f2b]', fila.titulo),
+        );
+        if (fila.detalle) tarjeta.append(crear('p', 'mt-1 mb-0 text-[0.9375rem] leading-normal text-[#4b4453]', fila.detalle));
+        if (fila.enlace) {
+          const a = crear(
+            'a',
+            'mt-2 inline-block rounded-md text-sm font-semibold text-[#7a1c79] underline decoration-[#7a1c79]/30 underline-offset-4 hover:decoration-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 print:hidden',
+            fila.enlace.texto,
+          );
+          a.href = fila.enlace.href;
+          tarjeta.append(a);
+        }
+        li.append(punto, tarjeta);
+        linea.append(li);
+      }
+    }
+
+    // Guardar y recuperar las fechas del estudiante.
+    const guardar = () => {
+      try {
+        localStorage.setItem(
+          datos.clave,
+          JSON.stringify({ inicio: inputInicio.value, sustentacion: inputSustentacion?.value ?? '' }),
+        );
+      } catch {}
+    };
+    try {
+      const guardado = JSON.parse(localStorage.getItem(datos.clave) ?? 'null');
+      if (guardado?.inicio) inputInicio.value = guardado.inicio;
+      if (guardado?.sustentacion && inputSustentacion) inputSustentacion.value = guardado.sustentacion;
+    } catch {}
+
+    for (const input of [inputInicio, inputSustentacion]) {
+      input?.addEventListener('change', () => {
+        guardar();
+        dibujar();
+      });
+    }
+    dibujar();
+
+    // Archivo .ics con un evento de día completo por hito.
+    const escaparIcs = (texto: string) =>
+      texto.replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n');
+    // iCalendar pide líneas de hasta 75 bytes: las largas siguen en la
+    // próxima línea, que empieza con un espacio.
+    const codificador = new TextEncoder();
+    const plegar = (linea: string) => {
+      const partes: string[] = [];
+      let actual = '';
+      for (const caracter of linea) {
+        if (codificador.encode(actual + caracter).length > (partes.length ? 74 : 75)) {
+          partes.push(actual);
+          actual = '';
+        }
+        actual += caracter;
+      }
+      partes.push(actual);
+      return partes.join('\r\n ');
+    };
+
+    function descargarIcs() {
+      const ahora = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+      const eventos = filas.map((fila, i) => {
+        const descripcion = [fila.detalle, fila.enlace && `${fila.enlace.texto}: ${new URL(fila.enlace.href, datos.sitio).href}`]
+          .filter(Boolean)
+          .join('\n');
+        return [
+          'BEGIN:VEVENT',
+          `UID:${datos.slug}-${i}-${fechaIcs(fila.fecha)}@guiapractica.vercel.app`,
+          `DTSTAMP:${ahora}`,
+          `DTSTART;VALUE=DATE:${fechaIcs(fila.fecha)}`,
+          `DTEND;VALUE=DATE:${fechaIcs(sumarDias(fila.hasta ?? fila.fecha, 1))}`,
+          `SUMMARY:${escaparIcs(`Práctica: ${fila.titulo}`)}`,
+          descripcion && `DESCRIPTION:${escaparIcs(descripcion)}`,
+          'END:VEVENT',
+        ].filter(Boolean) as string[];
+      });
+      const lineas = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//GuiaPractica//Planificador//ES',
+        'CALSCALE:GREGORIAN',
+        `X-WR-CALNAME:${escaparIcs(`Práctica profesional - ${datos.facultad}`)}`,
+        ...eventos.flat(),
+        'END:VCALENDAR',
+      ];
+      const archivo = new Blob([lineas.map(plegar).join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' });
+      const enlace = document.createElement('a');
+      enlace.href = URL.createObjectURL(archivo);
+      enlace.download = 'practica-profesional.ics';
+      enlace.click();
+      setTimeout(() => URL.revokeObjectURL(enlace.href), 1000);
+    }
+
+    raiz.querySelector('[data-accion="calendario"]')!.addEventListener('click', descargarIcs);
+    raiz.querySelector('[data-accion="imprimir"]')!.addEventListener('click', () => window.print());
+  }
+</script>

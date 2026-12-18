@@ -1,0 +1,15 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import PreguntasPagina from '@/components/PreguntasPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+---
+
+<Layout
+	title={`Preguntas frecuentes - ${facultad.corto} | GuíaPráctica`}
+	description={`Duración, plazos, evaluaciones, seguro y sustentación: respuestas a las dudas más comunes sobre la práctica profesional en la ${facultad.nombre} de la UTP.`}
+>
+	<PreguntasPagina />
+</Layout>

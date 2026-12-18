@@ -1,5 +1,5 @@
 ---
-import { basePathDe } from '@/data/facultades.js';
+import { basePathDe, facultadDeRuta } from '@/data/facultades.js';
 import '@/styles/global.css';
 import BarraNavegacion from '@/components/BarraNavegacion.astro';
 import PieDePagina from '@/components/PieDePagina.astro';
@@ -20,7 +20,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 // Facultad de la página ('' es Sistemas, que vive en la raíz).
 const ruta = Astro.url.pathname;
 const basePath = basePathDe(ruta);
-const imagenSocial = new URL('/imagenes/logo_utp.webp', Astro.site);
+// Imagen para redes sociales de la facultad (la genera scripts/generar-og.mjs).
+const imagenSocial = new URL(`/imagenes/og/${facultadDeRuta(ruta).slug}.png`, Astro.site);
 ---
 
 <!doctype html>
@@ -42,11 +43,13 @@ const imagenSocial = new URL('/imagenes/logo_utp.webp', Astro.site);
 		<!-- Open Graph -->
 		<meta property="og:type" content="website" />
 		<meta property="og:site_name" content="GuíaPráctica" />
-		<meta property="og:locale" content="es_ES" />
+		<meta property="og:locale" content="es_PA" />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:url" content={canonical} />
 		<meta property="og:image" content={imagenSocial} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
 
 		<!-- Twitter / X -->
 		<meta name="twitter:card" content="summary_large_image" />
@@ -135,10 +138,6 @@ const imagenSocial = new URL('/imagenes/logo_utp.webp', Astro.site);
 			}
 		}
 	}
-	 /* Estilo para el enlace activo */
-	a.active {
-    	font-weight: bold;
-  	}
 	/* Estilos personalizados para el scrollbar */
 	::-webkit-scrollbar {
 		width: 7px;
@@ -345,18 +344,5 @@ document.addEventListener('DOMContentLoaded', () => {
   } else {
     console.error("No se encontraron los elementos del modal");
   }
-
-  // Obtener la URL actual
-  const currentPath = window.location.pathname;
-
-  // Seleccionar todos los enlaces
-  const links = document.querySelectorAll('a');
-
-  // Iterar sobre los enlaces y marcar el activo
-  links.forEach(link => {
-    if (link.getAttribute('href') === currentPath) {
-      link.classList.add('active');
-    }
-  });
 });
 </script>
