@@ -3,6 +3,8 @@ import { basePathDe, facultadDeRuta } from '@/data/facultades.js';
 import '@/styles/global.css';
 import BarraNavegacion from '@/components/BarraNavegacion.astro';
 import PieDePagina from '@/components/PieDePagina.astro';
+// Vercel Web Analytics: cuenta visitas sin cookies. Solo envía datos en Vercel.
+import Analytics from '@vercel/analytics/astro';
 
 interface Props {
 	title: string;
@@ -72,6 +74,7 @@ const imagenSocial = new URL(`/imagenes/og/${facultadDeRuta(ruta).slug}.png`, As
 				<slot />
 			</main>
 			<PieDePagina />
+			<Analytics />
 			<!-- Modal HTML -->
 			<div id="myModal" class="modal space-y-0">
 			<span class="close">&times;</span>
