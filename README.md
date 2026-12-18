@@ -82,7 +82,8 @@ src/
 scripts/
 ├── actualizar-docentes.mjs
 ├── generar-cronograma.mjs  Genera la imagen del ejemplo de cronograma
-└── generar-og.mjs          Genera la imagen para redes sociales de cada facultad
+├── generar-og.mjs          Genera la imagen para redes sociales de cada facultad
+└── generar-ayuda-calendario.mjs  Genera los esquemas de Google Calendar de la ayuda del planificador
 public/
 ├── documentos/        Formularios y modelos que se descargan desde los pasos
 └── imagenes/
