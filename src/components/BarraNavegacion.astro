@@ -7,16 +7,37 @@ const ruta = Astro.url.pathname;
 const basePath = basePathDe(ruta);
 const facultadActual = facultadDeRuta(ruta);
 
-const enlaces = [
+type Enlace = { href: string; texto: string };
+type Grupo = { id: string; texto: string; enlaces: Enlace[] };
+
+// Las secciones sueltas van como enlace; las que son muchas, en un menú.
+const elementos: (Enlace | Grupo)[] = [
   { href: `${basePath}/pasos`, texto: 'Pasos' },
   { href: `${basePath}/asesores`, texto: 'Asesores' },
-  { href: `${basePath}/anteproyecto`, texto: 'Anteproyecto' },
-  { href: `${basePath}/informe-final`, texto: 'Informe final' },
-  { href: `${basePath}/presentacion`, texto: 'Presentación' },
-  { href: `${basePath}/tips`, texto: 'Tips' },
+  {
+    id: 'documentos',
+    texto: 'Documentos',
+    enlaces: [
+      { href: `${basePath}/anteproyecto`, texto: 'Anteproyecto' },
+      { href: `${basePath}/informe-final`, texto: 'Informe final' },
+      { href: `${basePath}/presentacion`, texto: 'Presentación' },
+    ],
+  },
+  {
+    id: 'recursos',
+    texto: 'Recursos',
+    enlaces: [
+      { href: `${basePath}/descargas`, texto: 'Descargas' },
+      { href: `${basePath}/planificador`, texto: 'Planificador' },
+      { href: `${basePath}/preguntas`, texto: 'Preguntas frecuentes' },
+      { href: `${basePath}/tips`, texto: 'Tips' },
+    ],
+  },
   { href: `${basePath}/sugerencias`, texto: 'Sugerencias' },
 ];
+const esGrupo = (e: Enlace | Grupo): e is Grupo => 'enlaces' in e;
 const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
+const grupoActual = (g: Grupo) => g.enlaces.some((e) => esActual(e.href));
 ---
 
 <header class="barra pointer-events-none fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:pt-4">
@@ -35,17 +56,49 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
     <!-- Escritorio -->
     <ul class="m-0 hidden flex-1 list-none items-center justify-center gap-1 p-0 xl:flex">
       {
-        enlaces.map((e) => (
-          <li class="m-0">
-            <a
-              href={e.href}
-              aria-current={esActual(e.href) ? 'page' : undefined}
-              class="block rounded-full px-3.5 py-2 whitespace-nowrap text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:bg-[#7a1c79] aria-[current=page]:text-white"
-            >
-              {e.texto}
-            </a>
-          </li>
-        ))
+        elementos.map((e) =>
+          esGrupo(e) ? (
+            <li class="relative m-0">
+              <button
+                type="button"
+                id={`boton-${e.id}`}
+                aria-expanded="false"
+                aria-controls={`menu-${e.id}`}
+                data-menu-boton
+                data-actual={grupoActual(e) ? '' : undefined}
+                class="flex items-center gap-1.5 rounded-full py-2 pr-2.5 pl-3.5 whitespace-nowrap text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 data-actual:bg-[#7a1c79] data-actual:text-white"
+              >
+                {e.texto}
+                <svg class="flecha h-4 w-4 transition-transform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6l6 -6" />
+                </svg>
+              </button>
+              <ul id={`menu-${e.id}`} hidden class="panel absolute top-[calc(100%+0.75rem)] left-0 m-0 w-60 list-none rounded-3xl p-2">
+                {e.enlaces.map((sub) => (
+                  <li class="m-0">
+                    <a
+                      href={sub.href}
+                      aria-current={esActual(sub.href) ? 'page' : undefined}
+                      class="block rounded-2xl px-4 py-2.5 text-[0.9375rem] text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:font-semibold aria-[current=page]:text-[#7a1c79]"
+                    >
+                      {sub.texto}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ) : (
+            <li class="m-0">
+              <a
+                href={e.href}
+                aria-current={esActual(e.href) ? 'page' : undefined}
+                class="block rounded-full px-3.5 py-2 whitespace-nowrap text-[0.9375rem] font-medium text-[#4b4453] transition-colors hover:bg-[#7a1c79]/8 hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:bg-[#7a1c79] aria-[current=page]:text-white"
+              >
+                {e.texto}
+              </a>
+            </li>
+          ),
+        )
       }
     </ul>
 
@@ -100,18 +153,38 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
 
     <div id="menu-movil" hidden class="panel absolute inset-x-0 top-[calc(100%+0.75rem)] max-h-[calc(100dvh-6.5rem)] overflow-y-auto rounded-[1.75rem] p-3 xl:hidden">
       <ul class="m-0 list-none p-0">
+        {/* En móvil los menús se muestran abiertos, con su nombre como subtítulo. */}
         {
-          enlaces.map((e) => (
-            <li class="m-0">
-              <a
-                href={e.href}
-                aria-current={esActual(e.href) ? 'page' : undefined}
-                class="block rounded-2xl px-4 py-3 text-lg font-medium text-[#2b1f2b] transition-colors hover:bg-[#7a1c79]/8 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:bg-[#7a1c79] aria-[current=page]:text-white"
-              >
-                {e.texto}
-              </a>
-            </li>
-          ))
+          elementos.map((e) =>
+            esGrupo(e) ? (
+              <li class="m-0 mt-2">
+                <p class="mx-4 mt-2 mb-1 text-sm font-semibold text-[#6b5f6b]" id={`movil-${e.id}`}>{e.texto}</p>
+                <ul aria-labelledby={`movil-${e.id}`} class="m-0 mb-2 list-none p-0">
+                  {e.enlaces.map((sub) => (
+                    <li class="m-0">
+                      <a
+                        href={sub.href}
+                        aria-current={esActual(sub.href) ? 'page' : undefined}
+                        class="block rounded-2xl px-4 py-2.5 text-[1.0625rem] font-medium text-[#2b1f2b] transition-colors hover:bg-[#7a1c79]/8 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:bg-[#7a1c79] aria-[current=page]:text-white"
+                      >
+                        {sub.texto}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </li>
+            ) : (
+              <li class="m-0">
+                <a
+                  href={e.href}
+                  aria-current={esActual(e.href) ? 'page' : undefined}
+                  class="block rounded-2xl px-4 py-3 text-lg font-medium text-[#2b1f2b] transition-colors hover:bg-[#7a1c79]/8 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 aria-[current=page]:bg-[#7a1c79] aria-[current=page]:text-white"
+                >
+                  {e.texto}
+                </a>
+              </li>
+            ),
+          )
         }
       </ul>
       <p class="mx-4 mt-4 mb-1.5 text-sm font-semibold text-[#6b5f6b]">Facultad</p>
@@ -177,7 +250,8 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
       0 0 0 1px rgb(122 28 121 / 0.1),
       0 24px 60px -24px rgb(59 13 58 / 0.45);
   }
-  #boton-facultad[aria-expanded='true'] .flecha {
+  #boton-facultad[aria-expanded='true'] .flecha,
+  [data-menu-boton][aria-expanded='true'] .flecha {
     transform: rotate(180deg);
   }
   /* Sin transparencias si el sistema lo pide. */
@@ -201,16 +275,20 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
     window.addEventListener('scroll', marcar, { passive: true });
 
     // Un botón que abre y cierra un panel; se cierra con Escape, al tocar
-    // fuera o al elegir un enlace.
+    // fuera, al elegir un enlace o al abrir otro panel.
+    const cerradores: ((abierto: false) => void)[] = [];
     const conectar = (boton: HTMLButtonElement, panel: HTMLElement, alCambiar?: (abierto: boolean) => void) => {
       const poner = (abierto: boolean) => {
         panel.hidden = !abierto;
         boton.setAttribute('aria-expanded', String(abierto));
         alCambiar?.(abierto);
       };
+      cerradores.push(poner);
       boton.addEventListener('click', (e) => {
         e.stopPropagation();
-        poner(panel.hidden);
+        const abrir = panel.hidden;
+        if (abrir) cerradores.forEach((cerrar) => cerrar !== poner && cerrar(false));
+        poner(abrir);
       });
       document.addEventListener('click', (e) => {
         if (!panel.hidden && !panel.contains(e.target as Node)) poner(false);
@@ -229,6 +307,12 @@ const esActual = (href: string) => ruta.replace(/\/$/, '') === href;
     const botonFacultad = barra.querySelector<HTMLButtonElement>('#boton-facultad');
     const listaFacultades = barra.querySelector<HTMLElement>('#lista-facultades');
     if (botonFacultad && listaFacultades) conectar(botonFacultad, listaFacultades);
+
+    // Menús de secciones (Documentos, Recursos).
+    barra.querySelectorAll<HTMLButtonElement>('[data-menu-boton]').forEach((boton) => {
+      const menu = document.getElementById(boton.getAttribute('aria-controls')!);
+      if (menu) conectar(boton, menu);
+    });
 
     const botonMenu = barra.querySelector<HTMLButtonElement>('#boton-menu');
     const menuMovil = barra.querySelector<HTMLElement>('#menu-movil');

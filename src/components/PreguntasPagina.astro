@@ -1,0 +1,97 @@
+---
+import { basePathDe, facultadDeRuta } from '@/data/facultades.js';
+import { comunes, porFacultad } from '@/data/preguntas-data.js';
+import { pasosDe } from '@/utils/pasos-fuente.js';
+// Preguntas frecuentes: primero las de la facultad, después las comunes.
+// Cada una es un <details>, así que funciona sin JavaScript.
+
+const ruta = Astro.url.pathname;
+const basePath = basePathDe(ruta);
+const facultad = facultadDeRuta(ruta);
+const pasos = pasosDe(facultad.slug);
+
+const conPaso = (preguntas: { pregunta: string; respuesta: string; paso?: string }[]) =>
+  preguntas.map((p) => {
+    if (!p.paso) return { ...p, enlace: undefined };
+    const paso = pasos.find((x) => x.id === p.paso);
+    if (!paso) {
+      throw new Error(`src/data/preguntas-data.js: «${p.pregunta}» apunta al paso «${p.paso}», que no existe en ${facultad.slug}.mdx.`);
+    }
+    return { ...p, enlace: { href: `${basePath}/pasos#${paso.id}`, texto: `Paso ${paso.numero}: ${paso.titulo}` } };
+  });
+
+const grupos = [
+  { titulo: `En la ${facultad.nombre}`, preguntas: conPaso(porFacultad[facultad.slug] ?? []) },
+  { titulo: 'Para todas las facultades', preguntas: conPaso(comunes) },
+].filter((g) => g.preguntas.length > 0);
+
+// Datos estructurados para que los buscadores entiendan la página (solo texto).
+const sinEtiquetas = (html: string) => html.replace(/<[^>]+>/g, '');
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: grupos.flatMap((g) =>
+    g.preguntas.map((p) => ({
+      '@type': 'Question',
+      name: p.pregunta,
+      acceptedAnswer: { '@type': 'Answer', text: sinEtiquetas(p.respuesta) },
+    })),
+  ),
+};
+---
+
+<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+
+<div class="mx-auto max-w-4xl pb-6">
+  <div class="pt-2 pb-8 sm:pt-4">
+    <h1 class="m-0 text-[2.25rem] leading-tight font-bold text-[#7a1c79] sm:text-5xl">Preguntas frecuentes</h1>
+    <p class="mt-4 mb-0 text-lg text-[#4b4453]">
+      Respuestas cortas a las dudas más comunes sobre la práctica profesional. Cada una enlaza al paso donde se explica con
+      detalle.
+    </p>
+  </div>
+
+  {
+    grupos.map((grupo) => (
+      <section class="mb-10 last:mb-0">
+        <h2 class="mt-0 mb-4 text-2xl font-semibold text-[#2b1f2b]">{grupo.titulo}</h2>
+        <div class="space-y-3">
+          {grupo.preguntas.map((p) => (
+            <details class="pregunta group rounded-[1.25rem] bg-white ring-1 ring-[#7a1c79]/10 open:shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 rounded-[1.25rem] px-5 py-4 text-[1.0625rem] font-semibold text-[#2b1f2b] transition-colors hover:text-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25 sm:px-6 [&::-webkit-details-marker]:hidden">
+                {p.pregunta}
+                <svg class="h-5 w-5 shrink-0 text-[#7a1c79] transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M6 9l6 6l6 -6" />
+                </svg>
+              </summary>
+              <div class="px-5 pb-5 leading-relaxed text-[#4b4453] sm:px-6">
+                <p class="m-0 [&_strong]:font-semibold [&_strong]:text-[#2b1f2b]" set:html={p.respuesta} />
+                {p.enlace && (
+                  <a
+                    href={p.enlace.href}
+                    class="mt-3 inline-block rounded-md text-[0.9375rem] font-semibold text-[#7a1c79] underline decoration-[#7a1c79]/30 underline-offset-4 hover:decoration-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+                  >
+                    {p.enlace.texto}
+                  </a>
+                )}
+              </div>
+            </details>
+          ))}
+        </div>
+      </section>
+    ))
+  }
+
+  <aside class="mt-10 flex flex-col items-start gap-4 rounded-[1.5rem] bg-[#f6f0f6] p-6 ring-1 ring-[#7a1c79]/10 sm:flex-row sm:items-center sm:justify-between sm:p-7">
+    <div>
+      <p class="m-0 text-xl font-semibold text-[#2b1f2b]">¿No encontraste tu duda?</p>
+      <p class="mt-1 mb-0 text-[#4b4453]">Escríbenos y la agregamos a esta página.</p>
+    </div>
+    <a
+      href={`${basePath}/sugerencias`}
+      class="inline-flex shrink-0 items-center justify-center rounded-xl bg-[#7a1c79] px-5 py-2.5 font-semibold text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30"
+    >
+      Enviar una pregunta
+    </a>
+  </aside>
+</div>

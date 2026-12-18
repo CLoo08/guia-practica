@@ -1,0 +1,66 @@
+---
+import { basePathDe, facultadDeRuta } from '@/data/facultades.js';
+import { pasosDe } from '@/utils/pasos-fuente.js';
+import DownloadButton from '@/components/DownloadButton.astro';
+import Nota from '@/components/Nota.astro';
+// Todos los formatos de una facultad en un solo lugar. Salen de los
+// <DownloadButton> de sus pasos, agrupados por el paso en que se usan.
+
+const ruta = Astro.url.pathname;
+const basePath = basePathDe(ruta);
+const facultad = facultadDeRuta(ruta);
+const pasosConDescargas = pasosDe(facultad.slug).filter((p) => p.descargas.length > 0);
+---
+
+<div class="mx-auto max-w-4xl pb-6">
+  <div class="pt-2 pb-8 sm:pt-4">
+    <h1 class="m-0 text-[2.25rem] leading-tight font-bold text-[#7a1c79] sm:text-5xl">Formatos y descargas</h1>
+    <p class="mt-4 mb-0 text-lg text-[#4b4453]">
+      Los formatos que usarás en la práctica de la {facultad.nombre}, en el orden de los pasos y con un enlace al paso
+      donde se explica cada uno.
+    </p>
+  </div>
+
+  <Nota title="Confirma la versión vigente" tipo="aviso">
+    <p>
+      Las facultades actualizan sus formularios de vez en cuando. Antes de entregar, confirma en la Secretaría Académica o
+      con tu asesor que estás usando la versión vigente.
+    </p>
+  </Nota>
+
+  {
+    pasosConDescargas.length === 0 ? (
+      <div class="mt-8 rounded-[1.5rem] bg-white p-7 text-center ring-1 ring-[#7a1c79]/10">
+        <p class="m-0 text-lg font-semibold text-[#2b1f2b]">Todavía no hay formatos para descargar en esta facultad.</p>
+        <p class="mt-2 mb-5 text-[#4b4453]">Los pasos indican dónde conseguir cada formulario.</p>
+        <a
+          href={`${basePath}/pasos`}
+          class="inline-flex items-center justify-center rounded-xl bg-[#7a1c79] px-5 py-2.5 font-semibold text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30"
+        >
+          Ver los pasos
+        </a>
+      </div>
+    ) : (
+      <ol class="m-0 mt-8 list-none space-y-4 p-0">
+        {pasosConDescargas.map((paso) => (
+          <li class="rounded-[1.5rem] bg-white p-5 shadow-[0_24px_60px_-34px_rgba(59,13,58,0.4)] ring-1 ring-[#7a1c79]/10 sm:p-7">
+            <p class="m-0 text-sm font-semibold text-[#6b5f6b]">Paso {paso.numero}</p>
+            <h2 class="mt-1 mb-4 text-xl leading-snug font-semibold text-[#7a1c79]">
+              <a
+                href={`${basePath}/pasos#${paso.id}`}
+                class="rounded-md underline decoration-[#7a1c79]/30 underline-offset-4 hover:decoration-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"
+              >
+                {paso.titulo}
+              </a>
+            </h2>
+            <div class="flex flex-wrap gap-x-3 [&>a]:mb-0 [&>a]:mt-0 gap-y-3">
+              {paso.descargas.map((d) => (
+                <DownloadButton fileUrl={d.fileUrl} fileName={d.fileName} text={d.text} />
+              ))}
+            </div>
+          </li>
+        ))}
+      </ol>
+    )
+  }
+</div>

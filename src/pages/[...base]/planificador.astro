@@ -1,0 +1,15 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import PlanificadorPagina from '@/components/PlanificadorPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+---
+
+<Layout
+	title={`Planificador de fechas - ${facultad.corto} | GuíaPráctica`}
+	description={`Calcula las fechas de las evaluaciones, la entrega del informe y la sustentación de tu práctica profesional en la ${facultad.nombre} de la UTP, y agrégalas a tu calendario.`}
+>
+	<PlanificadorPagina />
+</Layout>
