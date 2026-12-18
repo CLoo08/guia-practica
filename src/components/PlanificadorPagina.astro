@@ -125,10 +125,19 @@ const datos = {
           <li class="pl-1">
             Abre <a href="https://calendar.google.com/" target="_blank" rel="noopener noreferrer" class="font-semibold text-[#7a1c79] underline decoration-[#7a1c79]/30 underline-offset-4 hover:decoration-[#7a1c79]">calendar.google.com</a>.
           </li>
-          <li class="pl-1">Haz clic en el engranaje (arriba a la derecha) › <strong class="text-[#2b1f2b]">Configuración</strong>.</li>
-          <li class="pl-1">En el menú de la izquierda, entra en <strong class="text-[#2b1f2b]">Importar y exportar</strong>.</li>
+          <li class="pl-1">
+            Haz clic en el engranaje (arriba a la derecha) › <strong class="text-[#2b1f2b]">Configuración</strong>.
+            <img src="/imagenes/calendario/paso-2-configuracion.svg" alt="Esquema de Google Calendar: el engranaje arriba a la derecha abre un menú con la opción Configuración resaltada." width="640" height="360" loading="lazy" decoding="async" class="ilustracion" />
+          </li>
+          <li class="pl-1">
+            En el menú de la izquierda, entra en <strong class="text-[#2b1f2b]">Importar y exportar</strong>.
+            <img src="/imagenes/calendario/paso-3-importar-exportar.svg" alt="Esquema de la configuración de Google Calendar: en el menú de la izquierda está resaltada la opción Importar y exportar." width="640" height="360" loading="lazy" decoding="async" class="ilustracion" />
+          </li>
           <li class="pl-1">Elige el archivo descargado y el calendario donde quieres guardarlo.</li>
-          <li class="pl-1">Haz clic en <strong class="text-[#2b1f2b]">Importar</strong>. Las fechas también aparecerán en la app del celular.</li>
+          <li class="pl-1">
+            Haz clic en <strong class="text-[#2b1f2b]">Importar</strong>. Las fechas también aparecerán en la app del celular.
+            <img src="/imagenes/calendario/paso-4-5-importar.svg" alt="Esquema de la sección Importar: el archivo practica-profesional.ics elegido (paso 4), el calendario Práctica profesional en la lista Añadir al calendario (paso 4) y el botón Importar (paso 5)." width="640" height="360" loading="lazy" decoding="async" class="ilustracion" />
+          </li>
         </ol>
         <p class="mt-0 mb-3">
           <strong class="text-[#2b1f2b]">Consejo:</strong> antes de importar, crea un calendario aparte llamado «Práctica
@@ -136,6 +145,7 @@ const datos = {
           fechas de una vez. Si después cambias la fecha de inicio, borra ese calendario y vuelve a importar el archivo
           nuevo: Google no reemplaza los eventos que ya importaste.
         </p>
+        <img src="/imagenes/calendario/crear-calendario.svg" alt="Esquema de la barra lateral de Google Calendar: el botón + junto a Otros calendarios abre un menú con la opción Crear calendario resaltada." width="640" height="360" loading="lazy" decoding="async" class="ilustracion mb-4" />
         <p class="m-0">
           <strong class="text-[#2b1f2b]">En iPhone</strong>, al tocar el botón puedes agregar las fechas directamente al
           Calendario de Apple. <strong class="text-[#2b1f2b]">En Android</strong>, abre calendar.google.com en el
@@ -158,6 +168,16 @@ const datos = {
 </div>
 
 <style is:global>
+  /* Esquemas de Google Calendar en la ayuda para importar. */
+  .planificador .ilustracion {
+    display: block;
+    width: 100%;
+    max-width: 32rem;
+    height: auto;
+    margin-top: 0.625rem;
+    border-radius: 0.875rem;
+    box-shadow: 0 12px 30px -20px rgb(59 13 58 / 0.35);
+  }
   .planificador .hito[data-pasado] .hito-punto {
     background-color: #7a1c79;
     border-color: #7a1c79;
