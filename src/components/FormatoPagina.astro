@@ -1,0 +1,181 @@
+---
+import { basePathDe, facultadDeRuta } from '@/data/facultades.js';
+import { porFacultad } from '@/data/informe-presentacion-facultades.js';
+import {
+  secciones,
+  pasosNumeracion,
+  errores,
+  revisionFinal,
+  herramientas,
+} from '@/data/formato-data.js';
+import GuiaConIndice from '@/components/guia/GuiaConIndice.astro';
+import Seccion from '@/components/guia/Seccion.astro';
+import EnTuFacultad from '@/components/guia/EnTuFacultad.astro';
+import Nota from '@/components/Nota.astro';
+import Cierre from '@/components/guia/Cierre.astro';
+import DownloadButton from '@/components/DownloadButton.astro';
+// Formato del documento en Word y herramientas útiles. Lo que pide cada
+// facultad sale de informe-presentacion-facultades.js (notas «Formato:»).
+
+const ruta = Astro.url.pathname;
+const basePath = basePathDe(ruta);
+const facultad = facultadDeRuta(ruta);
+const datos = porFacultad[facultad.slug];
+const reglas = (datos?.notas ?? [])
+  .filter((n) => n.startsWith('Formato:'))
+  .map((n) => n.replace(/^Formato:\s*/, ''))
+  .map((n) => n.charAt(0).toUpperCase() + n.slice(1));
+const plantilla = datos?.plantilla;
+---
+
+<GuiaConIndice
+  titulo="Formato y herramientas"
+  intro="Cómo dar formato al informe en Word sin pelear con él: estilos, índice automático, numeración de páginas y los errores más comunes. Al final, herramientas gratuitas que te ahorran tiempo."
+  secciones={secciones}
+>
+  <Seccion id="tu-facultad" titulo="El formato de tu facultad">
+    <p class="mt-3">
+      Cada facultad define márgenes, letra e interlineado. Configúralos <strong>antes</strong> de empezar a escribir:
+      cambiarlos al final mueve todas las páginas, las figuras y el índice.
+    </p>
+    <EnTuFacultad facultad={facultad.nombre} fuentes={datos?.fuentes ?? []}>
+      {
+        reglas.length > 0 ? (
+          reglas.map((r) => <p>{r}</p>)
+        ) : (
+          <p>
+            La facultad no publica estas medidas en los documentos que revisamos. Pide a tu asesor la guía de formato
+            vigente.
+          </p>
+        )
+      }
+      {plantilla && <DownloadButton fileUrl={plantilla.href} fileName={plantilla.nombre} text="Descarga la plantilla del informe" />}
+    </EnTuFacultad>
+    <p>
+      Los márgenes se cambian en Disposición › Márgenes › Márgenes personalizados, y el interlineado en Inicio › Párrafo.
+      Si tu facultad tiene plantilla, empieza a escribir directamente en ella.
+    </p>
+  </Seccion>
+
+  <Seccion id="estilos" titulo="Usa estilos para los títulos">
+    <p class="mt-3">
+      Si das formato a los títulos a mano (negrita, tamaño, centrado), Word no sabe que son títulos. Con los
+      <strong>estilos</strong> (Inicio › Estilos) los marca como tales, y eso permite el índice automático, el panel de
+      navegación y cambiar el formato de todos los títulos a la vez.
+    </p>
+    <ul>
+      <li><strong>Título 1</strong> para capítulos o secciones principales, <strong>Título 2</strong> para subtemas y <strong>Título 3</strong> para el siguiente nivel.</li>
+      <li><strong>Normal</strong> para el texto. Configura en él la letra, el tamaño y el interlineado de tu facultad.</li>
+      <li>Para cambiar un estilo, clic derecho sobre él › Modificar. El cambio se aplica en todo el documento.</li>
+      <li>Activa Vista › Panel de navegación para moverte por el documento usando los títulos.</li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="indice" titulo="Índice automático">
+    <p class="mt-3">
+      Con los estilos aplicados, el índice se hace solo: pon el cursor donde va y elige Referencias › Tabla de contenido.
+    </p>
+    <ul>
+      <li>No escribas el índice a mano: los números de página dejan de coincidir con cualquier cambio.</li>
+      <li>Después de editar, actualízalo con clic derecho › Actualizar campo › Actualizar toda la tabla.</li>
+      <li>Para el índice de figuras y el de tablas, usa Referencias › Insertar tabla de ilustraciones (ver la sección de figuras y tablas).</li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="numeracion" titulo="Numeración de páginas">
+    <p class="mt-3">
+      Lo habitual es numerar las páginas preliminares (agradecimientos, índices, resumen) en romanos y empezar en 1 desde
+      la introducción o el primer capítulo. Confirma con tu facultad qué páginas llevan número y dónde va. Para lograrlo
+      en Word necesitas un <strong>salto de sección</strong>:
+    </p>
+    <ol class="m-0 mb-4 list-decimal space-y-2 pl-6 marker:font-semibold marker:text-[#7a1c79]">
+      {pasosNumeracion.map((p) => <li class="pl-1">{p}</li>)}
+    </ol>
+    {
+      facultad.slug === 'mecanica' && (
+        <EnTuFacultad facultad={facultad.nombre}>
+          <p>
+            El número de página va en el centro de la parte superior, desde el cuerpo del trabajo. La primera hoja, el
+            agradecimiento y la dedicatoria no llevan número impreso.
+          </p>
+          <p>
+            <a href={`${basePath}/pasos#informe-final`}>Ver el paso del informe final</a>
+          </p>
+        </EnTuFacultad>
+      )
+    }
+  </Seccion>
+
+  <Seccion id="figuras" titulo="Figuras y tablas numeradas">
+    <p class="mt-3">
+      Selecciona la figura o la tabla y usa Referencias › Insertar título. Word la numera sola (Figura 1, Figura 2…) y
+      vuelve a numerar si agregas o quitas alguna.
+    </p>
+    <ul>
+      <li>Para mencionarla en el texto («como se ve en la Figura 3»), usa Referencias › Referencia cruzada: el número se actualiza solo.</li>
+      <li>Pon la fuente debajo de cada figura o tabla, también si es de elaboración propia.</li>
+      <li>Sigue la norma de citas de tu facultad (APA o IEEE) para saber dónde van el título y la fuente.</li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="errores" titulo="Errores frecuentes de formato">
+    <dl class="m-0 mt-5 divide-y divide-[#7a1c79]/10 overflow-hidden rounded-2xl ring-1 ring-[#7a1c79]/10">
+      {errores.map(([error, solucion]) => (
+        <div class="grid gap-1 p-4 sm:grid-cols-[14rem_minmax(0,1fr)] sm:gap-6 sm:p-5">
+          <dt class="font-semibold text-[#2b1f2b]">{error}</dt>
+          <dd class="m-0 text-[0.9375rem]">{solucion}</dd>
+        </div>
+      ))}
+    </dl>
+  </Seccion>
+
+  <Seccion id="antes-de-entregar" titulo="Antes de entregar">
+    <ul class="mt-3">
+      {revisionFinal.map((r) => <li>{r}</li>)}
+    </ul>
+    <p>
+      También revisa la lista de <a href={`${basePath}/informe-final#errores-comunes`}>errores frecuentes del contenido</a> en la página
+      del informe final.
+    </p>
+  </Seccion>
+
+  <Seccion id="herramientas" titulo="Herramientas útiles">
+    <p class="mt-3">Todas tienen una versión gratuita suficiente para la práctica.</p>
+    <div class="mt-5 grid gap-4 md:grid-cols-2">
+      {herramientas.map((g) => (
+        <div class="rounded-2xl bg-[#faf7fa] p-5 ring-1 ring-[#7a1c79]/10">
+          <h3 class="m-0 text-base font-semibold text-[#7a1c79]">{g.grupo}</h3>
+          <ul class="m-0 mt-3 list-none space-y-3 p-0">
+            {g.items.map((h) => (
+              <li class="m-0 p-0 text-[0.9375rem] leading-normal">
+                {h.href ? (
+                  <a href={h.href} target="_blank" rel="noopener noreferrer" class="font-semibold">
+                    {h.nombre}
+                  </a>
+                ) : (
+                  <strong>{h.nombre}</strong>
+                )}
+                <span class="block">{h.detalle}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
+    </div>
+    <Nota title="Cuidado con los verificadores de plagio gratuitos" tipo="aviso">
+      <p>
+        Algunos sitios guardan los textos que subes. Si después la facultad pasa tu informe por su programa antiplagio,
+        podría coincidir con tu propia copia. Si quieres revisarlo antes, pregunta a tu asesor qué herramienta usar.
+      </p>
+    </Nota>
+  </Seccion>
+
+  <Cierre
+    titulo="¿Listo para escribir?"
+    texto="Revisa qué partes lleva el informe y cómo preparar la sustentación."
+    enlaces={[
+      { href: `${basePath}/informe-final`, texto: 'Ver el informe final' },
+      { href: `${basePath}/presentacion`, texto: 'Ver la presentación' },
+    ]}
+  />
+</GuiaConIndice>

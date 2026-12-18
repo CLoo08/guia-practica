@@ -16,6 +16,12 @@ const totalAsesores = docentes.filter((d) => d.activo === true).length;
 // El recorrido de un estudiante por la guía, en el orden en que lo necesita.
 const etapas = [
   {
+    href: `${basePath}/conseguir-practica`,
+    titulo: 'Consigue tu práctica',
+    texto: 'Cómo armar el currículum y la carta de presentación sin experiencia, y cómo preparar la entrevista.',
+    enlace: 'Ver cómo conseguirla',
+  },
+  {
     href: `${basePath}/pasos`,
     titulo: 'Sigue los pasos',
     texto: 'Desde buscar la empresa hasta la sustentación, en el orden que pide tu facultad.',
@@ -52,6 +58,12 @@ const etapas = [
     enlace: 'Ver el informe final',
   },
   {
+    href: `${basePath}/formato`,
+    titulo: 'Dale formato sin sufrir',
+    texto: 'Estilos, índice automático y numeración de páginas en Word, y herramientas gratuitas útiles.',
+    enlace: 'Ver formato y herramientas',
+  },
+  {
     href: `${basePath}/presentacion`,
     titulo: 'Prepara la sustentación',
     texto: 'Cómo armar las diapositivas, ensayar y hablar con seguridad frente al tribunal.',
@@ -62,6 +74,12 @@ const etapas = [
     titulo: 'Resuelve tus dudas',
     texto: 'Duración, plazos, evaluaciones y seguro: las preguntas más comunes de tu facultad.',
     enlace: 'Ver las preguntas',
+  },
+  {
+    href: `${basePath}/imprevistos`,
+    titulo: 'Si algo sale mal',
+    texto: 'Qué hacer si rechazan tu propuesta, tu asesor no responde o la empresa cambia los planes.',
+    enlace: 'Ver qué hacer',
   },
   {
     href: `${basePath}/tips`,
