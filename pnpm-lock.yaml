@@ -23,6 +23,9 @@ importers:
       '@tailwindcss/vite':
         specifier: ^4.3.5
         version: 4.3.5(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(yaml@2.9.1))
+      '@vercel/analytics':
+        specifier: ^2.0.1
+        version: 2.0.1
       astro:
         specifier: 7.5.1
         version: 7.5.1(@types/node@26.6.12)(@vercel/functions@3.13.0)(jiti@2.7.0)(yaml@2.9.1)
