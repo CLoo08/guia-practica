@@ -1,0 +1,172 @@
+---
+import { basePathDe } from '@/data/facultades.js';
+import GuiaConIndice from '@/components/guia/GuiaConIndice.astro';
+import Seccion from '@/components/guia/Seccion.astro';
+import Ejemplo from '@/components/guia/Ejemplo.astro';
+import Cierre from '@/components/guia/Cierre.astro';
+import {
+  secciones,
+  partesCv,
+  reglasCv,
+  preguntasEntrevista,
+  preguntasParaHacer,
+} from '@/data/conseguir-practica-data.js';
+// Cómo conseguir la práctica: currículum, carta de presentación, correo y
+// entrevista. El contenido es el mismo en todas las facultades.
+
+const basePath = basePathDe(Astro.url.pathname);
+---
+
+<GuiaConIndice
+  titulo="Consigue tu práctica"
+  intro="Cómo preparar el currículum y la carta de presentación cuando todavía no tienes experiencia, y cómo prepararte para la entrevista."
+  secciones={secciones}
+>
+  <Seccion id="cv" titulo="Tu currículum">
+    <p class="mt-3">
+      La persona que revisa tu currículum le dedica pocos segundos. Ordénalo para que en ese tiempo vea qué estudias, qué
+      sabes hacer y qué has hecho.
+    </p>
+    <dl class="m-0 mt-5 divide-y divide-[#7a1c79]/10 overflow-hidden rounded-2xl ring-1 ring-[#7a1c79]/10">
+      {partesCv.map(([parte, detalle]) => (
+        <div class="grid gap-1 p-4 sm:grid-cols-[12rem_minmax(0,1fr)] sm:gap-6 sm:p-5">
+          <dt class="font-semibold text-[#2b1f2b]">{parte}</dt>
+          <dd class="m-0 text-[0.9375rem]">{detalle}</dd>
+        </div>
+      ))}
+    </dl>
+    <p class="mt-5 mb-2 font-semibold text-[#2b1f2b]">Antes de enviarlo</p>
+    <ul>
+      {reglasCv.map((r) => <li>{r}</li>)}
+    </ul>
+  </Seccion>
+
+  <Seccion id="proyectos" titulo="Sin experiencia: tus proyectos cuentan">
+    <p class="mt-3">
+      Casi nadie llega a la práctica con experiencia laboral, y las empresas lo saben. Lo que buscan es ver que puedes
+      aprender y terminar lo que empiezas. Tus proyectos de clase lo demuestran si los describes bien: qué hiciste tú,
+      con qué herramientas y qué resultado tuvo.
+    </p>
+    <Ejemplo titulo="Un proyecto en el currículum">
+      <p class="mb-1 text-sm font-medium text-[#8a3b3b]">Antes</p>
+      <p class="text-[#6b5f6b] line-through decoration-[#8a3b3b]/40">Proyecto final de Base de Datos.</p>
+      <p class="mb-1 text-sm font-medium text-[#7a1c79]">Después</p>
+      <p class="font-medium text-[#2b1f2b]">
+        Sistema de reservas para un laboratorio (proyecto de Base de Datos, equipo de 3). Diseñé el modelo de datos en
+        MySQL y las consultas de reportes; el sistema reemplazó la hoja de cálculo que usaba el laboratorio.
+      </p>
+    </Ejemplo>
+    <p>
+      Sirve igual en cualquier carrera: un diseño estructural de un curso, un análisis de costos, una práctica de
+      laboratorio con mediciones reales o un plan de mantenimiento. Si tienes fotos, planos o código, agrégalos a un
+      portafolio y pon el enlace en el currículum.
+    </p>
+  </Seccion>
+
+  <Seccion id="carta" titulo="La carta de presentación">
+    <p class="mt-3">
+      La carta explica por qué quieres esa plaza en esa empresa, algo que el currículum no dice. Hazla corta (tres o
+      cuatro párrafos) y escríbela de nuevo para cada empresa: una carta genérica se nota.
+    </p>
+    <ul>
+      <li><strong>Primer párrafo:</strong> quién eres, qué estudias y a qué plaza aplicas (o que buscas hacer tu práctica profesional allí).</li>
+      <li><strong>Segundo párrafo:</strong> qué sabes hacer que le sirve a la empresa, con un proyecto o logro como prueba.</li>
+      <li><strong>Tercer párrafo:</strong> por qué esa empresa: algo concreto que te interesa de ella.</li>
+      <li><strong>Cierre:</strong> tu disponibilidad y que quedas atento a una entrevista.</li>
+    </ul>
+    <Ejemplo titulo="Ejemplo de carta">
+      <p>Estimada Ing. [Apellido]:</p>
+      <p>
+        Mi nombre es [Nombre Apellido] y estudio el último año de [carrera] en la Universidad Tecnológica de Panamá. Le
+        escribo para aplicar a la plaza de práctica profesional en el departamento de [área] que publicaron en [dónde la
+        viste].
+      </p>
+      <p>
+        Durante la carrera trabajé en [proyecto], donde [lo que hiciste y el resultado]. Me interesa seguir
+        desarrollando esas habilidades en un entorno real, y la práctica es parte de mi trabajo de graduación.
+      </p>
+      <p>
+        Conozco el trabajo de [empresa] en [proyecto, producto o sector], y me gustaría aportar a ese tipo de proyectos.
+      </p>
+      <p>
+        Adjunto mi currículum. Quedo a su disposición para una entrevista en el horario que le convenga.
+      </p>
+      <p class="mb-0">Atentamente,<br />[Nombre Apellido]<br />[Teléfono] · [Correo]</p>
+    </Ejemplo>
+  </Seccion>
+
+  <Seccion id="correo" titulo="El correo con el que lo envías">
+    <p class="mt-3">
+      El correo es lo primero que leen. Si la empresa no pide otra cosa, la carta puede ir en el cuerpo del correo y el
+      currículum como PDF adjunto.
+    </p>
+    <ul>
+      <li>Asunto claro: <strong>«Aplicación a práctica profesional – [carrera] – [Nombre Apellido]»</strong>.</li>
+      <li>Si conoces el nombre de quien recibe el correo, úsalo. Si no, «Estimado equipo de Recursos Humanos».</li>
+      <li>Revisa que el adjunto sea el archivo correcto antes de enviar.</li>
+      <li>Si en una semana no te responden, envía un seguimiento corto en el mismo hilo.</li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="antes-entrevista" titulo="Antes de la entrevista">
+    <ul class="mt-3">
+      <li>Investiga la empresa: a qué se dedica, sus proyectos recientes y en qué área estarías.</li>
+      <li>Repasa tu currículum: te preguntarán por cualquier cosa que pusiste en él.</li>
+      <li>Prepara dos o tres historias de proyectos que puedas contar con detalle.</li>
+      <li>Ten a mano lo que pide tu facultad para la práctica (duración, supervisor, documentos): está en los <a href={`${basePath}/pasos`}>pasos</a>.</li>
+      <li>Si es presencial, llega 10 minutos antes y lleva el currículum impreso.</li>
+      <li>Si es virtual, prueba la cámara, el micrófono y el enlace antes, y busca un lugar con buena luz y sin ruido.</li>
+    </ul>
+  </Seccion>
+
+  <Seccion id="preguntas" titulo="Preguntas frecuentes en la entrevista">
+    <p class="mt-3">No memorices respuestas: prepara qué quieres contar en cada una y practícalo en voz alta.</p>
+    <dl class="m-0 mt-5 space-y-3">
+      {preguntasEntrevista.map((p) => (
+        <div class="rounded-2xl bg-[#faf7fa] p-4 ring-1 ring-[#7a1c79]/10 sm:p-5">
+          <dt class="font-semibold text-[#2b1f2b]">«{p.pregunta}»</dt>
+          <dd class="m-0 mt-1 text-[0.9375rem]">{p.consejo}</dd>
+        </div>
+      ))}
+    </dl>
+    <p class="mt-5 mb-2 font-semibold text-[#2b1f2b]">Preguntas que puedes hacer tú al final</p>
+    <ul>
+      {preguntasParaHacer.map((p) => <li>{p}</li>)}
+    </ul>
+  </Seccion>
+
+  <Seccion id="explicar-practica" titulo="Explica qué pide la universidad">
+    <p class="mt-3">
+      Muchas empresas no saben que la práctica profesional es tu trabajo de graduación ni lo que eso implica para ellas.
+      Explicarlo en la entrevista evita sorpresas después. Según tu facultad, la empresa tendrá que:
+    </p>
+    <ul>
+      <li>Asignarte un <strong>supervisor</strong> que dirija tu trabajo y sea un profesional de tu área.</li>
+      <li>Darte un proyecto o actividades relacionadas con tu carrera durante todo el tiempo de la práctica.</li>
+      <li>Enviar una <strong>nota o carta de aceptación</strong> y, en muchos casos, firmar un <strong>convenio</strong> con la universidad.</li>
+      <li>Llenar las <strong>evaluaciones</strong> de tu desempeño (en la mayoría de facultades, una cada mes).</li>
+    </ul>
+    <p>
+      Los detalles de tu facultad están en los <a href={`${basePath}/pasos`}>pasos</a> y en las
+      <a href={`${basePath}/preguntas`}>preguntas frecuentes</a>.
+    </p>
+  </Seccion>
+
+  <Seccion id="despues" titulo="Después de la entrevista">
+    <ul class="mt-3">
+      <li>El mismo día, envía un correo corto para agradecer la entrevista.</li>
+      <li>Si te dijeron una fecha para responder y pasa, pregunta con cortesía cómo va el proceso.</li>
+      <li>Si te aceptan, pide por escrito el proyecto, el horario y el nombre de tu supervisor: los necesitarás para los trámites de la facultad.</li>
+      <li>Si no quedas, pide retroalimentación y sigue aplicando: es normal enviar varias solicitudes antes de conseguir la plaza.</li>
+    </ul>
+  </Seccion>
+
+  <Cierre
+    titulo="¿Ya tienes la empresa?"
+    texto="Sigue con los pasos de tu facultad y busca a tu asesor."
+    enlaces={[
+      { href: `${basePath}/pasos`, texto: 'Ver los pasos' },
+      { href: `${basePath}/asesores`, texto: 'Buscar asesor' },
+    ]}
+  />
+</GuiaConIndice>

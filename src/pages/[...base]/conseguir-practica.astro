@@ -1,0 +1,15 @@
+---
+import Layout from '@/layouts/Layout.astro';
+import ConseguirPracticaPagina from '@/components/ConseguirPracticaPagina.astro';
+import { rutasDeFacultades } from '@/data/facultades.js';
+
+export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
+---
+
+<Layout
+	title={`Consigue tu práctica - ${facultad.corto} | GuíaPráctica`}
+	description={`Cómo armar el currículum y la carta de presentación sin experiencia, y cómo prepararte para la entrevista de práctica profesional en la ${facultad.nombre} de la UTP.`}
+>
+	<ConseguirPracticaPagina />
+</Layout>
