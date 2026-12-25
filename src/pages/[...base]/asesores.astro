@@ -9,7 +9,7 @@ const { facultad } = Astro.props;
 ---
 
 <Layout
-	title="Asesores | GuíaPráctica"
+	title={`Asesores - ${facultad.corto} | GuíaPráctica`}
 	description={`Docentes activos de la ${facultad.nombre} de la Universidad Tecnológica de Panamá que pueden asesorar la práctica profesional.`}
 >
 	<AsesoresPagina docentes={docentesDe(facultad)} facultad={facultad.nombre} logo={facultad.logo} />

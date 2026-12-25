@@ -48,7 +48,7 @@ export const porFacultad = {
     {
       pregunta: '¿Cuántas evaluaciones mensuales necesito?',
       respuesta:
-        'Seis. Tu supervisor llena una cada mes y tú se la envías a tu asesor. Guárdalas: van anexadas al anteproyecto final.',
+        'Seis. Tu supervisor llena una cada mes y tú se la envías a tu asesor. Guárdalas: van anexadas al informe final.',
       paso: 'evaluaciones-mensuales',
     },
     {
@@ -65,7 +65,7 @@ export const porFacultad = {
     {
       pregunta: '¿Tengo que imprimir el documento final?',
       respuesta:
-        'No. El anteproyecto final corregido se entrega en formato digital al decanato, junto con la presentación que usaste en la sustentación.',
+        'No. El informe final corregido se entrega en formato digital al decanato, junto con la presentación que usaste en la sustentación.',
       paso: 'entrega-digital',
     },
   ],
@@ -186,7 +186,7 @@ export const porFacultad = {
       paso: 'evaluacion-comite',
     },
     {
-      pregunta: '¿Qué pasa si rechazan mi anteproyecto?',
+      pregunta: '¿Qué pasa si me devuelven el anteproyecto?',
       respuesta:
         'Te dirán las razones y deberás corregirlo y enviarlo de nuevo. Si lo aprueban, el tema es tuyo por hasta dos años.',
       paso: 'evaluacion-comite',
@@ -194,7 +194,7 @@ export const porFacultad = {
     {
       pregunta: '¿Cuándo es la sustentación y cuánto dura?',
       respuesta:
-        'El Vicedecano Académico fija la fecha entre 8 y 15 días hábiles después de que tu asesor entrega el informe. Expones durante un máximo de una hora y luego el tribunal pregunta por un máximo de otra hora.',
+        'Tú, tu asesor y los jurados acuerdan la fecha, entre 8 y 15 días hábiles después de que tu asesor entrega el informe. Expones durante un máximo de una hora y luego el tribunal pregunta por un máximo de otra hora.',
       paso: 'sustentacion',
     },
   ],

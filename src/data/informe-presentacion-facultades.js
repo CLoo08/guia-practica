@@ -59,6 +59,8 @@ export const porFacultad = {
     ],
     notas: [
       'Entrega el informe con el formulario CyT 4-4, en tres ejemplares sin empastar, a más tardar 45 días calendario después de terminar la práctica.',
+      'Formato: tamaño carta, letra de 12 puntos (Times New Roman, Arial, Arial Narrow o Courier New) a doble espacio, margen izquierdo de 1.5" y los demás de 1", con el número de página en el centro del margen inferior.',
+      'Después de la sustentación, el original se entrega en papel bond con al menos 25 % de algodón, empastado en naranja con letras doradas y con una copia en PDF en CD, junto con una copia simple.',
     ],
     plantilla: null,
     resumen: null,

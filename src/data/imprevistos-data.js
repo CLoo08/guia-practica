@@ -74,7 +74,7 @@ export const casos = [
     ],
     facultades: {
       industrial: {
-        texto: 'Si lo rechazan, te dicen las razones y debes corregirlo y enviarlo de nuevo. Si lo aprueban, puede venir con observaciones que debes tomar en cuenta.',
+        texto: 'Si lo devuelven, te dicen las razones y debes corregirlo y enviarlo de nuevo. Si lo aprueban, puede venir con observaciones que debes tomar en cuenta.',
         paso: 'evaluacion-comite',
       },
     },

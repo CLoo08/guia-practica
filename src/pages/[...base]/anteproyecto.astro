@@ -8,7 +8,7 @@ const { facultad } = Astro.props;
 ---
 
 <Layout
-	title="Anteproyecto | GuíaPráctica"
+	title={`Anteproyecto - ${facultad.corto} | GuíaPráctica`}
 	description="Estructura del anteproyecto o propuesta de práctica profesional de cada facultad, cómo redactar cada parte y ejemplos."
 >
 	<AnteproyectoPagina facultad={facultad} />

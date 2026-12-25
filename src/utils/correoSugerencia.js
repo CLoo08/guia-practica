@@ -40,6 +40,10 @@ export function crearCorreoSugerencia({ tipo, title, description, email, faculta
     const etiqueta = ETIQUETAS[tipo] ?? ETIQUETA_POR_DEFECTO;
     const fechaTexto = fechaPanama(fecha);
 
+    const notaRespuesta = email
+        ? 'Si respondes a este correo, la respuesta le llega al estudiante.'
+        : 'El estudiante no dejó su correo, así que no se le puede responder.';
+
     const descripcionHtml = escapar(description).replace(/\r?\n/g, '<br>');
 
     const fila = (etiquetaFila, valorHtml) => `
@@ -85,7 +89,7 @@ export function crearCorreoSugerencia({ tipo, title, description, email, faculta
                                 <td style="padding:16px 28px 24px;">
                                     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                                         ${fila('Facultad', escapar(facultad))}
-                                        ${fila('Estudiante', `<a href="mailto:${escapar(email)}" style="color:${MORADO};text-decoration:underline;">${escapar(email)}</a>`)}
+                                        ${fila('Estudiante', email ? `<a href="mailto:${escapar(email)}" style="color:${MORADO};text-decoration:underline;">${escapar(email)}</a>` : 'No dejó correo')}
                                     </table>
                                 </td>
                             </tr>
@@ -94,7 +98,7 @@ export function crearCorreoSugerencia({ tipo, title, description, email, faculta
                 </tr>
                 <tr>
                     <td style="padding:16px 4px 0;font-size:12px;line-height:1.5;color:${TEXTO_SUAVE};">
-                        Enviado desde el formulario de sugerencias de GuíaPráctica. Si respondes a este correo, la respuesta le llega al estudiante.
+                        Enviado desde el formulario de sugerencias de GuíaPráctica. ${notaRespuesta}
                     </td>
                 </tr>
             </table>
@@ -110,13 +114,13 @@ export function crearCorreoSugerencia({ tipo, title, description, email, faculta
         `Tipo: ${etiqueta.texto}`,
         `Título: ${title}`,
         `Facultad: ${facultad}`,
-        `Estudiante: ${email}`,
+        `Estudiante: ${email || 'No dejó correo'}`,
         '',
         'Descripción:',
         description,
         '',
         '—',
-        'Si respondes a este correo, la respuesta le llega al estudiante.',
+        notaRespuesta,
     ].join('\n');
 
     return {

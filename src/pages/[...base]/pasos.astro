@@ -20,7 +20,10 @@ const pasos = (remarkPluginFrontmatter.pasos as { id: string; titulo: string }[]
 }));
 ---
 
-<Layout title={entrada.data.title} description={entrada.data.description}>
+<Layout title={entrada.data.title} description={
+    entrada.data.description ??
+    `Los pasos de la práctica profesional en la ${facultad.nombre} de la Universidad Tecnológica de Panamá, en orden: requisitos, propuesta, evaluaciones, informe final y sustentación.`
+  }>
   <PasosPagina pasos={pasos}>
     <Content components={componentesPasos} />
   </PasosPagina>

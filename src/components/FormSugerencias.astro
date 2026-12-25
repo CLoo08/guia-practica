@@ -113,12 +113,13 @@ const inputClass =
                 </div>
 
                 <div>
-                    <label for="email" class="font-semibold text-[#3b0d3a]">Correo electrónico</label>
+                    <label for="email" class="font-semibold text-[#3b0d3a]">Correo electrónico <span class="font-normal text-[#6b5f6b]">(opcional)</span></label>
+                    <p id="email-ayuda" class="mt-1 mb-0 text-sm text-[#6b5f6b]">Escríbelo si quieres que te respondamos.</p>
                     <input
                         type="email"
                         id="email"
                         name="email"
-                        required
+                        aria-describedby="email-ayuda"
                         maxlength="254"
                         autocomplete="email"
                         placeholder="nombre.apellido@utp.ac.pa"
@@ -145,7 +146,7 @@ const inputClass =
                 </span>
                 <h2 class="m-0 text-2xl font-bold text-[#7a1c79]">Sugerencia enviada</h2>
                 <p class="m-0 max-w-md text-[#4b4453]">
-                    Gracias por ayudarnos a mejorar la guía. Si hace falta, te escribiremos al correo que indicaste.
+                    Gracias por ayudarnos a mejorar la guía. Si dejaste tu correo y hace falta, te escribiremos.
                 </p>
                 <button type="button" id="suggestion-again" class="rounded-lg font-semibold text-[#7a1c79] underline decoration-[#7a1c79]/30 underline-offset-4 hover:decoration-[#7a1c79] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25">
                     Enviar otra sugerencia
@@ -219,7 +220,7 @@ const inputClass =
 
         if (!form.checkValidity()) {
             const invalid = form.querySelector<HTMLInputElement | HTMLTextAreaElement>(':invalid');
-            const nombre = invalid?.id === 'email' ? 'Escribe un correo válido, por ejemplo nombre.apellido@utp.ac.pa.' : 'Completa el título, la descripción y tu correo.';
+            const nombre = invalid?.id === 'email' ? 'Escribe un correo válido, por ejemplo nombre.apellido@utp.ac.pa, o deja el campo vacío.' : 'Completa el título y la descripción.';
             showError(nombre);
             invalid?.focus();
             return;

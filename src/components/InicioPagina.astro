@@ -5,9 +5,11 @@ interface Props {
   facultad: string;
   logo: string;
   docentes: { activo?: boolean }[];
+  /** Pasos de la facultad en orden, para el botón «Continúa en el paso N». */
+  pasos: { id: string }[];
 }
 
-const { facultad, logo, docentes } = Astro.props;
+const { facultad, logo, docentes, pasos } = Astro.props;
 
 const ruta = Astro.url.pathname;
 const basePath = basePathDe(ruta);
@@ -107,11 +109,25 @@ const etapas = [
     </p>
     <div class="mt-8 flex flex-wrap gap-3">
       <a
+        id="boton-pasos"
         href={`${basePath}/pasos`}
         class="inline-flex items-center justify-center rounded-xl bg-[#7a1c79] px-6 py-3 font-semibold text-white transition-colors hover:bg-[#62165f] focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/30"
       >
         Ver los pasos
       </a>
+      {/* Si el estudiante ya marcó pasos (los guarda PasosPagina), el botón lleva al
+          primero que le falta. En línea para que el texto no cambie después de pintar. */}
+      <script is:inline define:vars={{ clave: `guiapractica:pasos:${basePath || '/'}`, ids: pasos.map((p) => p.id) }}>
+        try {
+          const hechos = new Set(JSON.parse(localStorage.getItem(clave) ?? '[]'));
+          const siguiente = ids.findIndex((id) => !hechos.has(id));
+          if (siguiente !== -1 && ids.some((id) => hechos.has(id))) {
+            const boton = document.getElementById('boton-pasos');
+            boton.textContent = `Continúa en el paso ${siguiente + 1}`;
+            boton.hash = ids[siguiente];
+          }
+        } catch {}
+      </script>
       <a
         href={`${basePath}/asesores`}
         class="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3 font-semibold text-[#7a1c79] ring-1 ring-[#7a1c79]/20 transition-colors hover:ring-[#7a1c79]/50 focus:outline-hidden focus-visible:ring-4 focus-visible:ring-[#7a1c79]/25"

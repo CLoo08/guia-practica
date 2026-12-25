@@ -7,6 +7,6 @@ export const getStaticPaths = rutasDeFacultades;
 const { facultad } = Astro.props;
 ---
 
-<Layout title="Sugerencias | GuíaPráctica">
+<Layout title={`Sugerencias - ${facultad.corto} | GuíaPráctica`}>
 	<FormSugerencias facultad={facultad.nombre} logo={facultad.logo} />
 </Layout>

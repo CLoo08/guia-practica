@@ -9,7 +9,7 @@
 // El desplazamiento combina, en este orden:
 // - meses: n            → n meses después (el día se ajusta al último del mes si no existe).
 // - diasCalendario: n   → n días (negativo = antes).
-// - diasHabiles: n      → n días de lunes a viernes (no descuenta feriados).
+// - diasHabiles: n      → n días de lunes a viernes, sin los feriados nacionales.
 // Con `hasta` (mismo formato) el hito es un rango: «entre la fecha y hasta».
 //
 // `paso` es el id del paso que lo explica: el build falla si no existe.
@@ -59,7 +59,7 @@ export const planes = {
     },
     hitos: evaluacionesMensuales(
       'evaluaciones-mensuales',
-      'Tu supervisor llena la evaluación y tú le envías una foto a tu asesor. Guárdala: van anexadas al anteproyecto final.',
+      'Tu supervisor llena la evaluación y tú le envías una foto a tu asesor. Guárdala: van anexadas al informe final.',
     ),
     // TODO: los pasos de Sistemas no dicen cuánto dura la práctica ni los
     // plazos de la sustentación. Agregar esos hitos cuando se confirmen.
@@ -156,7 +156,7 @@ export const planes = {
       {
         titulo: 'Tu asesor envía el informe y pide la sustentación',
         detalle:
-          'El Vicedecano Académico fija la fecha entre 8 y 15 días hábiles después de la entrega, así que el informe debe salir en este rango.',
+          'La fecha se acuerda entre 8 y 15 días hábiles después de la entrega, así que el informe debe salir en este rango.',
         paso: 'solicitud-sustentacion',
         desde: 'sustentacion',
         diasHabiles: -15,

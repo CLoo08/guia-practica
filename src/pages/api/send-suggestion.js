@@ -29,10 +29,10 @@ export async function POST({ request }) {
     const facultad = field('facultad').slice(0, 100) || 'Sin especificar';
     const tipo = ['Error', 'Falta información', 'Idea'].includes(field('tipo')) ? field('tipo') : 'Sin tipo';
 
-    if (!title || !description || !email) {
-        return json({ success: false, error: 'Todos los campos son obligatorios.' }, 400);
+    if (!title || !description) {
+        return json({ success: false, error: 'El título y la descripción son obligatorios.' }, 400);
     }
-    if (title.length > 120 || description.length > 2000 || email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    if (title.length > 120 || description.length > 2000 || (email && (email.length > 254 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)))) {
         return json({ success: false, error: 'Datos no válidos.' }, 400);
     }
 
@@ -44,7 +44,7 @@ export async function POST({ request }) {
     const { error } = await resend.emails.send({
         from,
         to,
-        replyTo: email,
+        ...(email && { replyTo: email }),
         ...crearCorreoSugerencia({ tipo, title, description, email, facultad }),
     });
 
