@@ -8,7 +8,7 @@ const { facultad } = Astro.props;
 ---
 
 <Layout
-	title="Informe final | GuíaPráctica"
+	title={`Informe final - ${facultad.corto} | GuíaPráctica`}
 	description="Estructura del informe final de práctica profesional, cómo redactar cada parte a partir del anteproyecto, qué evidencias guardar y qué revisar antes de entregarlo."
 >
 	<InformeFinalPagina facultad={facultad} />

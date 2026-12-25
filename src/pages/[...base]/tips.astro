@@ -4,10 +4,11 @@ import TipsPagina from '@/components/TipsPagina.astro';
 import { rutasDeFacultades } from '@/data/facultades.js';
 
 export const getStaticPaths = rutasDeFacultades;
+const { facultad } = Astro.props;
 ---
 
 <Layout
-	title="Tips y Consejos | GuíaPráctica"
+	title={`Tips y Consejos - ${facultad.corto} | GuíaPráctica`}
 	description="Consejos concretos para redactar, organizar, investigar y presentar el informe de la práctica profesional en la Universidad Tecnológica de Panamá."
 >
 	<TipsPagina />

@@ -4,11 +4,16 @@ import Layout from '@/layouts/Layout.astro';
 import InicioPagina from '@/components/InicioPagina.astro';
 import { rutasDeFacultades } from '@/data/facultades.js';
 import { docentesDe } from '@/data/docentes.js';
+import { pasosDe } from '@/utils/pasos-fuente.js';
 
 export const getStaticPaths = rutasDeFacultades;
 const { facultad } = Astro.props;
+const carrera = facultad.nombre.replace(/^Facultad de /, '');
 ---
 
-<Layout title="GuíaPráctica | Práctica profesional en la UTP">
-	<InicioPagina facultad={facultad.nombre} logo={facultad.logo} docentes={docentesDe(facultad)} />
+<Layout
+	title={`Práctica profesional en ${carrera}, UTP | GuíaPráctica`}
+	description={`Guía de la práctica profesional como trabajo de graduación en la ${facultad.nombre} de la Universidad Tecnológica de Panamá: pasos, asesores, formatos, anteproyecto, informe final y sustentación.`}
+>
+	<InicioPagina facultad={facultad.nombre} logo={facultad.logo} docentes={docentesDe(facultad)} pasos={pasosDe(facultad.slug)} />
 </Layout>
